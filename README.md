@@ -1,7 +1,7 @@
 # 🐑 WoolRadar · 全网薅羊毛雷达（三模式开源版）
 
 一个零外部依赖（纯 Python 3.12 标准库）的每日全网高价值羊毛监测、差分与交互式看板系统。  
-聚焦 **AI/云开发者免费额度与算力、软件/游戏喜加一、国内银行立减金与积分、数码国补与教育优惠**（已剔除美国信用卡/美卡内容）。
+聚焦 **AI/云开发者免费额度与算力、软件/游戏喜加一、国内银行立减金与积分、数码国补与教育优惠**。
 
 内置 **24 个实测直连信源**（Epic 官方免费游戏 API、GamerPower 游戏与礼包 API、CheapShark Steam 史低、GitHub `free-for.dev`、`public-apis`、Google / Cloudflare / Hugging Face / GitHub / AWS / Supabase / Vercel 官方博客、Hacker News、Dev.to、Product Hunt、OzBargain 免费专区、V2EX、小众软件、少数派、IT之家、阮一峰周刊）。
 
