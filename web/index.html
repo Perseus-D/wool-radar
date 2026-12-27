@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WoolRadar · 每日全网薅羊毛雷达</title>
+  <meta name="description" content="每日自动采集 12 个全网高信噪比信源：AI/云开发者额度、隐藏联名权益、免费游戏限免、国内银行立减金与国补神价。" />
+  <style>
+/*__INLINE_CSS__*/
+  </style>
+</head>
+<body>
+  <!-- Compact Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">WR</span>
+        <div class="brand-copy">
+          <h1 class="brand-title">WoolRadar 每日羊毛雷达</h1>
+          <span class="brand-date" id="meta-date">每日自动更新</span>
+        </div>
+      </div>
+
+      <div class="top-search">
+        <input id="search-input" type="search" placeholder="搜索平台、福利或关键词（如 Google、88VIP、Epic、国补）..." autocomplete="off" />
+      </div>
+
+      <div class="top-stats">
+        <div class="mini-stat" title="按左侧勾选装备可直接白捡的估算金额">
+          <span class="mini-stat-label">我能白捡</span>
+          <strong class="mini-stat-val text-accent" id="stat-matched">$0</strong>
+        </div>
+        <div class="mini-stat" title="已标记已薅的累计省钱金额">
+          <span class="mini-stat-label">已省下</span>
+          <strong class="mini-stat-val" id="stat-claimed">$0</strong>
+        </div>
+        <button id="btn-add-perk" class="btn btn-primary btn-sm" type="button">+ 记一条</button>
+        <button id="btn-theme-toggle" class="btn btn-ghost btn-sm" type="button" aria-label="切换主题">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Two-Column App Shell -->
+  <div class="app-shell">
+    <!-- Left Navigation & Quick Filter Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <nav class="side-section" aria-label="视图切换">
+        <div class="side-heading">视图</div>
+        <button class="nav-item active" data-view="today" type="button">
+          <span>🔥 今日必薅</span>
+          <span class="nav-count" id="cnt-today">0</span>
+        </button>
+        <button class="nav-item" data-view="all" type="button">
+          <span>📋 全部有效</span>
+          <span class="nav-count" id="cnt-all">0</span>
+        </button>
+        <button class="nav-item" data-view="live" type="button">
+          <span>📡 今日新抓线索</span>
+          <span class="nav-count nav-count-live" id="cnt-live">0</span>
+        </button>
+        <button class="nav-item" data-view="diff" type="button">
+          <span>🔄 今日变化</span>
+          <span class="nav-count" id="cnt-diff">0</span>
+        </button>
+        <button class="nav-item" data-view="reminders" type="button">
+          <span>🛡️ 防反薅提醒</span>
+          <span class="nav-count" id="cnt-rem">0</span>
+        </button>
+        <button class="nav-item" data-view="expired" type="button">
+          <span>⚠️ 避坑失效</span>
+          <span class="nav-count" id="cnt-exp">0</span>
+        </button>
+      </nav>
+
+      <div class="side-section">
+        <div class="side-heading">按分类筛选</div>
+        <div class="pill-list" id="cat-pills"></div>
+      </div>
+
+      <div class="side-section">
+        <div class="side-heading">地区 / 身份</div>
+        <div class="pill-row" id="region-pills"></div>
+      </div>
+
+      <div class="side-section">
+        <div class="side-heading-row">
+          <span class="side-heading">我的装备库</span>
+          <label class="inline-check">
+            <input type="checkbox" id="toggle-only-matched" />
+            <span>只看匹配</span>
+          </label>
+        </div>
+        <div class="stack-list" id="stack-list"></div>
+      </div>
+
+      <div class="side-footer">
+        <button id="btn-export-json" class="btn btn-ghost btn-sm" type="button" style="width:100%;justify-content:center;">导出 JSON 数据</button>
+      </div>
+    </aside>
+
+    <!-- Right Main Feed -->
+    <main class="main-feed">
+      <!-- Mobile Quick Nav -->
+      <div class="mobile-nav-strip" id="mobile-nav-strip">
+        <button class="m-tab active" data-view="today" type="button">🔥 必薅</button>
+        <button class="m-tab" data-view="all" type="button">📋 全部</button>
+        <button class="m-tab" data-view="live" type="button">📡 实时线索</button>
+        <button class="m-tab" data-view="diff" type="button">🔄 变化</button>
+        <button class="m-tab" data-view="reminders" type="button">🛡️ 提醒</button>
+        <button class="m-tab" data-view="expired" type="button">⚠️ 失效</button>
+      </div>
+
+      <!-- Feed Header Bar -->
+      <div class="feed-header">
+        <div>
+          <h2 class="feed-title" id="feed-title">今日必薅精选</h2>
+          <p class="feed-sub" id="feed-sub">优先展示即将截止与命中你装备的高价值隐藏权益</p>
+        </div>
+        <div class="feed-controls" id="feed-controls">
+          <select id="sort-by" class="sort-select" aria-label="排序">
+            <option value="recommended">按紧急与匹配度</option>
+            <option value="value_desc">按估值从高到低</option>
+            <option value="difficulty_asc">按最容易上手</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Optional AI Summary Briefing (hidden in pure-Python mode) -->
+      <section id="ai-summary-box" class="ai-summary-box" hidden></section>
+
+      <!-- Urgent Spotlight Strip (shown on Today view) -->
+      <section id="spotlight-strip" class="spotlight-strip" aria-label="今日急薅置顶"></section>
+
+      <!-- Main Dynamic Content Container -->
+      <section id="feed-content" class="feed-content"></section>
+    </main>
+  </div>
+
+  <!-- Detail Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-header">
+        <div id="drawer-badges" class="badges-row"></div>
+        <button id="drawer-close" class="icon-close" type="button" aria-label="关闭">&times;</button>
+      </div>
+      <div class="drawer-body" id="drawer-body"></div>
+      <div class="drawer-footer" id="drawer-footer"></div>
+    </aside>
+  </div>
+
+  <!-- Add Perk Modal -->
+  <div id="modal-backdrop" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <h2 id="modal-title" class="feed-title" style="font-size:16px;">记录一条新羊毛</h2>
+        <button id="modal-close" class="icon-close" type="button" aria-label="关闭">&times;</button>
+      </div>
+      <form id="add-perk-form" class="modal-form">
+        <div class="form-row">
+          <label for="f-title">标题 *</label>
+          <input id="f-title" required placeholder="例如：某云厂商新用户送 $50 免费额度" />
+        </div>
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="f-category">分类</label>
+            <select id="f-category"></select>
+          </div>
+          <div class="form-row">
+            <label for="f-region">适用范围</label>
+            <select id="f-region"></select>
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="f-value-label">价值标签 *</label>
+            <input id="f-value-label" required placeholder="$50 额度 / ¥100 立减金" />
+          </div>
+          <div class="form-row">
+            <label for="f-value-usd">估算美元价值</label>
+            <input id="f-value-usd" type="number" min="0" value="20" />
+          </div>
+        </div>
+        <div class="form-grid-2">
+          <div class="form-row">
+            <label for="f-expires">截止日期（可选）</label>
+            <input id="f-expires" type="date" />
+          </div>
+          <div class="form-row">
+            <label for="f-url">官方链接（可选）</label>
+            <input id="f-url" type="url" placeholder="https://..." />
+          </div>
+        </div>
+        <div class="form-row">
+          <label for="f-summary">一句话亮点 *</label>
+          <textarea id="f-summary" rows="2" required placeholder="简明说明能领什么、谁能领"></textarea>
+        </div>
+        <div class="form-row">
+          <label for="f-warning">防坑 / 防反薅提醒</label>
+          <input id="f-warning" placeholder="到期前记得取消自动续费" />
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost btn-sm" id="modal-cancel">取消</button>
+          <button type="submit" class="btn btn-primary btn-sm">保存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+window.__WOOL_RADAR_DATA__ = __WOOL_RADAR_DATA__;
+  </script>
+  <script>
+/*__INLINE_JS__*/
+  </script>
+</body>
+</html>

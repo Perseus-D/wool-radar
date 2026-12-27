@@ -1,0 +1,309 @@
+{
+  "previous_date": "2026-12-26",
+  "current_date": "2026-12-27",
+  "generated_at": "2026-12-27 12:49",
+  "summary": {
+    "active_count": 37,
+    "expired_count": 3,
+    "added_count": 26,
+    "expiring_soon_count": 7,
+    "newly_expired_count": 2,
+    "changed_count": 2,
+    "total_estimated_usd": 3707.0
+  },
+  "added": [
+    {
+      "id": "epic-holiday-mystery-game-unbeatable",
+      "title": "Epic 圣诞每日喜加一（12/26–27）：0 元永久领《UNBEATABLE》+ 假日礼包",
+      "value_label": "100% 免费入库",
+      "category": "software_media",
+      "status": "expiring_soon",
+      "note": "今日新解锁且 24 小时内截止！元旦前每天换一款新游戏。"
+    },
+    {
+      "id": "cn-2026-gov-subsidy-final-countdown",
+      "title": "2026 国家补贴最后 4 天收官：一级能效家电补 20%（最高 ¥2000）/ 数码补 15%（最高 ¥500）",
+      "value_label": "直补 ¥500–¥2,000",
+      "category": "hardware_deals",
+      "status": "expiring_soon",
+      "note": "今日新增急报：距 2026 国补收官仅剩 4 天，多省额度紧张。"
+    },
+    {
+      "id": "apple-music-holiday-3mo-free-2026",
+      "title": "Apple Music 跨年限时 3 个月免费体验（12/8–1/6 截止，iPhone/iPad/Mac 均可领）",
+      "value_label": "免费 3 个月（省 ¥33 / $33）",
+      "category": "software_media",
+      "status": "expiring_soon",
+      "note": "今日新增：跨年限时福利仅剩 10 天窗口！"
+    },
+    {
+      "id": "apple-watch-s12-gov-subsidy-2578",
+      "title": "IT之家实时神价：Apple Watch S12 46mm 国补叠加券 ¥2,578（原价 ¥3,399）",
+      "value_label": "直降 ¥821（¥2,578）",
+      "category": "hardware_deals",
+      "status": "expiring_soon",
+      "note": "今日从 IT之家实时信源抓取入库。"
+    },
+    {
+      "id": "apple-tw-icloud-plus-bundle-tv-arcade",
+      "title": "Apple 台湾区 iCloud+ 隐藏大升级：订阅 iCloud+ 免费白送 Apple TV+ 与 Apple Arcade",
+      "value_label": "iCloud+ 白送 TV+ & Arcade",
+      "category": "software_media",
+      "status": "new",
+      "note": "今日新增：12 月 15 日苹果最新官宣，极少人注意到的重磅叠加权益！"
+    },
+    {
+      "id": "google-ai-studio-free-tier-10-apps",
+      "title": "Google AI Studio 免费层升级：Gemini Flash / Gemma 4 免费 API + 免费托管 10 个全栈 App",
+      "value_label": "免费 API + 10 个免费 App",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "今日新增：结合 Google Developers 官方博客最新升级入库。"
+    },
+    {
+      "id": "openrouter-free-llm-models-2026",
+      "title": "OpenRouter `:free` 免费模型池：一个 Key 免绑卡调用 Kimi / GLM / DeepSeek / Gemma 4",
+      "value_label": "50–1000 次/天免费 API",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "今日新增：12 月底新增 Kimi K3.2 Flash 与 GLM 5.3 免费端点。"
+    },
+    {
+      "id": "groq-cerebras-vaaya-free-inference",
+      "title": "海外超高速免绑卡推理三剑客：Groq + Cerebras + Vaaya（每日数十万免费 Tokens）",
+      "value_label": "每天 40 万+ 极速 Tokens",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "今日新增：组合三家免费额度足够支撑日常个人 AI 脚本。"
+    },
+    {
+      "id": "cloudflare-workers-ai-r2-artifacts",
+      "title": "Cloudflare 永久免费超级全家桶：Workers AI + 10GB R2 零流量费 + Artifacts + 域名邮箱",
+      "value_label": "零流量费存储 + 每日免费 AI",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "今日新增：Cloudflare Artifacts 于 2026-12 正式纳入 Free Tier。"
+    },
+    {
+      "id": "github-codespaces-120h-free-cloud-dev",
+      "title": "GitHub Codespaces 隐藏常驻福利：每人每月 120 核小时免费云端 VS Code 主机",
+      "value_label": "60 小时/月免费云开发机",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "今日新增：大量开发者有 GitHub 账号却从没用过每月白送的 120 核小时。"
+    },
+    {
+      "id": "modelscope-100h-free-gpu",
+      "title": "魔搭社区 ModelScope：国内直连白嫖 100 小时免费 GPU 算力（跑 ComfyUI / 微调）",
+      "value_label": "100 小时免费 GPU",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "今日新增：国内最省心的免费 GPU 白嫖入口。"
+    },
+    {
+      "id": "kaggle-weekly-30h-free-gpu",
+      "title": "Kaggle 每周白送 30 小时免费 GPU（T4×2 / P100）+ 20 小时 TPU 算力",
+      "value_label": "每周 30h 免费双卡 T4",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "今日新增：每周刷新一次的长期算力羊毛。"
+    },
+    {
+      "id": "google-dev-standard-skills-credits",
+      "title": "Google Developer Program 免费版：每月白送 35 个 Google Skills 积分",
+      "value_label": "35 积分/月（免绑卡）",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "很多人漏掉的免费档月度积分。"
+    },
+    {
+      "id": "openai-student-codex-100",
+      "title": "OpenAI 高校学生 $100 Codex 开发额度（北美高校）",
+      "value_label": "$100 Codex 额度",
+      "category": "ai_cloud",
+      "status": "new",
+      "note": "12/27 核验仍可领。"
+    },
+    {
+      "id": "steam-winter-sale-90pct-steals",
+      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
+      "value_label": "0.5–1 折（$1.99 起）",
+      "category": "software_media",
+      "status": "new",
+      "note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
+    },
+    {
+      "id": "gamerpower-pc-freebies-arknights-indiegala",
+      "title": "GamerPower 实时免费游戏与礼包：终末地礼包 + IndieGala 多款原价 $29.99 DRM-Free 游戏",
+      "value_label": "原价 $29.99 → 免费",
+      "category": "software_media",
+      "status": "new",
+      "note": "今日从 GamerPower API 实时同步。"
+    },
+    {
+      "id": "jd-plus-12-points-hidden-services",
+      "title": "京东 PLUS 隐藏权益查漏：12 积分 0 元换家政保洁 / 洗车 / 洗衣 / 体检 + 180 天只换不修",
+      "value_label": "免费生活服务包 ¥300+",
+      "category": "software_media",
+      "status": "new",
+      "note": "今日新增：大量 PLUS 用户只用包邮却白白浪费 12 积分。"
+    },
+    {
+      "id": "microsoft-365-autodesk-canva-edu",
+      "title": "学生办公与设计补齐包：Microsoft 365 教育版（1TB OneDrive）+ Autodesk 全家桶 + Canva Pro",
+      "value_label": "1TB 网盘 + 专业套件免费",
+      "category": "software_media",
+      "status": "new",
+      "note": "今日新增：补齐学生办公与设计免费矩阵。"
+    },
+    {
+      "id": "apple-new-device-3mo-services-bundle",
+      "title": "新买 Apple 设备隐藏福利：新购 iPhone / Mac / iPad / AirPods 免费领 3 个月 Apple 服务",
+      "value_label": "免费 3 个月三项服务",
+      "category": "software_media",
+      "status": "new",
+      "note": "今日新增：圣诞/年底刚换新机或买 AirPods 别忘领！"
+    },
+    {
+      "id": "unionpay-62vip-monthly-repay-coupons",
+      "title": "云闪付 62VIP 与免费积点回血：每月 ¥6 还款/回本券（年返 ¥72 倒赚）+ 积点换立减金",
+      "value_label": "月领 ¥6 回本券 + 免费积点",
+      "category": "finance_cn",
+      "status": "new",
+      "note": "今日新增：实测国内最稳的无脑月度金融羊毛之一。"
+    },
+    {
+      "id": "ccb-huishengqian-monthly-wechat-pack",
+      "title": "建设银行「惠省钱」月度神毛：每月 ¥0.99–¥9.9 买 ¥36 微信立减金包（稳赚 ¥26+）",
+      "value_label": "每月净赚 ¥26–¥35 立减金",
+      "category": "finance_cn",
+      "status": "new",
+      "note": "今日新增：几乎零门槛的国内银行每月必领神毛。"
+    },
+    {
+      "id": "wechat-pay-youlilekaihua-monthly",
+      "title": "微信支付隐藏零成本羊毛：「有礼乐开花 / 微信支付有优惠」每周消费换立减金与免费提现券",
+      "value_label": "免费提现券 + 立减金",
+      "category": "finance_cn",
+      "status": "new",
+      "note": "今日新增：全员可用但极容易忽略的微信隐藏权益。"
+    },
+    {
+      "id": "alipay-points-year-end-check",
+      "title": "支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券",
+      "value_label": "挽救即将过期积分（免提现/立减）",
+      "category": "finance_cn",
+      "status": "expiring_soon",
+      "note": "今日新增：年底 4 天内查一次即将过期积分，白捡免提现额度。"
+    },
+    {
+      "id": "railway-12306-points-free-ticket",
+      "title": "12306 铁路畅行会员隐藏积分：满 10,000 分 0 元换高铁票（附：不按年底统一清零辟谣）",
+      "value_label": "满 1 万分 0 元换 ¥100 车票",
+      "category": "finance_cn",
+      "status": "new",
+      "note": "今日新增：既能免费换票，顺便帮你辟谣网传年底清零焦虑。"
+    },
+    {
+      "id": "apple-official-refurbished-15pct",
+      "title": "Apple 官方翻新商店常驻神价：Mac / iPad 官方直降 15%，全新外壳电池 + 完整一年官保",
+      "value_label": "官翻直降 15%（省 ¥1,000+）",
+      "category": "hardware_deals",
+      "status": "new",
+      "note": "今日新增：高配 Mac 性价比常驻渠道。"
+    },
+    {
+      "id": "cn-telecom-points-year-end-redeem",
+      "title": "三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员",
+      "value_label": "免费抵扣 ¥20–¥100 话费",
+      "category": "finance_cn",
+      "status": "expiring_soon",
+      "note": "今日新增：年底清零前顺手回血几十块话费。"
+    }
+  ],
+  "expiring_soon": [
+    {
+      "id": "epic-holiday-mystery-game-unbeatable",
+      "title": "Epic 圣诞每日喜加一（12/26–27）：0 元永久领《UNBEATABLE》+ 假日礼包",
+      "value_label": "100% 免费入库",
+      "expires_at": "2026-12-27",
+      "note": "今日新解锁且 24 小时内截止！元旦前每天换一款新游戏。"
+    },
+    {
+      "id": "cn-2026-gov-subsidy-final-countdown",
+      "title": "2026 国家补贴最后 4 天收官：一级能效家电补 20%（最高 ¥2000）/ 数码补 15%（最高 ¥500）",
+      "value_label": "直补 ¥500–¥2,000",
+      "expires_at": "2026-12-31",
+      "note": "今日新增急报：距 2026 国补收官仅剩 4 天，多省额度紧张。"
+    },
+    {
+      "id": "apple-music-holiday-3mo-free-2026",
+      "title": "Apple Music 跨年限时 3 个月免费体验（12/8–1/6 截止，iPhone/iPad/Mac 均可领）",
+      "value_label": "免费 3 个月（省 ¥33 / $33）",
+      "expires_at": "2027-01-06",
+      "note": "今日新增：跨年限时福利仅剩 10 天窗口！"
+    },
+    {
+      "id": "cn-icbc-wechat-128-new-card",
+      "title": "工银微信信用卡新户：任刷 1 笔领 ¥128 微信立减金（12/31 截止）",
+      "value_label": "¥128 微信立减金",
+      "expires_at": "2026-12-31",
+      "note": "距 12/31 截止仅剩 4 天。"
+    },
+    {
+      "id": "apple-watch-s12-gov-subsidy-2578",
+      "title": "IT之家实时神价：Apple Watch S12 46mm 国补叠加券 ¥2,578（原价 ¥3,399）",
+      "value_label": "直降 ¥821（¥2,578）",
+      "expires_at": "2026-12-31",
+      "note": "今日从 IT之家实时信源抓取入库。"
+    },
+    {
+      "id": "alipay-points-year-end-check",
+      "title": "支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券",
+      "value_label": "挽救即将过期积分（免提现/立减）",
+      "expires_at": "2026-12-31",
+      "note": "今日新增：年底 4 天内查一次即将过期积分，白捡免提现额度。"
+    },
+    {
+      "id": "cn-telecom-points-year-end-redeem",
+      "title": "三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员",
+      "value_label": "免费抵扣 ¥20–¥100 话费",
+      "expires_at": "2026-12-31",
+      "note": "今日新增：年底清零前顺手回血几十块话费。"
+    }
+  ],
+  "newly_expired": [
+    {
+      "id": "expired-openai-4mo-student-plus",
+      "title": "[已失效+防反薅] OpenAI 学生 4 个月 ChatGPT Plus（10/31 已关窗，已领者快取消！）",
+      "value_label": "新领已黄 / 防反薅 $20",
+      "note": "防反薅预警。"
+    },
+    {
+      "id": "expired-perplexity-partner-free-year",
+      "title": "[辟谣避坑] Perplexity Pro「PayPal / 运营商送一年」基本全关窗",
+      "value_label": "大面积失效（防钓鱼）",
+      "note": "辟谣避坑项。"
+    }
+  ],
+  "changed": [
+    {
+      "id": "cn-icbc-wechat-128-new-card",
+      "title": "工银微信信用卡新户：任刷 1 笔领 ¥128 微信立减金（12/31 截止）",
+      "from_value": "¥128 微信立减金",
+      "to_value": "¥128 微信立减金",
+      "from_status": "active",
+      "to_status": "expiring_soon",
+      "note": "距 12/31 截止仅剩 4 天。"
+    },
+    {
+      "id": "oracle-cloud-always-free-2026",
+      "title": "Oracle Cloud Always Free：永久免费 ARM 云主机（2026 缩水至 2核12GB）",
+      "from_value": "4核 24GB 永久 VPS",
+      "to_value": "2核 12GB 永久 VPS",
+      "from_status": "active",
+      "to_status": "active",
+      "note": "权益缩水预警：ARM 免费配额由 4核24GB 降为 2核12GB。"
+    }
+  ]
+}
