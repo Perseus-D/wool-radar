@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T12:26:26Z",
+  "collected_at": "2026-12-28T07:33:43Z",
   "source_statuses": [
     {
       "source_id": "epic_official_api",
@@ -22,8 +22,9 @@
     {
       "source_id": "cheapshark_steals",
       "name": "CheapShark Steam 8折以上史低监控",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 400: Bad Request"
     },
     {
       "source_id": "indiegamebundles",
@@ -101,7 +102,7 @@
       "source_id": "devto_ai",
       "name": "Dev.to #ai 免费大模型与工具评测",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "source_id": "producthunt",
@@ -137,7 +138,7 @@
       "source_id": "ithome",
       "name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
       "ok": true,
-      "count": 2
+      "count": 6
     },
     {
       "source_id": "ruanyifeng",
@@ -146,16 +147,16 @@
       "count": 3
     }
   ],
-  "candidate_count": 159,
+  "candidate_count": 154,
   "candidates": [
     {
       "source_id": "epic_official_api",
       "source_name": "Epic Games 官方免费游戏 API",
-      "title": "[Epic 当前免费] UNBEATABLE",
-      "url": "https://store.epicgames.com/zh-CN/p/unbeatable-e0ea49",
-      "snippet": "正在免费领取（原价 0，截止 2026-12-27）· UNBEATABLE",
+      "title": "[Epic 当前免费] Monument Valley 3",
+      "url": "https://store.epicgames.com/zh-CN/p/monument-valley-3-e8f642",
+      "snippet": "正在免费领取（原价 0，截止 2026-12-28）· Monument Valley 3",
       "value_hint": "原价 0 → ¥0",
-      "published_at": "2026-12-27",
+      "published_at": "2026-12-28",
       "category_hint": "software_media",
       "regions": [
         "global_us",
@@ -170,11 +171,11 @@
     {
       "source_id": "epic_official_api",
       "source_name": "Epic Games 官方免费游戏 API",
-      "title": "[Epic 即将免费] Mystery Game 12 - Holiday Sale 2026",
+      "title": "[Epic 即将免费] Mystery Game 13 - Holiday Sale 2026",
       "url": "https://store.epicgames.com/zh-CN/p/[]",
-      "snippet": "预计 2026-12-27 开放免费领取 · Mystery Game 12 - Holiday Sale 2026",
-      "value_hint": "2026-12-27 解锁免费",
-      "published_at": "2026-12-27",
+      "snippet": "预计 2026-12-28 开放免费领取 · Mystery Game 13 - Holiday Sale 2026",
+      "value_hint": "2026-12-28 解锁免费",
+      "published_at": "2026-12-28",
       "category_hint": "software_media",
       "regions": [
         "global_us",
@@ -185,120 +186,6 @@
         "upcoming"
       ],
       "signal_score": 86
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -95%] Battlefield 3",
-      "url": "https://www.cheapshark.com/redirect?dealID=FhBKK4XJ0dmqH9xN1YideiIrjTWPk6dXxgGVFlJzO7s%3D",
-      "snippet": "Steam 深度史低，好评率 70% · 现价 $1.99",
-      "value_hint": "$1.99（原价 $39.99，-95%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
-      ],
-      "signal_score": 83
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -95%] Battlefield 1",
-      "url": "https://www.cheapshark.com/redirect?dealID=ICV0L0NmwniVHpc4NjfQsDO5gRILOIkqPz05jfxFtCM%3D",
-      "snippet": "Steam 深度史低，好评率 86% · 现价 $1.99",
-      "value_hint": "$1.99（原价 $39.99，-95%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
-      ],
-      "signal_score": 83
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -90%] Disco Elysium - The Final Cut",
-      "url": "https://www.cheapshark.com/redirect?dealID=Uk9pH81%2BgPUwbkh9YzwMnYLT%2B%2FEaktqN8AgwMr6Y2wQ%3D",
-      "snippet": "Steam 深度史低，好评率 92% · 现价 $3.99",
-      "value_hint": "$3.99（原价 $39.99，-90%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
-      ],
-      "signal_score": 82
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -90%] Divinity: Original Sin - Enhanced Edition",
-      "url": "https://www.cheapshark.com/redirect?dealID=vTZ81A14wUS99zrsTQ2UVPE%2BbPMgndYC%2BNJbOgQZ7Fs%3D",
-      "snippet": "Steam 深度史低，好评率 86% · 现价 $3.99",
-      "value_hint": "$3.99（原价 $39.99，-90%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
-      ],
-      "signal_score": 82
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -90%] Against the Storm",
-      "url": "https://www.cheapshark.com/redirect?dealID=SCFDbQ%2Few8Sdwb3b5be2y8x%2F%2FB6v3msLIA4YknqJtwU%3D",
-      "snippet": "Steam 深度史低，好评率 94% · 现价 $2.99",
-      "value_hint": "$2.99（原价 $29.99，-90%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
-      ],
-      "signal_score": 82
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -90%] Deus Ex: Human Revolution - Director's Cut",
-      "url": "https://www.cheapshark.com/redirect?dealID=HhzMJAgQYGZ%2B%2BFPpBG%2BRFcuUQZJO3KXvlnyYYGwGUfU%3D",
-      "snippet": "Steam 深度史低，好评率 91% · 现价 $1.99",
-      "value_hint": "$1.99（原价 $19.99，-90%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
-      ],
-      "signal_score": 82
     },
     {
       "source_id": "devto_free",
@@ -341,60 +228,22 @@
       "signal_score": 81
     },
     {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Add ZexaHosting to hosting platforms list",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/08db83fdd4f18647012a48b1ae6d458fc9194f66",
-      "snippet": "Add ZexaHosting to hosting platforms list Added ZexaHosting to the list of hosting platforms with details about its free tier.",
-      "value_hint": "ADD",
-      "published_at": "2026-12-24T08:14",
-      "category_hint": "ai_cloud",
+      "source_id": "ozbargain_freebies",
+      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
+      "title": "[PC, Epic] Free - Monument Valley 3 @ Epic Games",
+      "url": "https://www.ozbargain.com.au/node/990810",
+      "snippet": "Next freebie from Epic games. As usual, available from 2am AEST. Checkout https://store.epicgames.com/purchase?offers=1-a5a82a0ca37146…",
+      "value_hint": "FREE",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "software_media",
       "regions": [
         "global_us"
       ],
       "matched_keywords": [
-        "add",
         "free",
-        "tier",
+        "game",
+        "epic",
         "ai"
-      ],
-      "signal_score": 80
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -80%] Half-Life",
-      "url": "https://www.cheapshark.com/redirect?dealID=G%2BXAA0GGjaN4wXzRSpEpKtspbGp%2Bz3TJoNnhJI72Bug%3D",
-      "snippet": "Steam 深度史低，好评率 96% · 现价 $1.99",
-      "value_hint": "$1.99（原价 $9.99，-80%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
-      ],
-      "signal_score": 80
-    },
-    {
-      "source_id": "cheapshark_steals",
-      "source_name": "CheapShark Steam 8折以上史低监控",
-      "title": "[Steam -80%] Half-Life 2",
-      "url": "https://www.cheapshark.com/redirect?dealID=Vz5eZMF1sKvs02I4cuEgrGnmM1r%2BkWHig0YMa0lJ0vM%3D",
-      "snippet": "Steam 深度史低，好评率 97% · 现价 $1.99",
-      "value_hint": "$1.99（原价 $9.99，-80%）",
-      "published_at": "2026-12-27",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "steam",
-        "史低"
       ],
       "signal_score": 80
     },
@@ -419,28 +268,6 @@
       "signal_score": 80
     },
     {
-      "source_id": "ozbargain_freebies",
-      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
-      "title": "[PC, Epic] Together After Dark Free @ Epic Games Store",
-      "url": "https://www.ozbargain.com.au/node/990679",
-      "snippet": "Its free, again. Mixed reviews, approximately 52% positive. https://store.steampowered.com/app/2708790/Together_After_Da… The body of your deal is too short. You need at least 10 w…",
-      "value_hint": "FREE",
-      "published_at": "Sat, 26 Dec 2026",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "free",
-        "app",
-        "game",
-        "steam",
-        "epic",
-        "ai"
-      ],
-      "signal_score": 80
-    },
-    {
       "source_id": "cloudflare_blog",
       "source_name": "Cloudflare 官方博客（免费基础设施权益）",
       "title": "What we learned from scaling Git to 40 million repos in 3 months",
@@ -457,25 +284,6 @@
         "free",
         "ai",
         "tier"
-      ],
-      "signal_score": 77
-    },
-    {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
-      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
-      "snippet": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster w…",
-      "value_hint": "GEMINI",
-      "published_at": "",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "gemini",
-        "ai",
-        "developer"
       ],
       "signal_score": 77
     },
@@ -558,6 +366,25 @@
     {
       "source_id": "ozbargain_freebies",
       "source_name": "OzBargain 全球免费软件/数字羊毛专区",
+      "title": "[PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games",
+      "url": "https://www.ozbargain.com.au/node/990864",
+      "snippet": "Welcome to the exhilarating world of Two Skateboards Driving, where you'll embark on a thrilling journey that reaffirms the importance of movement in life. In this captivating simu…",
+      "value_hint": "FREE",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "software_media",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "free",
+        "game",
+        "epic"
+      ],
+      "signal_score": 77
+    },
+    {
+      "source_id": "ozbargain_freebies",
+      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
       "title": "[Android, iOS] Free: Dungeon Landlord: Roguelike (Was $5.99) @ Google Play & Apple App Store",
       "url": "https://www.ozbargain.com.au/node/990714",
       "snippet": "Hi gang, I'm giving away a bunch of promo codes for Dungeon Landlord, a game I've just released on Android and iOS (normally $5.99). If you like Balatro or similar deck building ga…",
@@ -575,21 +402,21 @@
       "signal_score": 77
     },
     {
-      "source_id": "ithome",
-      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
-      "title": "26 年国补 31 日结束：苹果 Apple Watch S12 手表 46mm 版 2578 元",
-      "url": "https://www.ithome.com/1/048/201.htm",
-      "snippet": "苹果 Apple Watch Series 12 开售于 2026 年 9 月，铝金属 GPS 款 46mm 定价 3399 元，今日国补后仅需 2578 元： 京东 Apple Watch Series 12 GPS 款 46 毫米 国补后 2578 元 领 350 元券 Apple Watch Series 12 搭载全新健康感测系统和 S11 芯片，采…",
-      "value_hint": "国补",
-      "published_at": "Sun, 27 Dec 2026",
-      "category_hint": "hardware_deals",
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "snippet": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster w…",
+      "value_hint": "GEMINI",
+      "published_at": "",
+      "category_hint": "ai_cloud",
       "regions": [
-        "cn"
+        "global_us"
       ],
       "matched_keywords": [
-        "国补",
-        "京东",
-        "券"
+        "gemini",
+        "ai",
+        "developer"
       ],
       "signal_score": 77
     },
@@ -610,26 +437,6 @@
         "workers",
         "ai",
         "zero"
-      ],
-      "signal_score": 73
-    },
-    {
-      "source_id": "github_blog",
-      "source_name": "GitHub 官方博客（Copilot / Education / Actions）",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "snippet": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.…",
-      "value_hint": "COPILOT",
-      "published_at": "Thu, 17 Dec 2026",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us",
-        "edu"
-      ],
-      "matched_keywords": [
-        "copilot",
-        "ai",
-        "models"
       ],
       "signal_score": 73
     },
@@ -767,21 +574,41 @@
       "signal_score": 73
     },
     {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Merge pull request #5428 from dannymaster1995-developer/patch-1",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/bf46543389d5555b610e24945f447bdd90b9ea85",
-      "snippet": "Merge pull request #5428 from dannymaster1995-developer/patch-1 Add MailPeel API to the README",
-      "value_hint": "ADD",
-      "published_at": "2026-12-24T15:24",
+      "source_id": "github_blog",
+      "source_name": "GitHub 官方博客（Copilot / Education / Actions）",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "snippet": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.…",
+      "value_hint": "COPILOT",
+      "published_at": "Thu, 17 Dec 2026",
       "category_hint": "ai_cloud",
       "regions": [
-        "global_us"
+        "global_us",
+        "edu"
       ],
       "matched_keywords": [
-        "add",
+        "copilot",
         "ai",
-        "api"
+        "models"
+      ],
+      "signal_score": 73
+    },
+    {
+      "source_id": "ithome",
+      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
+      "title": "追觅京东联合狂促 1 月大加码：追觅 A30 洗地机 1299 → 599 元直降",
+      "url": "https://www.ithome.com/1/048/418.htm",
+      "snippet": "追觅感恩回馈现已开启，京东全系爆品低至 6.66 折，支持至高 3 年保修 + PLUS 180 天只换不修： 点此查看 。 追觅 A30 洗地机日常售价为 1299 元，支持 20000Pa 吸力 + 防毛发缠绕。 现已开启预售，宝贝头图预告 1 月 1 日起限时不高于 599 元： 京东 追觅洗地 机 A30 防缠毛 强贴边 券后 599 元 领 9 折…",
+      "value_hint": "京东",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "hardware_deals",
+      "regions": [
+        "cn"
+      ],
+      "matched_keywords": [
+        "京东",
+        "直降",
+        "券"
       ],
       "signal_score": 73
     },
@@ -919,6 +746,42 @@
       "signal_score": 70
     },
     {
+      "source_id": "devto_ai",
+      "source_name": "Dev.to #ai 免费大模型与工具评测",
+      "title": "Monetizing Node.js APIs for AI Agents with x402 v2 (Base Mainnet USDC): 8 Live Endpoints",
+      "url": "https://dev.to/zarif_islam001/monetizing-nodejs-apis-for-ai-agents-with-x402-v2-base-mainnet-usdc-8-live-endpoints-5892",
+      "snippet": "If you are building tools for autonomous AI agents (Claude, Gemini, LangGraph, CrewAI, or MCP servers), traditional SaaS billing breaks down fast: an agent cannot open Stripe Check…",
+      "value_hint": "API",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "api",
+        "gemini"
+      ],
+      "signal_score": 68
+    },
+    {
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "Loglane",
+      "url": "https://www.producthunt.com/products/polylane",
+      "snippet": "Free Open Source observability for you and your agents Discussion | Link",
+      "value_hint": "FREE",
+      "published_at": "2026-12-27T21:37",
+      "category_hint": "software_media",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "free",
+        "open"
+      ],
+      "signal_score": 68
+    },
+    {
       "source_id": "devto_free",
       "source_name": "Dev.to #free 开发者白嫖与额度分享",
       "title": "Free Servers I Actually Tried: Altare, Uppcoder, Railway, Oracle",
@@ -995,59 +858,96 @@
       "signal_score": 68
     },
     {
-      "source_id": "v2ex_deals",
-      "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
-      "title": "出点 gpt pro100 免费一个月优惠码",
-      "url": "https://www.v2ex.com/t/1267804#reply3",
-      "snippet": "官方的优惠码，1 个月免费，走网页端，要绑卡 31 号前要用 400 一个 tg 联系：QGxvcnl1MTMzNw==",
-      "value_hint": "免费",
-      "published_at": "2026-12-26T08:34",
+      "source_id": "hn_free",
+      "source_name": "Hacker News 免费工具与开发者福利",
+      "title": "Free Yahoo Mail to make Personalized Ads mandatory for EU users starting 2027",
+      "url": "https://uk.help.yahoo.com/kb/SLN37406.html",
+      "snippet": "Free Yahoo Mail to make Personalized Ads mandatory for EU users starting 2027",
+      "value_hint": "HN 线索",
+      "published_at": "2026-12-28",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "matched_keywords": [
+        "free",
+        "ai"
+      ],
+      "signal_score": 68
+    },
+    {
+      "source_id": "hn_free",
+      "source_name": "Hacker News 免费工具与开发者福利",
+      "title": "Is it still worth spending years learning something when AI learns it faster?",
+      "url": "https://news.ycombinator.com/item?id=51083017",
+      "snippet": "I am an engineering student and I have been into robotics about 3 years. I am still learning, but lately i have been having a hard time committing to anything that takes years to g…",
+      "value_hint": "HN 线索",
+      "published_at": "2026-12-28",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "matched_keywords": [
+        "student",
+        "ai"
+      ],
+      "signal_score": 68
+    },
+    {
+      "source_id": "hn_free",
+      "source_name": "Hacker News 免费工具与开发者福利",
+      "title": "Our company deleted all email and cutover to FreeScout [video]",
+      "url": "https://www.youtube.com/watch?v=D3CrEvUMrT0",
+      "snippet": "Our company deleted all email and cutover to FreeScout [video]",
+      "value_hint": "HN 线索",
+      "published_at": "2026-12-28",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "matched_keywords": [
+        "free",
+        "ai"
+      ],
+      "signal_score": 68
+    },
+    {
+      "source_id": "ozbargain_freebies",
+      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
+      "title": "Free Printable Family Escape Room PDF @ Tidy Plan Sheets via Payhip",
+      "url": "https://www.ozbargain.com.au/node/990826",
+      "snippet": "2nd time posting, let me know if i missed anything. boxing day sale - game with kids sorry unsure what else i should write here >_< btw their other items are mostly $0.99 (boxing d…",
+      "value_hint": "FREE",
+      "published_at": "Mon, 28 Dec 2026",
       "category_hint": "software_media",
       "regions": [
-        "cn",
         "global_us"
       ],
       "matched_keywords": [
-        "免费",
-        "优惠"
+        "free",
+        "game"
       ],
       "signal_score": 68
     },
     {
-      "source_id": "hn_free",
-      "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Show HN: Lullkin – Local-first 3 AM baby tracker with free CloudKit family sync",
-      "url": "https://stringzhao.life/lullkin",
-      "snippet": "Show HN: Lullkin – Local-first 3 AM baby tracker with free CloudKit family sync",
-      "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
-      "category_hint": "ai_cloud",
+      "source_id": "indiegamebundles",
+      "source_name": "IndieGameBundles 限免与慈善包",
+      "title": "Monument Valley 3 Is FREE on Epic Games Store for 24 Hours!",
+      "url": "https://www.indiegamebundles.com/monument-valley-3-is-free-on-epic-games-store/",
+      "snippet": "The beautiful puzzle adventure from ustwo games is available to claim for just 24 hours, and once added to your library, it's yours to keep forever. The post Monument Valley 3 Is F…",
+      "value_hint": "FREE",
+      "published_at": "Sun, 27 Dec 2026",
+      "category_hint": "software_media",
       "regions": [
         "global_us",
-        "edu"
+        "cn"
       ],
       "matched_keywords": [
         "free",
-        "cloud"
-      ],
-      "signal_score": 68
-    },
-    {
-      "source_id": "hn_free",
-      "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Open Grind – free and open source Grindr client",
-      "url": "https://opengrind.org",
-      "snippet": "Open Grind – free and open source Grindr client",
-      "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us",
-        "edu"
-      ],
-      "matched_keywords": [
-        "free",
-        "open"
+        "epic"
       ],
       "signal_score": 68
     },
@@ -1128,20 +1028,21 @@
       "signal_score": 68
     },
     {
-      "source_id": "ozbargain_freebies",
-      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
-      "title": "Free Hungry Jack's Cheeseburger (In-Store or via Drive-Thru) or with $1 Minimum Spend Online (NBL27 Round 14) @Hungry Jack's App",
-      "url": "https://www.ozbargain.com.au/node/990660",
-      "snippet": "Big shout-out to all Hungry Jack's staff for their excellent customer service with all these free cheeseburgers, and for tonight's codeword, which is FEARLESS . BUT… why jump throu…",
-      "value_hint": "FREE",
-      "published_at": "Sat, 26 Dec 2026",
+      "source_id": "sspai",
+      "source_name": "少数派（App 限免 / 会员权益 / 数码攻略）",
+      "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+      "url": "https://sspai.com/post/121734",
+      "snippet": "国补带动销售超 2.4 万亿，将优化实施机制 黄仁勋称英伟达将成为前沿模型公司 北京移动默认关闭境外来电与短信接收功能 黑客借 AI 攻击银企直联账户，有企业被盗数百万元 央行发布多用途预付卡新规，首次将虚拟卡纳入监管 亚马逊因顾虑合作关系放弃刻画 Sam Altman 电影 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "value_hint": "国补",
+      "published_at": "Mon, 28 Dec 2026",
       "category_hint": "software_media",
       "regions": [
+        "cn",
         "global_us"
       ],
       "matched_keywords": [
-        "free",
-        "app"
+        "国补",
+        "ai"
       ],
       "signal_score": 68
     },
@@ -1241,6 +1142,24 @@
       "signal_score": 66
     },
     {
+      "source_id": "github_public_apis",
+      "source_name": "GitHub public-apis 免费公开 API 动态",
+      "title": "Merge pull request #10756 from mjhomer/add-webchecks-mcp",
+      "url": "https://github.com/public-apis/public-apis/commit/54b755030ec2e685c3e81059846be87005593c5d",
+      "snippet": "Merge pull request #10756 from mjhomer/add-webchecks-mcp Add Web checks MCP",
+      "value_hint": "ADD",
+      "published_at": "2026-12-27T07:29",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add",
+        "merge"
+      ],
+      "signal_score": 64
+    },
+    {
       "source_id": "huggingface_blog",
       "source_name": "Hugging Face 官方动态（免费模型与算力）",
       "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
@@ -1275,6 +1194,24 @@
       "matched_keywords": [
         "open",
         "model"
+      ],
+      "signal_score": 64
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Merge pull request #5447 from validbounce/add-validbounce",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/8fb488327788946a77e1e5f9601a21e0912055b1",
+      "snippet": "Merge pull request #5447 from validbounce/add-validbounce Add ValidBounce to Email",
+      "value_hint": "ADD",
+      "published_at": "2026-12-27T19:29",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add",
+        "ai"
       ],
       "signal_score": 64
     },
@@ -1334,24 +1271,6 @@
       "signal_score": 64
     },
     {
-      "source_id": "github_public_apis",
-      "source_name": "GitHub public-apis 免费公开 API 动态",
-      "title": "Merge pull request #10756 from mjhomer/add-webchecks-mcp",
-      "url": "https://github.com/public-apis/public-apis/commit/54b755030ec2e685c3e81059846be87005593c5d",
-      "snippet": "Merge pull request #10756 from mjhomer/add-webchecks-mcp Add Web checks MCP",
-      "value_hint": "ADD",
-      "published_at": "2026-12-27T07:29",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "add",
-        "merge"
-      ],
-      "signal_score": 64
-    },
-    {
       "source_id": "supabase_blog",
       "source_name": "Supabase 官方动态",
       "title": "Supabase MCP now supports managed authorization in ChatGPT",
@@ -1367,42 +1286,6 @@
       "matched_keywords": [
         "ai",
         "auth"
-      ],
-      "signal_score": 64
-    },
-    {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Merge pull request #5410 from hyjobs/patch-1",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/7b69d30e96ea985cb62a790ac804bec7434161ac",
-      "snippet": "Merge pull request #5410 from hyjobs/patch-1 Add HyJobs API to the list of resources",
-      "value_hint": "ADD",
-      "published_at": "2026-12-24T15:22",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "add",
-        "api"
-      ],
-      "signal_score": 64
-    },
-    {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Merge pull request #5433 from saif-spec/patch-1",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/e5515cf6fc769d7d482a3ce9c3be0892604c97d8",
-      "snippet": "Merge pull request #5433 from saif-spec/patch-1 Update IPWho.org listing",
-      "value_hint": "AI",
-      "published_at": "2026-12-24T09:07",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai",
-        "update"
       ],
       "signal_score": 64
     },
@@ -1479,76 +1362,21 @@
       "signal_score": 64
     },
     {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "GPT-6.2 Cyber",
-      "url": "https://www.producthunt.com/products/openai",
-      "snippet": "OpenAI's security model for exploits, patches and binaries Discussion | Link",
-      "value_hint": "OPEN",
-      "published_at": "2026-12-27T04:09",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "open",
-        "ai"
-      ],
-      "signal_score": 64
-    },
-    {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "Second Brain for AI 4.2",
-      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
-      "snippet": "One open-source memory for Claude, ChatGPT and Cursor Discussion | Link",
-      "value_hint": "OPEN",
-      "published_at": "2026-12-27T04:09",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "open",
-        "ai"
-      ],
-      "signal_score": 64
-    },
-    {
       "source_id": "hn_free",
       "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Ask HN: Do you have a favorite AI model for programming? Why?",
-      "url": "https://news.ycombinator.com/item?id=51072284",
-      "snippet": "There are some folks who claim they only use whatever was released most recently, regardless of lab, though I don't fully understand why you'd want change your tools more often tha…",
+      "title": "Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?",
+      "url": "https://news.ycombinator.com/item?id=51081334",
+      "snippet": "I am interested in trying out Google's AI offerings for development purposes, but I've seen too many instances of peoples' Google accounts being frozen or nuked for running afoul o…",
       "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
+      "published_at": "2026-12-28",
       "category_hint": "ai_cloud",
       "regions": [
         "global_us",
         "edu"
       ],
       "matched_keywords": [
-        "ai",
-        "tool"
-      ],
-      "signal_score": 64
-    },
-    {
-      "source_id": "appinn",
-      "source_name": "小众软件（限免工具与效率白嫖）",
-      "title": "离谱，把 1MB 文件压成 5GB 的开源软件 Evihcra",
-      "url": "https://www.appinn.com/evihcra/",
-      "snippet": "前几天有同学问我：为什么最近都没有那种没用软件推荐了？是啊，好久没推荐这可太没用了的软件了，今天它来了。 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据 这个工具是在没什么用，所以我用",
-      "value_hint": "开源",
-      "published_at": "Sun, 27 Dec 2026",
-      "category_hint": "software_media",
-      "regions": [
-        "cn",
-        "global_us"
-      ],
-      "matched_keywords": [
-        "开源",
-        "工具"
+        "api",
+        "ai"
       ],
       "signal_score": 64
     },
@@ -1568,6 +1396,25 @@
       "matched_keywords": [
         "bundle",
         "steam"
+      ],
+      "signal_score": 64
+    },
+    {
+      "source_id": "appinn",
+      "source_name": "小众软件（限免工具与效率白嫖）",
+      "title": "离谱，把 1MB 文件压成 5GB 的开源软件 Evihcra",
+      "url": "https://www.appinn.com/evihcra/",
+      "snippet": "前几天有同学问我：为什么最近都没有那种没用软件推荐了？是啊，好久没推荐这可太没用了的软件了，今天它来了。 不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据 这个工具是在没什么用，所以我用",
+      "value_hint": "开源",
+      "published_at": "Sun, 27 Dec 2026",
+      "category_hint": "software_media",
+      "regions": [
+        "cn",
+        "global_us"
+      ],
+      "matched_keywords": [
+        "开源",
+        "工具"
       ],
       "signal_score": 64
     },
@@ -1627,19 +1474,19 @@
       "signal_score": 59
     },
     {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
-      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
-      "snippet": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators …",
-      "value_hint": "GEMINI",
-      "published_at": "",
+      "source_id": "devto_ai",
+      "source_name": "Dev.to #ai 免费大模型与工具评测",
+      "title": "High-Income Skills You Can Learn Free in 2027 (And Where to Start)",
+      "url": "https://dev.to/waqas_d5c0f80e4d914b535f4/high-income-skills-you-can-learn-free-in-2027-and-where-to-start-45ck",
+      "snippet": "\"High-income skill\" is a phrase that gets abused. No skill guarantees income, and the same skill pays very differently depending on your niche, communication, and proof of work. Wh…",
+      "value_hint": "FREE",
+      "published_at": "Mon, 28 Dec 2026",
       "category_hint": "ai_cloud",
       "regions": [
         "global_us"
       ],
       "matched_keywords": [
-        "gemini"
+        "free"
       ],
       "signal_score": 59
     },
@@ -1662,66 +1509,13 @@
       "signal_score": 59
     },
     {
-      "source_id": "devto_ai",
-      "source_name": "Dev.to #ai 免费大模型与工具评测",
-      "title": "10 Free Client-Side Security, MCP & DevOps Tools (Zero Signup, Zero Server Upload)",
-      "url": "https://dev.to/asahbi_c5/10-free-client-side-security-mcp-devops-tools-zero-signup-zero-server-upload-33nh",
-      "snippet": "When you're debugging a Stripe webhook HMAC signature, auditing a .github/workflows/ci.yml file, or checking an MCP server's tools/list schema for tool poisoning, the last thing yo…",
-      "value_hint": "FREE",
-      "published_at": "Sun, 27 Dec 2026",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "free"
-      ],
-      "signal_score": 59
-    },
-    {
-      "source_id": "hn_free",
-      "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Made a free pour-over app (iOS / web)",
-      "url": "https://news.ycombinator.com/item?id=51072731",
-      "snippet": "Wanted a timer right next to my recipe when I brew, and since I'm a developer anyway I figured I'd build one myself. I know there are already plenty of pour-over apps out there, I …",
-      "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us",
-        "edu"
-      ],
-      "matched_keywords": [
-        "free"
-      ],
-      "signal_score": 59
-    },
-    {
-      "source_id": "hn_free",
-      "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Torrentech.org – Electronic Music Freex",
-      "url": "https://www.torrentech.org/",
-      "snippet": "Torrentech.org – Electronic Music Freex",
-      "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us",
-        "edu"
-      ],
-      "matched_keywords": [
-        "free"
-      ],
-      "signal_score": 59
-    },
-    {
-      "source_id": "appinn",
-      "source_name": "小众软件（限免工具与效率白嫖）",
-      "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月27日",
-      "url": "https://www.appinn.com/eggs-christmas-2026/",
-      "snippet": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
+      "source_id": "v2ex_deals",
+      "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
+      "title": "出一台紫色 iphone17",
+      "url": "https://www.v2ex.com/t/1268160#reply2",
+      "snippet": "2026.1.1 购于成都万象城 带 Apple Care（可退） 国行 256G 外观无磨损无磕碰完美成色（因官方原因属于召回批次，免费更换了电池和外壳，充电次数 0 次） 暂定价格：4500 价格可聊、成都可面交。 Base64:TW9PTjFnaHRPcno=",
       "value_hint": "免费",
-      "published_at": "Sun, 27 Dec 2026",
+      "published_at": "2026-12-28T05:55",
       "category_hint": "software_media",
       "regions": [
         "cn",
@@ -1733,20 +1527,55 @@
       "signal_score": 59
     },
     {
-      "source_id": "indiegamebundles",
-      "source_name": "IndieGameBundles 限免与慈善包",
-      "title": "Green Man Gaming Tons of Guns Bundle – 9 Retro FPS Games for Just $10",
-      "url": "https://www.indiegamebundles.com/green-man-gaming-tons-of-guns-bundle-9-retro-fps-games-for-just-10/",
-      "snippet": "Green Man Gaming is back with another explosive deal! The new Tons of Guns Bundle packs nine PC games into eight selections for just $10, featuring a collection of retro-inspired s…",
-      "value_hint": "BUNDLE",
-      "published_at": "Wed, 23 Dec 2026",
+      "source_id": "v2ex_deals",
+      "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
+      "title": "长期收 Claude、Gemini 等平台 订阅赠送的 API Key",
+      "url": "https://www.v2ex.com/t/1264926#reply11",
+      "snippet": "长期收 Claude、Gemini 等平台 订阅赠送的 API Key TG",
+      "value_hint": "送",
+      "published_at": "2026-12-28T03:52",
       "category_hint": "software_media",
       "regions": [
-        "global_us",
-        "cn"
+        "cn",
+        "global_us"
       ],
       "matched_keywords": [
-        "bundle"
+        "送"
+      ],
+      "signal_score": 59
+    },
+    {
+      "source_id": "v2ex_deals",
+      "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
+      "title": "出一个 Google AI Pro 年费账号（5TB，到 2027 年 11 月）",
+      "url": "https://www.v2ex.com/t/1268108#reply4",
+      "snippet": "自用小号，闲置了，出掉回血。 订阅：Google AI Pro 年费，黑五活动价 $99.99 购买（原价 $199.99/年），2026 年 11 月开通，有效期到 2027 年 11 月 25 日，到期不自动续费，无自动退费问题 权益：Gemini Advanced、5TB 存储、Antigravity / Gemini CLI 的 Pro 额度等 Pr…",
+      "value_hint": "额度",
+      "published_at": "2026-12-28T03:16",
+      "category_hint": "software_media",
+      "regions": [
+        "cn",
+        "global_us"
+      ],
+      "matched_keywords": [
+        "额度"
+      ],
+      "signal_score": 59
+    },
+    {
+      "source_id": "ozbargain_freebies",
+      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
+      "title": "Missing Link (2019) - Free to Stream with Ads @ YouTube Movies & TV Channel",
+      "url": "https://www.ozbargain.com.au/node/990870",
+      "snippet": "The charismatic Sir Lionel Frost considers himself to be the world's foremost investigator of myths and monsters. The trouble is none of his small-minded high-society peers seems t…",
+      "value_hint": "FREE",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "software_media",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "free"
       ],
       "signal_score": 59
     },
@@ -1785,50 +1614,34 @@
       "signal_score": 59
     },
     {
-      "source_id": "ozbargain_freebies",
-      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
-      "title": "[NSW] Free Bottle of Water When Charging at Tesla Supercharger Location at Hamilton Valley (Albury) @ Tesla",
-      "url": "https://www.ozbargain.com.au/node/990709",
-      "snippet": "Drove from Melbourne to Sydney in an EV yesterday (Boxing Day), it was very busy at the Albury supercharger location so we went along to an alternative site at Hamilton Valley abou…",
-      "value_hint": "FREE",
-      "published_at": "Sun, 27 Dec 2026",
-      "category_hint": "software_media",
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "snippet": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators …",
+      "value_hint": "GEMINI",
+      "published_at": "",
+      "category_hint": "ai_cloud",
       "regions": [
         "global_us"
       ],
       "matched_keywords": [
-        "free"
+        "gemini"
       ],
       "signal_score": 59
     },
     {
-      "source_id": "ozbargain_freebies",
-      "source_name": "OzBargain 全球免费软件/数字羊毛专区",
-      "title": "Free $0.26 Cashback for Hotel Click at Trivago (1 Transaction Every 7 Days Per Member) @ TopCashback AU",
-      "url": "https://www.ozbargain.com.au/node/990542",
-      "snippet": "Merry Boxing Day! 🎁 A quick reminder for you Trivago Click Hunters! For those of you that missed out on the $0.30 upsize from the other day, the click rate has been changed from $0…",
-      "value_hint": "FREE",
-      "published_at": "Sat, 26 Dec 2026",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "free"
-      ],
-      "signal_score": 59
-    },
-    {
-      "source_id": "ithome",
-      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
-      "title": "比亚迪发布天神之眼 C 城市领航（视觉版）：即日起开启推送，300 万用户可终身免费使用",
-      "url": "https://www.ithome.com/1/048/226.htm",
-      "snippet": "IT之家 12 月 27 日消息，在今晚举行的比亚迪智能化发布会上，比亚迪正式发布了天神之眼 C 城市领航（视觉版）， 即日起开启分批 OTA 推送，覆盖 300 万用户，并承诺终身免费。 比亚迪强调，此次推出的是城市领航功能，而非此前规划的记忆领航功能。过去，天神之眼 C 为“智驾平权”而来，如今则要实现“城市领航平权”。 据介绍，依托海量数据积累和模型训…",
+      "source_id": "appinn",
+      "source_name": "小众软件（限免工具与效率白嫖）",
+      "title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
+      "url": "https://www.appinn.com/epic-monument-valley-3-free/",
+      "snippet": "今天的赛博领鸡蛋，Epic 限时免费送出著名的解谜游戏 《纪念碑谷 3》（Monument Valley 3）。这次送的是 Windows 电脑版，只有 24 小时，领取后永久入库。 领取截止：北京时",
       "value_hint": "免费",
-      "published_at": "Sun, 27 Dec 2026",
-      "category_hint": "hardware_deals",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "software_media",
       "regions": [
-        "cn"
+        "cn",
+        "global_us"
       ],
       "matched_keywords": [
         "免费"
@@ -1836,94 +1649,39 @@
       "signal_score": 59
     },
     {
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face 官方动态（免费模型与算力）",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "snippet": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "value_hint": "MODEL",
-      "published_at": "Thu, 17 Dec 2026",
-      "category_hint": "ai_cloud",
+      "source_id": "appinn",
+      "source_name": "小众软件（限免工具与效率白嫖）",
+      "title": "每日赛博领鸡蛋（2026 圣诞特别版）12月27日",
+      "url": "https://www.appinn.com/eggs-christmas-2026/",
+      "snippet": "Epic 圣诞送游戏活动又来了！今年圣诞活动期间，电脑端的每日神秘游戏通常在北京时间 0 点更换，一款只送 24 小时。免费领取后可保留在游戏库中。青小蛙会每天更新这篇文章。 最后更新：2026 年",
+      "value_hint": "免费",
+      "published_at": "Sun, 27 Dec 2026",
+      "category_hint": "software_media",
       "regions": [
-        "global_us",
-        "cn"
+        "cn",
+        "global_us"
       ],
       "matched_keywords": [
-        "model"
+        "免费"
       ],
-      "signal_score": 55
+      "signal_score": 59
     },
     {
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face 官方动态（免费模型与算力）",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "snippet": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "value_hint": "OPEN",
-      "published_at": "Thu, 17 Dec 2026",
-      "category_hint": "ai_cloud",
+      "source_id": "ithome",
+      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
+      "title": "1499 元：华硕 MQ14FCKV 便携显示器开启预约，14 英寸 WUXGA OLED 面板",
+      "url": "https://www.ithome.com/1/048/417.htm",
+      "snippet": "IT之家 12 月 28 日消息，华硕 MQ14FCKV 便携显示器现已在京东开启预约， 新品定价 1499 元 ，采用 14 英寸 OLED 面板。 据介绍，这款显示器采用铝合金机身，重量仅 480g，最薄处仅 8mm，采用 OLED 面板， 分辨率为 WUXGA（1920*1200） ，覆盖 100% DCI-P3 色域，ΔE＜2，对比度可达 10000…",
+      "value_hint": "京东",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "hardware_deals",
       "regions": [
-        "global_us",
         "cn"
       ],
       "matched_keywords": [
-        "open"
+        "京东"
       ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face 官方动态（免费模型与算力）",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "snippet": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "value_hint": "MODEL",
-      "published_at": "Tue, 15 Dec 2026",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "model"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face 官方动态（免费模型与算力）",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "snippet": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "value_hint": "OPEN",
-      "published_at": "Thu, 10 Dec 2026",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "open"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "huggingface_blog",
-      "source_name": "Hugging Face 官方动态（免费模型与算力）",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "snippet": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "value_hint": "MODEL",
-      "published_at": "Wed, 09 Dec 2026",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "matched_keywords": [
-        "model"
-      ],
-      "signal_score": 55
+      "signal_score": 59
     },
     {
       "source_id": "cloudflare_blog",
@@ -2034,6 +1792,215 @@
       "signal_score": 55
     },
     {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face 官方动态（免费模型与算力）",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "snippet": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "value_hint": "MODEL",
+      "published_at": "Thu, 17 Dec 2026",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "matched_keywords": [
+        "model"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face 官方动态（免费模型与算力）",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "snippet": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "value_hint": "OPEN",
+      "published_at": "Thu, 17 Dec 2026",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "matched_keywords": [
+        "open"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face 官方动态（免费模型与算力）",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "snippet": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "value_hint": "MODEL",
+      "published_at": "Tue, 15 Dec 2026",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "matched_keywords": [
+        "model"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face 官方动态（免费模型与算力）",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "snippet": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "value_hint": "OPEN",
+      "published_at": "Thu, 10 Dec 2026",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "matched_keywords": [
+        "open"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face 官方动态（免费模型与算力）",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "snippet": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "value_hint": "MODEL",
+      "published_at": "Wed, 09 Dec 2026",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "matched_keywords": [
+        "model"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Merge pull request #5458 from prontaro-dev/patch-1",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/6ddba269b0ce8f68c396ae86090d20398b65fa7a",
+      "snippet": "Merge pull request #5458 from prontaro-dev/patch-1 Add Prontaro to tunneling services list",
+      "value_hint": "ADD",
+      "published_at": "2026-12-28T05:10",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Add Prontaro to tunneling services list",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/3a09412bc3f6b81f789a4e8560153c0137873ca1",
+      "snippet": "Add Prontaro to tunneling services list Adding prontaro toolkit",
+      "value_hint": "ADD",
+      "published_at": "2026-12-27T20:25",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Merge pull request #5441 from thegeorgekats/patch-1",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/c50be883e3841de4aced1e6a39bb82a25cfc7861",
+      "snippet": "Merge pull request #5441 from thegeorgekats/patch-1 Add Lemongraph to Issue Tracking and Project Management",
+      "value_hint": "ADD",
+      "published_at": "2026-12-27T19:31",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Merge pull request #5445 from ignaciovigna/add-ezdis-messaging",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/53459cbe3da9cc3637bb6f5ce8490322952ba81a",
+      "snippet": "Merge pull request #5445 from ignaciovigna/add-ezdis-messaging Add EzDIS to Messaging and Streaming",
+      "value_hint": "ADD",
+      "published_at": "2026-12-27T19:27",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Merge pull request #5448 from kosytedy/patch-1",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/472133c9746a9248cf0fc60193aa1c0395443d66",
+      "snippet": "Merge pull request #5448 from kosytedy/patch-1 Update README.md",
+      "value_hint": "UPDATE",
+      "published_at": "2026-12-27T19:25",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "update"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Merge pull request #5449 from haydenjames/haydenjames-patch-1",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/254a907e5525c63b095e1f4735835d91e2ae6788",
+      "snippet": "Merge pull request #5449 from haydenjames/haydenjames-patch-1 Add Vetter",
+      "value_hint": "ADD",
+      "published_at": "2026-12-27T19:24",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "github_free_for_dev",
+      "source_name": "GitHub free-for.dev 开发者免费云与工具",
+      "title": "Merge pull request #5451 from AceitunoIO/patch-1",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/e911200f8f21b33395bdbeea5257dce3b780e52d",
+      "snippet": "Merge pull request #5451 from AceitunoIO/patch-1 Add Aceituno",
+      "value_hint": "ADD",
+      "published_at": "2026-12-27T19:23",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "add"
+      ],
+      "signal_score": 55
+    },
+    {
       "source_id": "github_blog",
       "source_name": "GitHub 官方博客（Copilot / Education / Actions）",
       "title": "These are the Copilot skills GitHub employees use every day",
@@ -2081,108 +2048,6 @@
       "regions": [
         "global_us",
         "edu"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
-      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
-      "snippet": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/d…",
-      "value_hint": "AI",
-      "published_at": "",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "snippet": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent De…",
-      "value_hint": "AI",
-      "published_at": "",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "Using decision models with A2UI",
-      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
-      "snippet": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
-      "value_hint": "AI",
-      "published_at": "",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
-      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
-      "snippet": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analyti…",
-      "value_hint": "AI",
-      "published_at": "",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
-      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
-      "snippet": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity def…",
-      "value_hint": "AI",
-      "published_at": "",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "google_dev_blog",
-      "source_name": "Google Developers 官方动态",
-      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-      "snippet": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available o…",
-      "value_hint": "AI",
-      "published_at": "",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
       ],
       "matched_keywords": [
         "ai"
@@ -2401,70 +2266,121 @@
       "signal_score": 55
     },
     {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Merge pull request #5436 from BobanMit/patch-1",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/7df304ca154736d5f31e81adb7b193c7404c298f",
-      "snippet": "Merge pull request #5436 from BobanMit/patch-1 Update README.md for Valinvo",
-      "value_hint": "UPDATE",
-      "published_at": "2026-12-24T15:31",
-      "category_hint": "ai_cloud",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "Learning Loop Lab",
+      "url": "https://www.producthunt.com/products/learning-loop-lab",
+      "snippet": "AI with moving diagrams Discussion | Link",
+      "value_hint": "AI",
+      "published_at": "2026-12-27T22:55",
+      "category_hint": "software_media",
       "regions": [
         "global_us"
       ],
       "matched_keywords": [
-        "update"
+        "ai"
       ],
       "signal_score": 55
     },
     {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Merge pull request #5434 from cqt470/patch-1",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/230ca1c5b75eaca4c390deb98e19d07cddac3f1b",
-      "snippet": "Merge pull request #5434 from cqt470/patch-1 Add ZexaHosting to hosting platforms list",
-      "value_hint": "ADD",
-      "published_at": "2026-12-24T15:30",
-      "category_hint": "ai_cloud",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "Traversal: Remote Desktop",
+      "url": "https://www.producthunt.com/products/traversal-remote-desktop",
+      "snippet": "Remote Desktop for Mac on iPhone Discussion | Link",
+      "value_hint": "MAC",
+      "published_at": "2026-12-27T23:20",
+      "category_hint": "software_media",
       "regions": [
         "global_us"
       ],
       "matched_keywords": [
-        "add"
+        "mac"
       ],
       "signal_score": 55
     },
     {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Update README.md for Valinvo",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/f32f013032e2689ca9159fadc381f725cdea7f2f",
-      "snippet": "Update README.md for Valinvo",
-      "value_hint": "UPDATE",
-      "published_at": "2026-12-24T10:01",
-      "category_hint": "ai_cloud",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "Canva Dream Lab",
+      "url": "https://www.producthunt.com/products/canva",
+      "snippet": "Canva's rebuilt AI studio for image, video and audio Discussion | Link",
+      "value_hint": "AI",
+      "published_at": "2026-12-27T23:19",
+      "category_hint": "software_media",
       "regions": [
         "global_us"
       ],
       "matched_keywords": [
-        "update"
+        "ai"
       ],
       "signal_score": 55
     },
     {
-      "source_id": "github_free_for_dev",
-      "source_name": "GitHub free-for.dev 开发者免费云与工具",
-      "title": "Update IPWho.org listing",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/c2e4ca1db422794cf5e6490aa673cebe5f0287a3",
-      "snippet": "Update IPWho.org listing",
-      "value_hint": "UPDATE",
-      "published_at": "2026-12-24T07:10",
-      "category_hint": "ai_cloud",
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "ElevenLabs Voice Design v4",
+      "url": "https://www.producthunt.com/products/elevenlabs",
+      "snippet": "Create realistic AI voices from a simple text description Discussion | Link",
+      "value_hint": "AI",
+      "published_at": "2026-12-27T23:30",
+      "category_hint": "software_media",
       "regions": [
         "global_us"
       ],
       "matched_keywords": [
-        "update"
+        "ai"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "T3 Code v0.1.18",
+      "url": "https://www.producthunt.com/products/t3-code",
+      "snippet": "Run all your coding agents from one open source app Discussion | Link",
+      "value_hint": "OPEN",
+      "published_at": "2026-12-27T23:28",
+      "category_hint": "software_media",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "open"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "Vercel Racing Club",
+      "url": "https://www.producthunt.com/products/vercel",
+      "snippet": "Race against drivers trained by leading AI models Discussion | Link",
+      "value_hint": "AI",
+      "published_at": "2026-12-27T13:45",
+      "category_hint": "software_media",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "producthunt",
+      "source_name": "Product Hunt 每日免费新工具与限时福利",
+      "title": "SolidCraft",
+      "url": "https://www.producthunt.com/products/solidcraft",
+      "snippet": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+      "value_hint": "OPEN",
+      "published_at": "2026-12-27T22:36",
+      "category_hint": "software_media",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "open"
       ],
       "signal_score": 55
     },
@@ -2555,149 +2471,13 @@
       "signal_score": 55
     },
     {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "Traversal: Remote Desktop",
-      "url": "https://www.producthunt.com/products/traversal-remote-desktop",
-      "snippet": "Remote Desktop for Mac on iPhone Discussion | Link",
-      "value_hint": "MAC",
-      "published_at": "2026-12-27T04:11",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "mac"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "ElevenLabs Voice Design v4",
-      "url": "https://www.producthunt.com/products/elevenlabs-academy",
-      "snippet": "Create realistic AI voices from a simple text description Discussion | Link",
-      "value_hint": "AI",
-      "published_at": "2026-12-27T04:11",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "Learning Loop Lab",
-      "url": "https://www.producthunt.com/products/learning-loop-lab",
-      "snippet": "AI with moving diagrams Discussion | Link",
-      "value_hint": "AI",
-      "published_at": "2026-12-27T04:19",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "T3 Code v0.1.18",
-      "url": "https://www.producthunt.com/products/t3-code",
-      "snippet": "Run all your coding agents from one open source app Discussion | Link",
-      "value_hint": "OPEN",
-      "published_at": "2026-12-27T04:17",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "open"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "Canva Dream Lab",
-      "url": "https://www.producthunt.com/products/canva",
-      "snippet": "Canva's rebuilt AI studio for image, video and audio Discussion | Link",
-      "value_hint": "AI",
-      "published_at": "2026-12-27T04:11",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "producthunt",
-      "source_name": "Product Hunt 每日免费新工具与限时福利",
-      "title": "Google Stitch Skills",
-      "url": "https://www.producthunt.com/products/stitch-by-google",
-      "snippet": "Give AI coding agents the power of Google Stitch Discussion | Link",
-      "value_hint": "AI",
-      "published_at": "2026-12-27T00:19",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "devto_ai",
-      "source_name": "Dev.to #ai 免费大模型与工具评测",
-      "title": "I built an open-source Instagram MCP server so Claude can schedule Reels & reply to DMs 🤯",
-      "url": "https://dev.to/ankurfulzele21/i-built-an-open-source-instagram-mcp-server-so-claude-can-schedule-reels-reply-to-dms-288d",
-      "snippet": "Last week I connected Claude directly to Instagram without pasting a single API key into chat. It schedules vertical MP4 Reels, sets up keyword comment-to-DM replies, lets me appro…",
-      "value_hint": "API",
-      "published_at": "Sun, 27 Dec 2026",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "api"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "devto_ai",
-      "source_name": "Dev.to #ai 免费大模型与工具评测",
-      "title": "Playwright MCP find vs Snapshot: 3.2x to 267x Fewer Tokens",
-      "url": "https://dev.to/garyparker/playwright-mcp-find-vs-snapshot-32x-to-267x-fewer-tokens-332f",
-      "snippet": "Searching for the exact text with browser_find used fewer tokens than a full snapshot on all 10 page types I tested, from 3.2 times fewer on a web form to 267 times fewer on an API…",
-      "value_hint": "API",
-      "published_at": "Sun, 27 Dec 2026",
-      "category_hint": "ai_cloud",
-      "regions": [
-        "global_us"
-      ],
-      "matched_keywords": [
-        "api"
-      ],
-      "signal_score": 55
-    },
-    {
       "source_id": "v2ex_deals",
       "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
-      "title": "95 出山姆会员，20271205 到期",
-      "url": "https://www.v2ex.com/t/1267953#reply1",
-      "snippet": "有意可+v: echo 'Z2F2aW4xMjM2Cg==' | base64 -d",
+      "title": "收京东 PLUS 积分、家政，京东会员都有",
+      "url": "https://www.v2ex.com/t/1268092#reply0",
+      "snippet": "vx:NzgxMTE1MTAx(base64)",
       "value_hint": "会员",
-      "published_at": "2026-12-27T07:45",
+      "published_at": "2026-12-28T02:15",
       "category_hint": "software_media",
       "regions": [
         "cn",
@@ -2712,10 +2492,10 @@
       "source_id": "v2ex_deals",
       "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
       "title": "流心柿饼送给老哥们，祝大家在即将到来的 2027 年柿柿如意～",
-      "url": "https://www.v2ex.com/t/1267368#reply87",
+      "url": "https://www.v2ex.com/t/1267368#reply91",
       "snippet": "各位 V 友老哥，又又又来给大家送福利啦。 承蒙大家关照，几年前的时候宣传了一波收到了老哥们的支持。 本次不多说直接放福利 ，在评论下回复 [祝 V 友们柿柿如意，身体健康，财源广进] 就有机会获取一份试吃装。 抽奖截止日放到 31 日，抽 10 位老哥，也算是 2026 年收尾的一个小小福利。 如果有老哥喜欢吃流心柿饼的等不及开奖的话也可以自助拍单尝尝鲜哈…",
       "value_hint": "送",
-      "published_at": "2026-12-26T16:04",
+      "published_at": "2026-12-27T08:56",
       "category_hint": "software_media",
       "regions": [
         "cn",
@@ -2729,11 +2509,11 @@
     {
       "source_id": "v2ex_deals",
       "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
-      "title": "100 出山姆会员，1226 新开",
-      "url": "https://www.v2ex.com/t/1267835#reply3",
-      "snippet": "100 元走小黄鱼 有意的朋友请联系 wx 15651661059",
+      "title": "95 出山姆会员，20271205 到期",
+      "url": "https://www.v2ex.com/t/1267953#reply2",
+      "snippet": "有意可+v: echo 'Z2F2aW4xMjM2Cg==' | base64 -d",
       "value_hint": "会员",
-      "published_at": "2026-12-26T13:39",
+      "published_at": "2026-12-27T08:45",
       "category_hint": "software_media",
       "regions": [
         "cn",
@@ -2745,38 +2525,74 @@
       "signal_score": 55
     },
     {
-      "source_id": "v2ex_deals",
-      "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
-      "title": "[官方正规转移] Wix Core 高级套餐转让｜剩 2 年 9 个月（至 2029.9）",
-      "url": "https://www.v2ex.com/t/1267844#reply0",
-      "snippet": "个人网站已迁移至自建服务器，闲置一套 Wix Core 3 年期高级套餐 诚心转让。 套餐版本：Wix Core（原价 $360 / 3 年，折合人民币约 2,500+） 有效期至：2029 年 9 月 24 日（剩余整整 2 年 9 个月） 核心权益： 绑定自定义独立域名、去除 Wix 官方广告 支持在线收款 / 基础电商功能 50GB 存储空间，支持最多…",
-      "value_hint": "折",
-      "published_at": "2026-12-26T12:46",
-      "category_hint": "software_media",
+      "source_id": "hn_free",
+      "source_name": "Hacker News 免费工具与开发者福利",
+      "title": "Show HN: Robocheck – Check and fix the subtask labels in LeRobot robot datasets",
+      "url": "https://github.com/abhishek0093/robocheck",
+      "snippet": "Checking and fixing robotics training data is nightmare. Train without correct data, and then we have to spend whole weekend worrying what went wrong. From personal pain, I built t…",
+      "value_hint": "HN 线索",
+      "published_at": "2026-12-28",
+      "category_hint": "ai_cloud",
       "regions": [
-        "cn",
-        "global_us"
+        "global_us",
+        "edu"
       ],
       "matched_keywords": [
-        "折"
+        "ai"
       ],
       "signal_score": 55
     },
     {
-      "source_id": "v2ex_deals",
-      "source_name": "V2EX 优惠信息（国内外羊毛与白嫖）",
-      "title": "出山姆会员副卡，100，买的多可以返还全部会员费",
-      "url": "https://www.v2ex.com/t/1267783#reply1",
-      "snippet": "如题，今天刚开了卓越会员，有需要的留下联系方式，希望最好是买的比较多的 V 友可以上车，长期开",
-      "value_hint": "会员",
-      "published_at": "2026-12-26T06:55",
-      "category_hint": "software_media",
+      "source_id": "hn_free",
+      "source_name": "Hacker News 免费工具与开发者福利",
+      "title": "Show HN: Civilization IV for Apple Silicon",
+      "url": "https://github.com/rib3ye/civ4-mac",
+      "snippet": "First off, yes I used Claude for this :) Since 32-bit app support was dropped in macOS Catalina, I couldn't play my copy of Civ4. This tool takes a purchased Windows Civ4 binary fr…",
+      "value_hint": "HN 线索",
+      "published_at": "2026-12-28",
+      "category_hint": "ai_cloud",
       "regions": [
-        "cn",
-        "global_us"
+        "global_us",
+        "edu"
       ],
       "matched_keywords": [
-        "会员"
+        "tool"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "hn_free",
+      "source_name": "Hacker News 免费工具与开发者福利",
+      "title": "Ask HN: Is there a GPL for AI training data?",
+      "url": "https://news.ycombinator.com/item?id=51081658",
+      "snippet": "Suppose an author or content creator were to publish something on the internet with this LICENSE: Copyright 2027 <CREATOR_NAME>. Permission given to copy or distribute this work fr…",
+      "value_hint": "HN 线索",
+      "published_at": "2026-12-28",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "hn_free",
+      "source_name": "Hacker News 免费工具与开发者福利",
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
+      "snippet": "I recently built Chord [ https://chord.xerus.ai/ ], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collab…",
+      "value_hint": "HN 线索",
+      "published_at": "2026-12-28",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "matched_keywords": [
+        "ai"
       ],
       "signal_score": 55
     },
@@ -2787,7 +2603,7 @@
       "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
       "snippet": "这里记录每周值得分享的科技内容，周五发布。...",
       "value_hint": "周刊",
-      "published_at": "2026-12-27T10:31",
+      "published_at": "2026-12-28T07:09",
       "category_hint": "ai_cloud",
       "regions": [
         "cn",
@@ -2805,7 +2621,7 @@
       "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
       "snippet": "这里记录每周值得分享的科技内容，周五发布。...",
       "value_hint": "周刊",
-      "published_at": "2026-12-25T06:00",
+      "published_at": "2026-12-28T04:11",
       "category_hint": "ai_cloud",
       "regions": [
         "cn",
@@ -2823,7 +2639,7 @@
       "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
       "snippet": "这里记录每周值得分享的科技内容，周五发布。...",
       "value_hint": "周刊",
-      "published_at": "2026-12-14T23:27",
+      "published_at": "2026-12-27T14:35",
       "category_hint": "ai_cloud",
       "regions": [
         "cn",
@@ -2835,17 +2651,16 @@
       "signal_score": 55
     },
     {
-      "source_id": "hn_free",
-      "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Nothing in engineering is deterministic anymore",
-      "url": "https://news.ycombinator.com/item?id=51072321",
-      "snippet": "Personally, I’m really struggling with the non-determinism that AI has brought into this field. And the problem isn't just that AI generates non-deterministic code - all the proces…",
-      "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "snippet": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/d…",
+      "value_hint": "AI",
+      "published_at": "",
       "category_hint": "ai_cloud",
       "regions": [
-        "global_us",
-        "edu"
+        "global_us"
       ],
       "matched_keywords": [
         "ai"
@@ -2853,17 +2668,16 @@
       "signal_score": 55
     },
     {
-      "source_id": "hn_free",
-      "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Ask HN: Why are certain projects AI-rewrite resistent?",
-      "url": "https://news.ycombinator.com/item?id=51072317",
-      "snippet": "After multiple years of both Rust and powerful AI models, we've seen incredible projects such as unkernel [0], the artcraft-stack [1], countless browser and javascript engines. But…",
-      "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "snippet": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent De…",
+      "value_hint": "AI",
+      "published_at": "",
       "category_hint": "ai_cloud",
       "regions": [
-        "global_us",
-        "edu"
+        "global_us"
       ],
       "matched_keywords": [
         "ai"
@@ -2871,20 +2685,106 @@
       "signal_score": 55
     },
     {
-      "source_id": "hn_free",
-      "source_name": "Hacker News 免费工具与开发者福利",
-      "title": "Show HN: OpenSurgery – practice surgery in your browser",
-      "url": "https://www.opensurgery.com",
-      "snippet": "Hi everyone I work as a surgical resident in the NHS in the UK. I've been working on OpenSurgery over the last several months alongside my brother who is a robotics and RL engineer…",
-      "value_hint": "HN 线索",
-      "published_at": "2026-12-27",
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "Using decision models with A2UI",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "snippet": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+      "value_hint": "AI",
+      "published_at": "",
       "category_hint": "ai_cloud",
       "regions": [
-        "global_us",
-        "edu"
+        "global_us"
       ],
       "matched_keywords": [
-        "open"
+        "ai"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "snippet": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analyti…",
+      "value_hint": "AI",
+      "published_at": "",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "snippet": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity def…",
+      "value_hint": "AI",
+      "published_at": "",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "google_dev_blog",
+      "source_name": "Google Developers 官方动态",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "snippet": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available o…",
+      "value_hint": "AI",
+      "published_at": "",
+      "category_hint": "ai_cloud",
+      "regions": [
+        "global_us"
+      ],
+      "matched_keywords": [
+        "ai"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "indiegamebundles",
+      "source_name": "IndieGameBundles 限免与慈善包",
+      "title": "Humble Winter Indie Horrors Bundle – 6 Horror Games for Just $9.99",
+      "url": "https://www.indiegamebundles.com/humble-winter-indie-horrors-bundle-6-horror-games-for-just-9-99/",
+      "snippet": "Christmas might be over, but Humble Bundle has a few more surprises waiting in the dark. The new Winter Indie Horrors Bundle features six indie horror games for just $9.99, includi…",
+      "value_hint": "BUNDLE",
+      "published_at": "Sun, 27 Dec 2026",
+      "category_hint": "software_media",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "matched_keywords": [
+        "bundle"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "appinn",
+      "source_name": "小众软件（限免工具与效率白嫖）",
+      "title": "发现频道：10款大家发现的好评软件[2026年第52期]",
+      "url": "https://www.appinn.com/faxian-top10-2652/",
+      "snippet": "最近7日，来自小众软件论坛的发现频道的热门排行榜，由系统自动生成，直接列出来： 1️⃣ ViewRS 一个只有 16MB、双击秒开、不联网无广告的开源看图软件，内存占用只有 Windows 照片的 1",
+      "value_hint": "开源",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "software_media",
+      "regions": [
+        "cn",
+        "global_us"
+      ],
+      "matched_keywords": [
+        "开源"
       ],
       "signal_score": 55
     },
@@ -2943,56 +2843,88 @@
       "signal_score": 55
     },
     {
-      "source_id": "appinn",
-      "source_name": "小众软件（限免工具与效率白嫖）",
-      "title": "紧急！ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络",
-      "url": "https://www.appinn.com/zerotier-security-breach-2026/",
-      "snippet": "如果你正在使用 ZeroTier 组网，远程访问家里的电脑、NAS，或者公司的内部网络，那么这个圣诞节，你可能需要重新配置所有设备了。 2026 年 12 月 25 日（今日早9点），知名虚拟组网工具",
-      "value_hint": "工具",
-      "published_at": "Fri, 25 Dec 2026",
-      "category_hint": "software_media",
+      "source_id": "ithome",
+      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
+      "title": "VGN 霓虹 68 Turbo 磁轴键盘上架：霓虹家族“水冷”风格氛围灯带、8KHz 轮询率，359 元",
+      "url": "https://www.ithome.com/1/048/461.htm",
+      "snippet": "IT之家 12 月 28 日消息，VGN 现已在京东上架霓虹 68 Turbo 有线磁轴键盘，该产品将于 1 月 5 日发售，定价为 359 元。 京东 VGN 霓虹 68 Turbo 键盘 359 元 直达链接 该键盘采用 Gasket 结构，使用 68 键紧凑配列，提供黑金、银白与桃粉三种配色版本，外围嵌入霓虹家族“水冷”风格氛围灯带，配合下灯位设计，在…",
+      "value_hint": "京东",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "hardware_deals",
       "regions": [
-        "cn",
-        "global_us"
-      ],
-      "matched_keywords": [
-        "工具"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "appinn",
-      "source_name": "小众软件（限免工具与效率白嫖）",
-      "title": "微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布",
-      "url": "https://www.appinn.com/microsoft-edit-v2-1/",
-      "snippet": "距离上一次大版本更新已经过去了近 8 个月，微软终于在平安夜发布了开源命令行文本编辑器 Microsoft Edit 2.1。 青小蛙还以为这个项目被微软忘记了。 结果，开发者将这次更新称为「史上最重",
-      "value_hint": "开源",
-      "published_at": "Thu, 24 Dec 2026",
-      "category_hint": "software_media",
-      "regions": [
-        "cn",
-        "global_us"
-      ],
-      "matched_keywords": [
-        "开源"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "indiegamebundles",
-      "source_name": "IndieGameBundles 限免与慈善包",
-      "title": "Fanatical Special Editions Bundle – Build Your Own Collection from $6.99",
-      "url": "https://www.indiegamebundles.com/fanatical-special-editions-bundle-build-your-own-collection-from-6-99/",
-      "snippet": "Fanatical has launched its new Build Your Own Special Editions Bundle (Winter Edition), offering a huge selection of Deluxe, Complete, and Game of the Year editions, alongside mult…",
-      "value_hint": "BUNDLE",
-      "published_at": "Wed, 23 Dec 2026",
-      "category_hint": "software_media",
-      "regions": [
-        "global_us",
         "cn"
       ],
       "matched_keywords": [
-        "bundle"
+        "京东"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "ithome",
+      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
+      "title": "李柯谈马斯克 2011 年嘲笑比亚迪：我不在乎，任何人都可以来挑战我们",
+      "url": "https://www.ithome.com/1/048/456.htm",
+      "snippet": "IT之家 12 月 28 日消息，当地时间 12 月 27 日，美国哥伦比亚广播公司（CBS）《60 分钟》节目播出比亚迪专题报道，比亚迪执行副总裁李柯在节目中亮相。 节目主持人比尔 · 惠特克称，比亚迪的优势来自零部件自给自足、生产成本低和政策扶持，中国企业和比亚迪以补贴形式从中国政府获得了大量支持，西方汽车制造商看到这一点后说这不公平。 李柯对此回应称，…",
+      "value_hint": "补贴",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "hardware_deals",
+      "regions": [
+        "cn"
+      ],
+      "matched_keywords": [
+        "补贴"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "ithome",
+      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
+      "title": "魅族 AI 小方块开启预约，1 月 6 日发布",
+      "url": "https://www.ithome.com/1/048/428.htm",
+      "snippet": "IT之家 12 月 28 日消息，魅族 AI 小方块现已在京东开启预约，定价暂未公布，新机将于 1 月 6 日 14:30 发布。 京东 魅族 AI 小方块 暂未公布 立即预约 这款设备非传统手机，而是端侧 AI 设备。结合多名博主此前爆料，该机搭载 4 英寸屏幕，主打 Flyme AIOS，或搭载紫光展讯 T8200 处理器。 参考IT之家此前报道， 在 …",
+      "value_hint": "京东",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "hardware_deals",
+      "regions": [
+        "cn"
+      ],
+      "matched_keywords": [
+        "京东"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "ithome",
+      "source_name": "IT之家（国补 / 数码神价 / 国内平台优惠）",
+      "title": "QCY 推出 C50 Pro 蓝牙耳机：双磁镀钛动圈、至高 45 小时续航，239 元",
+      "url": "https://www.ithome.com/1/048/420.htm",
+      "snippet": "IT之家 12 月 28 日消息，QCY 现已在京东上架 C50 Pro 蓝牙耳机，该耳机主打双磁镀钛动圈、Hi-Res 金标认证， 定价为 239 元 。 京东 QCY C50 Pro 耳夹式蓝牙耳机 239 元 直达链接 系列耳机提供奶昔白、沙丘灰、千金粉与冰海蓝四种配色，充电仓表面采用仿荔枝皮纹材质，耳机表面经过珍珠细闪喷涂处理，并搭配电镀亮面饰环。耳…",
+      "value_hint": "京东",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "hardware_deals",
+      "regions": [
+        "cn"
+      ],
+      "matched_keywords": [
+        "京东"
+      ],
+      "signal_score": 55
+    },
+    {
+      "source_id": "sspai",
+      "source_name": "少数派（App 限免 / 会员权益 / 数码攻略）",
+      "title": "教育的新目标，绝不是换套题来做",
+      "url": "https://sspai.com/post/121710",
+      "snippet": "去感受另一种教育，去成就另一种人。 查看全文",
+      "value_hint": "教育",
+      "published_at": "Mon, 28 Dec 2026",
+      "category_hint": "software_media",
+      "regions": [
+        "cn",
+        "global_us"
+      ],
+      "matched_keywords": [
+        "教育"
       ],
       "signal_score": 55
     },
@@ -3011,42 +2943,6 @@
       ],
       "matched_keywords": [
         "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "sspai",
-      "source_name": "少数派（App 限免 / 会员权益 / 数码攻略）",
-      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
-      "url": "https://sspai.com/post/121024",
-      "snippet": "祝你能找到内心当中的平和与安宁。 查看全文",
-      "value_hint": "AI",
-      "published_at": "Thu, 24 Dec 2026",
-      "category_hint": "software_media",
-      "regions": [
-        "cn",
-        "global_us"
-      ],
-      "matched_keywords": [
-        "ai"
-      ],
-      "signal_score": 55
-    },
-    {
-      "source_id": "sspai",
-      "source_name": "少数派（App 限免 / 会员权益 / 数码攻略）",
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "url": "https://sspai.com/post/121384",
-      "snippet": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-      "value_hint": "开源",
-      "published_at": "Thu, 24 Dec 2026",
-      "category_hint": "software_media",
-      "regions": [
-        "cn",
-        "global_us"
-      ],
-      "matched_keywords": [
-        "开源"
       ],
       "signal_score": 55
     }
