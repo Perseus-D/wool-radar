@@ -1,0 +1,1855 @@
+{
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29 07:48",
+  "count": 45,
+  "perks": [
+    {
+      "id": "epic-holiday-mystery-game-alien-isolation",
+      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
+      "summary": "Epic 2026 圣诞神秘游戏第 13 弹刚刚解锁！24 小时内（至北京时间 12/30 00:00 / UTC 12/29 16:00）免费领取高口碑恐怖生存名作《Alien: Isolation》永久入库。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "100% 免费入库",
+      "estimated_value_usd": 30.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 Epic Games 账号（网页端即可领，免绑卡）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "在北京时间 12 月 30 日 00:00（UTC 12/29 16:00）前打开 store.epicgames.com/zh-CN/free-games",
+        "点击《Alien: Isolation》0 元下单永久保留至个人游戏库",
+        "顺手检查 Epic Extras 假日免费礼包（持续至 2027-01-07）"
+      ],
+      "anti_trap_warning": "仅限 24 小时领取（昨日《纪念碑谷 3》已下架），错过即恢复原价；完全免费免绑卡。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-29",
+      "source_name": "Beebom 2026-12-28 实时核验",
+      "source_url": "https://store.epicgames.com/zh-CN/free-games",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "hot_score": 99,
+      "tags": [
+        "Epic喜加一",
+        "异形隔离",
+        "24小时限时",
+        "永久入库"
+      ],
+      "change_note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
+    },
+    {
+      "id": "cn-2026-gov-subsidy-final-countdown",
+      "title": "2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）",
+      "summary": "2026 年国补 12 月 31 日正式截止！覆盖冰箱/空调/电脑/手机/平板/手表及新增智能眼镜 10 大品类：统一补贴 15%，一级能效家电封顶 ¥1,500，数码（≤¥6,000）封顶 ¥500，可叠加平台券。",
+      "category": "hardware_deals",
+      "perk_type": "stack_discount",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "15%（最高补 ¥1,500）",
+      "estimated_value_usd": 180.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "中国大陆实名账号（京东/天猫/云闪付实名一致）",
+        "所在省份补贴额度尚有余量"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay",
+        "apple_user"
+      ],
+      "claim_steps": [
+        "打开云闪付、京东或淘宝「国家补贴」频道领所在省份品类资格",
+        "下单单价 ≤¥6,000 手机/平板/手表/智能眼镜享 15%（封顶 ¥500），一级能效家电/电脑享 15%（封顶 ¥1,500）",
+        "尽量明日前（12/29）下单，确保年底前完成发货与核销上传"
+      ],
+      "anti_trap_warning": "12 月 31 日统一截止（仅剩最后 3 天）！2026 标准为统一 15%/家电封顶 ¥1,500；数码收货需快递员现场拆封核验 SN 码。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-31",
+      "source_name": "发改委 / 紫牛新闻 / IT之家 2026 核验",
+      "source_url": "https://www.ithome.com/1/048/201.htm",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 98,
+      "tags": [
+        "国补",
+        "最后3天",
+        "家电",
+        "智能眼镜"
+      ],
+      "change_note": "倒计时更新：距 12/31 国补收官仅剩最后 3 天！"
+    },
+    {
+      "id": "apple-music-holiday-3mo-free-2026",
+      "title": "Apple Music 跨年限时 3 个月免费体验（12/8–1/6 截止，iPhone/iPad/Mac 均可领）",
+      "summary": "苹果中国及海外区同步上线年末限时福利：2026-12-08 至 2027-01-06 期间在 Apple 设备打开音乐 App 即可免费领 3 个月 Apple Music 无损与空间音频。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "cn",
+        "global_us"
+      ],
+      "value_label": "免费 3 个月（省 ¥33 / $33）",
+      "estimated_value_usd": 33.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "iPhone / iPad / Mac / Vision Pro 设备",
+        "Apple Music 新订阅或符合资格回归用户"
+      ],
+      "stack_triggers": [
+        "apple_user"
+      ],
+      "claim_steps": [
+        "在 2027-01-06 前升级系统并打开设备内置「音乐」App",
+        "首页弹出「3 个月免费试用」横幅直接点击兑换",
+        "兑换后立刻在设置 → 订阅中取消自动续费（不影响已领的 3 个月免费时长）"
+      ],
+      "anti_trap_warning": "到期会自动按原价续费！建议兑换成功当天就设置防反薅提醒或提前取消续订。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 85,
+      "expires_at": "2027-01-06",
+      "source_name": "Apple 中国官方服务页",
+      "source_url": "https://www.apple.com.cn/services/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 95,
+      "tags": [
+        "Apple Music",
+        "限时3个月",
+        "1月6日截止",
+        "免花钱"
+      ],
+      "change_note": "今日新增：跨年限时福利仅剩 10 天窗口！"
+    },
+    {
+      "id": "apple-watch-s12-gov-subsidy-2578",
+      "title": "IT之家实时神价：Apple Watch S12 46mm 国补叠加券 ¥2,578（原价 ¥3,399）",
+      "summary": "2026 年 9 月新款 Apple Watch Series 12 GPS 46mm 原价 ¥3,399，京东领 ¥350 券叠加年底国补直接干到 ¥2,578，立省 ¥821。",
+      "category": "hardware_deals",
+      "perk_type": "stack_discount",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "直降 ¥821（¥2,578）",
+      "estimated_value_usd": 115.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "京东账号 + 所在省份数码国补资格"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay",
+        "apple_user"
+      ],
+      "claim_steps": [
+        "在京东领 350 元苹果专属品类券并绑定省份数码国补资格",
+        "搜索 Apple Watch S12 46mm GPS 版确认结算价约 ¥2,578 下单"
+      ],
+      "anti_trap_warning": "2026 国补 12/31 结束，且需快递员现场拆封核验 SN 码。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-31",
+      "source_name": "IT之家实时抓取",
+      "source_url": "https://www.ithome.com/1/048/201.htm",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 93,
+      "tags": [
+        "Apple Watch",
+        "国补神价",
+        "直降¥821"
+      ],
+      "change_note": "今日从 IT之家实时信源抓取入库。"
+    },
+    {
+      "id": "alipay-points-year-end-check",
+      "title": "支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券",
+      "summary": "支付宝会员积分滚动有效期 1 年，年底（12/31）通常有一大批去年积累的积分集中到期作废！进支付宝会员页直接把快过期积分换掉：免费提现券、高德打车券、视频会员或实物。",
+      "category": "finance_cn",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "挽救即将过期积分（免提现/立减）",
+      "estimated_value_usd": 15.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "日常使用支付宝的中国大陆用户"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "打开支付宝 → 我的 → 支付宝会员 → 点击顶部积分数字查看「即将过期积分」",
+        "优先兑换：支付宝免费提现额度（钻石/铂金比例极划算）、话费立减券、饿了么/打车无门槛券"
+      ],
+      "anti_trap_warning": "仅兑换「即将过期」的积分，顺手领完页面里的免费权益，切忌为了凑积分乱买不需要的付费包。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-31",
+      "source_name": "支付宝会员规则核验",
+      "source_url": "https://www.alipay.com/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 89,
+      "tags": [
+        "支付宝积分",
+        "年底清零查漏",
+        "免费提现"
+      ],
+      "change_note": "今日新增：年底 4 天内查一次即将过期积分，白捡免提现额度。"
+    },
+    {
+      "id": "cn-icbc-wechat-128-new-card",
+      "title": "工银微信信用卡新户：任刷 1 笔领 ¥128 微信立减金（12/31 截止）",
+      "summary": "国内银行年底冲量立减金：工行新户 12/31 前核卡并绑微信任刷 1 笔可抢 ¥128 微信立减金；老户顺手领微信「月月刷」。",
+      "category": "finance_cn",
+      "perk_type": "cashback_bonus",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "¥128 微信立减金",
+      "estimated_value_usd": 18.0,
+      "status": "expiring_soon",
+      "difficulty": "medium",
+      "prerequisites": [
+        "中国大陆居民，工行信用卡新户"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "12/31 前官方申卡核卡并绑微信消费 1 笔",
+        "工银 e 生活 App 活动页先到先得抢兑 ¥128 微信立减金"
+      ],
+      "anti_trap_warning": "名额先到先得且 12/31 截止；注意达成免年费刷卡笔数要求。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-31",
+      "source_name": "中国工商银行官方",
+      "source_url": "https://www.icbc.com.cn/column/1438058481826807859.html",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 87,
+      "tags": [
+        "国内银行",
+        "微信立减金",
+        "年底截止"
+      ],
+      "change_note": "距 12/31 截止仅剩 4 天。"
+    },
+    {
+      "id": "cn-telecom-points-year-end-redeem",
+      "title": "三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员",
+      "summary": "移动/联通/电信话费消费自动攒的积分通常 3 年滚动过期（每年 12/31 集中清零到期批次），发一条短信或进运营商 App 就能直接 0 元抵扣话费或换爱奇艺/腾讯视频月卡。",
+      "category": "finance_cn",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "免费抵扣 ¥20–¥100 话费",
+      "estimated_value_usd": 12.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "中国移动 / 联通 / 电信实名手机号码"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "打开中国移动/中国联通/中国电信 App → 搜索「积分兑换话费」",
+        "优先把年底即将过期的积分直接兑换成话费直充（价值最实，不溢价）"
+      ],
+      "anti_trap_warning": "警惕冒充运营商的「积分清零」诈骗短信链接！切勿点短信里的外部网址，一律直接打开官方 App 兑换。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-31",
+      "source_name": "三大运营商官方规则",
+      "source_url": "https://www.10086.cn/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 87,
+      "tags": [
+        "运营商积分",
+        "话费白嫖",
+        "12月31日查漏",
+        "防诈骗"
+      ],
+      "change_note": "今日新增：年底清零前顺手回血几十块话费。"
+    },
+    {
+      "id": "google-ai-studio-free-tier-10-apps",
+      "title": "Google AI Studio 免费层升级：Gemini Flash / Gemma 4 免费 API + 免费托管 10 个全栈 App",
+      "summary": "无需信用卡即可调用 Gemini Flash 系列与 Gemma 4 免费 API，且 2026 年底升级为支持零成本发布多达 10 个带 Firestore 数据库的在线应用。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us"
+      ],
+      "value_label": "免费 API + 10 个免费 App",
+      "estimated_value_usd": 120.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "普通 Google 账号（免绑信用卡）"
+      ],
+      "stack_triggers": [
+        "google_ai_pro",
+        "global_account",
+        "github"
+      ],
+      "claim_steps": [
+        "登录 aistudio.google.com 直接创建免费 API Key",
+        "使用免费层调用 Gemini Flash / Gemma 4，或在 Build 页一键零成本部署最多 10 个 Web 应用"
+      ],
+      "anti_trap_warning": "免费层数据可能用于产品改进，切勿传入敏感隐私或机密代码；高并发会触发速率限制。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Google Developers 官方博客",
+      "source_url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 96,
+      "tags": [
+        "Google AI Studio",
+        "免绑卡",
+        "免费API",
+        "免费托管"
+      ],
+      "change_note": "今日新增：结合 Google Developers 官方博客最新升级入库。"
+    },
+    {
+      "id": "apple-tw-icloud-plus-bundle-tv-arcade",
+      "title": "Apple 台湾区 iCloud+ 隐藏大升级：订阅 iCloud+ 免费白送 Apple TV+ 与 Apple Arcade",
+      "summary": "苹果 2026-12-15 官宣重磅升级：台湾区 iCloud+ 套餐直接纳入 Apple TV+、Apple Arcade 与 Apple Music Select，无需额外买 Apple One！",
+      "category": "software_media",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "global_us"
+      ],
+      "value_label": "iCloud+ 白送 TV+ & Arcade",
+      "estimated_value_usd": 140.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "台湾区 Apple ID 且订阅 iCloud+ 方案"
+      ],
+      "stack_triggers": [
+        "apple_user",
+        "global_account"
+      ],
+      "claim_steps": [
+        "使用台湾区 Apple ID 检查当前 iCloud+ 订阅方案",
+        "直接打开 Apple TV 与 Apple Arcade 即可免费畅看畅玩全部内容"
+      ],
+      "anti_trap_warning": "目前该扩展权益率先面向台湾区 iCloud+ 订阅用户开放，切区前注意先清零旧区余额。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Apple Newsroom 2026-12-15",
+      "source_url": "https://www.apple.com/tw/newsroom/2026/12/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 95,
+      "tags": [
+        "Apple",
+        "iCloud+",
+        "隐藏权益",
+        "Apple TV+"
+      ],
+      "change_note": "今日新增：12 月 15 日苹果最新官宣，极少人注意到的重磅叠加权益！"
+    },
+    {
+      "id": "ccb-huishengqian-monthly-wechat-pack",
+      "title": "建设银行「惠省钱」月度神毛：每月 ¥0.99–¥9.9 买 ¥36 微信立减金包（稳赚 ¥26+）",
+      "summary": "国内银行口碑第一的常驻月毛！建行储蓄卡/信用卡用户每月可在建行 App 抽一次购买价（通常 ¥0.99–¥9.9），直接拿到总计 ¥36 微信立减金 + 善融/话费券，每月稳赚一顿饭钱。",
+      "category": "finance_cn",
+      "perk_type": "cashback_bonus",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "每月净赚 ¥26–¥35 立减金",
+      "estimated_value_usd": 45.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "中国建设银行储蓄卡或信用卡（有建行 App）"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "打开中国建设银行 App 顶部搜索「惠省钱」",
+        "点击抽取本月购买价格（若抽到 ¥0.99–¥9.9 直接付款购买）",
+        "立减金自动发放到微信卡包，日常买菜/外卖/扫码直接抵扣现金"
+      ],
+      "anti_trap_warning": "购买后微信立减金有效期通常为 30 天，记得当月花掉别过期。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "建设银行官方活动",
+      "source_url": "https://m.ccb.com/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 94,
+      "tags": [
+        "建行惠省钱",
+        "微信立减金",
+        "每月必薅"
+      ],
+      "change_note": "今日新增：几乎零门槛的国内银行每月必领神毛。"
+    },
+    {
+      "id": "cloudflare-workers-ai-r2-artifacts",
+      "title": "Cloudflare 永久免费超级全家桶：Workers AI + 10GB R2 零流量费 + Artifacts + 域名邮箱",
+      "summary": "Cloudflare 免费层含每日 10,000 Neurons AI 推理、10GB R2 对象存储（出站流量全免费！）、Pages 无限带宽、D1 数据库、自定义域名邮箱转发，以及 2026-12 新 GA 的免费 Artifacts。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "零流量费存储 + 每日免费 AI",
+      "estimated_value_usd": 180.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 Cloudflare 账号（R2 需验证支付方式但免费额度内 0 元）"
+      ],
+      "stack_triggers": [
+        "github"
+      ],
+      "claim_steps": [
+        "注册 Cloudflare 开通 Workers / Pages / Email Routing（零绑卡）",
+        "R2 对象存储 10GB 内免费且 Egress 永远 $0，极适合个人图床和静态资源托管"
+      ],
+      "anti_trap_warning": "Workers AI 超过每天 10,000 Neurons 会按量计费（若未绑卡则直接限流），建议监控用量。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Cloudflare 官方博客 2026-12",
+      "source_url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 93,
+      "tags": [
+        "Cloudflare",
+        "R2图床",
+        "Workers AI",
+        "永久免费"
+      ],
+      "change_note": "今日新增：Cloudflare Artifacts 于 2026-12 正式纳入 Free Tier。"
+    },
+    {
+      "id": "groq-cerebras-vaaya-free-inference",
+      "title": "海外超高速免绑卡推理三剑客：Groq + Cerebras + Vaaya（每日数十万免费 Tokens）",
+      "summary": "2026-12-20 实测全部可用：Groq 免费档每日 20 万 Tokens（极速 LPU）、Vaaya 凭 GitHub 账号每天白送 20 万 Tokens（支持 DeepSeek/Gemma/GPT-OSS）、Cerebras 免费高速层免会员直接用。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us"
+      ],
+      "value_label": "每天 40 万+ 极速 Tokens",
+      "estimated_value_usd": 90.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "GitHub 或邮箱注册，均无需信用卡"
+      ],
+      "stack_triggers": [
+        "github",
+        "global_account"
+      ],
+      "claim_steps": [
+        "分别在 console.groq.com、cloud.cerebras.ai、vaaya.ai 领免费 API Key",
+        "用 LiteLLM / One-API 做自动故障切换池，单平台触顶自动切下一个"
+      ],
+      "anti_trap_warning": "免费层模型列表会动态调整（尤其 Cerebras），代码里不要写死单一模型名，做好 fallback。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Vaaya 2026-12-20 13家实测",
+      "source_url": "https://vaaya.ai/blog/free-llm-api",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 92,
+      "tags": [
+        "Groq",
+        "Cerebras",
+        "极速推理",
+        "免绑卡"
+      ],
+      "change_note": "今日新增：组合三家免费额度足够支撑日常个人 AI 脚本。"
+    },
+    {
+      "id": "jd-plus-12-points-hidden-services",
+      "title": "京东 PLUS 隐藏权益查漏：12 积分 0 元换家政保洁 / 洗车 / 洗衣 / 体检 + 180 天只换不修",
+      "summary": "开了京东 PLUS 别只用免邮！账号里自带全年 12 积分，直接 0 元兑换上门保洁、洗车、洗鞋、免费寄快递与体检，另享自营手机/电脑/家电 180 天只换不修与秒送无限免邮。",
+      "category": "software_media",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "免费生活服务包 ¥300+",
+      "estimated_value_usd": 45.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "已有京东 PLUS 会员（学生认证开卡价更低）"
+      ],
+      "stack_triggers": [
+        "apple_user",
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "打开京东 App → 我的 → PLUS 会员 → 生活服务包",
+        "查看剩余积分（通常 5 积分即可换 2 小时日常保洁或体检，1–2 积分换洗车/洗衣/寄快递）",
+        "积分在会员周期到期前记得用完，过期作废"
+      ],
+      "anti_trap_warning": "12 积分随会员周期过期清零！且热门服务（保洁/体检）周末预约紧张，建议提前 1–2 周约；记得关自动续费。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 350,
+      "expires_at": null,
+      "source_name": "京东 PLUS 2026 实测",
+      "source_url": "https://plus.m.jd.com/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 92,
+      "tags": [
+        "京东PLUS",
+        "隐藏权益",
+        "免费保洁",
+        "只换不修"
+      ],
+      "change_note": "今日新增：大量 PLUS 用户只用包邮却白白浪费 12 积分。"
+    },
+    {
+      "id": "kaggle-weekly-30h-free-gpu",
+      "title": "Kaggle 每周白送 30 小时免费 GPU（T4×2 / P100）+ 20 小时 TPU 算力",
+      "summary": "只需手机验证 Kaggle 账号，每周自动刷新 30 小时双卡 T4 GPU 与 20 小时 TPU 免费额度，做实验、跑推理或训练小模型完全零成本。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "value_label": "每周 30h 免费双卡 T4",
+      "estimated_value_usd": 150.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "Kaggle 账号并完成手机号验证（免绑卡）"
+      ],
+      "stack_triggers": [
+        "global_account",
+        "github"
+      ],
+      "claim_steps": [
+        "登录 kaggle.com 在设置中完成手机号验证解锁 GPU/Internet 权限",
+        "新建 Notebook → 右侧 Accelerator 选 GPU T4 x2，单次可后台运行最长 12 小时"
+      ],
+      "anti_trap_warning": "严禁用于挖矿或长期搭梯子（会被直接封号）；仅适合正常科研/开发训练。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Kaggle Official",
+      "source_url": "https://www.kaggle.com/code",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 91,
+      "tags": [
+        "Kaggle",
+        "免费GPU",
+        "每周刷新",
+        "免绑卡"
+      ],
+      "change_note": "今日新增：每周刷新一次的长期算力羊毛。"
+    },
+    {
+      "id": "unionpay-62vip-monthly-repay-coupons",
+      "title": "云闪付 62VIP 与免费积点回血：每月 ¥6 还款/回本券（年返 ¥72 倒赚）+ 积点换立减金",
+      "summary": "2026-12-27 实测有效：云闪付 62VIP 年费 ¥62 但每月直接领 ¥6 回本券（用于还信用卡/水电/线下消费，全年稳返 ¥72 倒赚 ¥10），日常签到攒积点还能 0 元换立减券。",
+      "category": "finance_cn",
+      "perk_type": "cashback_bonus",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "月领 ¥6 回本券 + 免费积点",
+      "estimated_value_usd": 15.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "中国大陆银行卡 + 云闪付 App"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "打开云闪付 App → 我的 → 会员中心检查 62VIP（或领免费签到积点）",
+        "每月 1 号领 ¥6 回本券直接用于信用卡还款或水电缴费抵扣",
+        "在「积点兑换」用日常消费送的积点兑换还款立减券与线上立减金"
+      ],
+      "anti_trap_warning": "每月 ¥6 券必须当月手动领取并使用，漏领两个月就不划算；积点也有有效期，年底记得兑掉。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "什么值得买 2026-12-27 实测",
+      "source_url": "https://post.m.smzdm.com/p/ak8m5l7r/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 91,
+      "tags": [
+        "云闪付",
+        "62VIP",
+        "稳赚回本",
+        "立减金"
+      ],
+      "change_note": "今日新增：实测国内最稳的无脑月度金融羊毛之一。"
+    },
+    {
+      "id": "modelscope-100h-free-gpu",
+      "title": "魔搭社区 ModelScope：国内直连白嫖 100 小时免费 GPU 算力（跑 ComfyUI / 微调）",
+      "summary": "阿里旗下魔搭社区新用户注册绑定阿里云账号即可领取 100 小时免费 GPU 算力，国内直连无需代理，适合跑大模型微调、生图与实验 Notebook。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "100 小时免费 GPU",
+      "estimated_value_usd": 50.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "国内手机号注册魔搭社区并绑定阿里云账号"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay",
+        "github"
+      ],
+      "claim_steps": [
+        "登录 modelscope.cn 完成账号注册与阿里云绑定",
+        "进入「我的 Notebook」选择免费 GPU 实例启动，用完记得手动停止释放时长"
+      ],
+      "anti_trap_warning": "用完务必点停止关闭实例，否则后台挂机持续消耗免费小时数。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "ModelScope 魔搭官方",
+      "source_url": "https://www.modelscope.cn/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 90,
+      "tags": [
+        "免费GPU",
+        "魔搭",
+        "国内直连",
+        "AI算力"
+      ],
+      "change_note": "今日新增：国内最省心的免费 GPU 白嫖入口。"
+    },
+    {
+      "id": "wechat-pay-youlilekaihua-monthly",
+      "title": "微信支付隐藏零成本羊毛：「有礼乐开花 / 微信支付有优惠」每周消费换立减金与免费提现券",
+      "summary": "每天用微信扫码支付却从没点过「微信支付有优惠」小程序？消费自动攒微信金币，直接 0 元兑换各银行立减金、免费提现额度券（省 0.1% 手续费）与影音会员。",
+      "category": "finance_cn",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "免费提现券 + 立减金",
+      "estimated_value_usd": 20.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "日常使用微信支付的中国大陆用户"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "微信顶部搜索小程序「微信支付有优惠」",
+        "每周日 24:00 前一键摇一摇领完本周消费赠送的金币",
+        "直接兑换 ¥1,000–¥5,000 微信免费提现券或绑定银行的微信立减金"
+      ],
+      "anti_trap_warning": "消费产生的金币每周日晚清零未领取部分，养成每周日点一下的习惯白省提现手续费！",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "微信支付官方小程序",
+      "source_url": "https://pay.weixin.qq.com/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 90,
+      "tags": [
+        "微信支付",
+        "免费提现",
+        "立减金",
+        "零门槛"
+      ],
+      "change_note": "今日新增：全员可用但极容易忽略的微信隐藏权益。"
+    },
+    {
+      "id": "openai-student-codex-100",
+      "title": "OpenAI 高校学生 $100 Codex 开发额度（北美高校）",
+      "summary": "虽然 4 个月 ChatGPT Plus 活动已关窗，但经认证的美国及加拿大高校学生目前仍可领取 $100 的 ChatGPT Codex 专属编程额度。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "value_label": "$100 Codex 额度",
+      "estimated_value_usd": 100.0,
+      "status": "new",
+      "difficulty": "medium",
+      "prerequisites": [
+        "美国或加拿大认证高校在读学生身份"
+      ],
+      "stack_triggers": [
+        "edu_email",
+        "global_account"
+      ],
+      "claim_steps": [
+        "用北美高校邮箱完成 OpenAI 学生验证",
+        "进入 Codex 权益入口认领 $100 额度"
+      ],
+      "anti_trap_warning": "仅限美/加高校；额度耗尽前确认未开启自动月付续费。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 90,
+      "expires_at": null,
+      "source_name": "FelloAI 2026-12-27",
+      "source_url": "https://felloai.com/ai-deals/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 89,
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "学生额度"
+      ],
+      "change_note": "12/27 核验仍可领。"
+    },
+    {
+      "id": "github-codespaces-120h-free-cloud-dev",
+      "title": "GitHub Codespaces 隐藏常驻福利：每人每月 120 核小时免费云端 VS Code 主机",
+      "summary": "所有免费个人 GitHub 账号每月自带 120 核小时（即 2 核机器 60 小时）+ 15GB 存储空间（Pro/学生为 180 核小时），在 iPad 或轻薄本浏览器里白嫖 Linux 云开发环境。",
+      "category": "ai_cloud",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "global_us",
+        "cn",
+        "edu"
+      ],
+      "value_label": "60 小时/月免费云开发机",
+      "estimated_value_usd": 60.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "任意免费 GitHub 账号，免绑信用卡"
+      ],
+      "stack_triggers": [
+        "github"
+      ],
+      "claim_steps": [
+        "打开任意自己的 GitHub 仓库 → 点击绿色 Code → Codespaces → Create codespace",
+        "在 Settings → Codespaces 将自动休眠时间设为 15–30 分钟，防止后台空跑浪费额度"
+      ],
+      "anti_trap_warning": "未绑卡用户用完免费额度会自动暂停不扣钱；若绑了卡，务必在 Billing 将 Codespaces 消费上限设为 $0！",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "GitHub Codespaces 官方文档",
+      "source_url": "https://github.com/features/codespaces",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 89,
+      "tags": [
+        "GitHub",
+        "云开发机",
+        "免绑卡",
+        "隐藏权益"
+      ],
+      "change_note": "今日新增：大量开发者有 GitHub 账号却从没用过每月白送的 120 核小时。"
+    },
+    {
+      "id": "steam-winter-sale-90pct-steals",
+      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
+      "summary": "CheapShark 今日实时扫出的 90%–95% 折扣神作：《Battlefield 1 / 3》仅 $1.99（-95%）、《极乐迪斯科》$3.99（-90%）、《神界：原罪》《风暴之城》全部一折区间。",
+      "category": "software_media",
+      "perk_type": "stack_discount",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "0.5–1 折（$1.99 起）",
+      "estimated_value_usd": 35.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "Steam 账号（国区折算人民币通常更便宜）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "打开 Steam 冬季特卖页面搜索目标游戏",
+        "核对是否包含完整 DLC（如 Final Cut / Enhanced Edition）再入手"
+      ],
+      "anti_trap_warning": "只买确实想玩的神作，别被 1 折冲动塞满吃灰库。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2027-01-05",
+      "source_name": "CheapShark 实时抓取",
+      "source_url": "https://store.steampowered.com/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 89,
+      "tags": [
+        "Steam冬促",
+        "一折史低",
+        "极乐迪斯科",
+        "战地"
+      ],
+      "change_note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
+    },
+    {
+      "id": "microsoft-365-autodesk-canva-edu",
+      "title": "学生办公与设计补齐包：Microsoft 365 教育版（1TB OneDrive）+ Autodesk 全家桶 + Canva Pro",
+      "summary": "用学校邮箱白嫖正版 Office 在线/桌面套件 + 1TB OneDrive 网盘、AutoCAD/Maya/3ds Max 全套学生授权，以及通过 GitHub 学生包免费领 Canva Pro。",
+      "category": "software_media",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "cn",
+        "edu"
+      ],
+      "value_label": "1TB 网盘 + 专业套件免费",
+      "estimated_value_usd": 220.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "高校 .edu 邮箱（Autodesk 需学信网/学生证）"
+      ],
+      "stack_triggers": [
+        "edu_email",
+        "github"
+      ],
+      "claim_steps": [
+        "Microsoft 365 Education 页面输入学校邮箱直接领取（视学校授权含 1TB 云盘）",
+        "Autodesk Education 提交在读证明免费用全套 CAD/3D 软件",
+        "通过 GitHub Student Pack 领取 12 个月免费 Canva Pro"
+      ],
+      "anti_trap_warning": "毕业停用学校邮箱前务必把 OneDrive 个人资料迁移备份，防止账号回收丢文件。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Microsoft / Autodesk 官方教育",
+      "source_url": "https://www.microsoft.com/en-us/education/products/office",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 88,
+      "tags": [
+        "Office",
+        "1TB网盘",
+        "Autodesk",
+        "Canva"
+      ],
+      "change_note": "今日新增：补齐学生办公与设计免费矩阵。"
+    },
+    {
+      "id": "railway-12306-points-free-ticket",
+      "title": "12306 铁路畅行会员隐藏积分：满 10,000 分 0 元换高铁票（附：不按年底统一清零辟谣）",
+      "summary": "常坐高铁动车的人常忘激活「铁路畅行会员」！激活后每次买票返 5 倍积分（100 积分 = ¥1），满 10,000 分即可 0 元兑换带「兑」字高铁票；官方 12 月刚辟谣：实行入账滚动 12 个月有效，非 12/31 统一清零。",
+      "category": "finance_cn",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "满 1 万分 0 元换 ¥100 车票",
+      "estimated_value_usd": 25.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "中国大陆铁路 12306 账号（未激活会员不累计积分！）"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "打开铁路 12306 App → 底部「铁路会员」点击免费激活（未激活之前坐车白白损失 5% 返利！）",
+        "查看「即将过期积分」（自每笔乘车入账起满 12 个月失效）",
+        "买票时认准带「兑」字车次，直接 0 元用积分全额抵扣"
+      ],
+      "anti_trap_warning": "以前没点过「激活会员」的历史车票无法补录，今天先激活起来；积分兑换车票可改签但不可退票。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "中国日报 / 央视 2026-12 官方辟谣",
+      "source_url": "https://cn.chinadaily.com.cn/a/202612/12/WS6b1ce073e4b0e14252fd102f.html",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 88,
+      "tags": [
+        "12306积分",
+        "0元换高铁票",
+        "隐藏权益",
+        "辟谣"
+      ],
+      "change_note": "今日新增：既能免费换票，顺便帮你辟谣网传年底清零焦虑。"
+    },
+    {
+      "id": "apple-new-device-3mo-services-bundle",
+      "title": "新买 Apple 设备隐藏福利：新购 iPhone / Mac / iPad / AirPods 免费领 3 个月 Apple 服务",
+      "summary": "过去 90 天内买了新 Apple 硬件或 Beats/AirPods 的人常忘领：激活设备后可在设置顶部直接白领 3 个月 Apple Music、Apple TV+ 与 Apple Arcade。",
+      "category": "software_media",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "cn",
+        "global_us"
+      ],
+      "value_label": "免费 3 个月三项服务",
+      "estimated_value_usd": 45.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "90 天内新激活的符合条件 Apple 设备 / AirPods / Beats"
+      ],
+      "stack_triggers": [
+        "apple_user"
+      ],
+      "claim_steps": [
+        "配对或激活新设备后打开「设置」→ 顶部「包含的免费服务」提示条",
+        "在激活 90 天内分别点击兑换 Apple Music / TV+ / Arcade（海外区全套可用）"
+      ],
+      "anti_trap_warning": "必须在激活设备 90 天内领取，过期作废；到期会自动续费，领完立即设提醒。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 85,
+      "expires_at": null,
+      "source_name": "Apple Official Hardware Offers",
+      "source_url": "https://offers.applemusic.apple/zh-cn/new-device-offer",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 87,
+      "tags": [
+        "Apple新机",
+        "隐藏福利",
+        "3个月免费"
+      ],
+      "change_note": "今日新增：圣诞/年底刚换新机或买 AirPods 别忘领！"
+    },
+    {
+      "id": "apple-official-refurbished-15pct",
+      "title": "Apple 官方翻新商店常驻神价：Mac / iPad 官方直降 15%，全新外壳电池 + 完整一年官保",
+      "summary": "比全新机便宜 15%（常比教育优惠还低且不限学生身份），苹果官方换全新外壳与全新电池，支持买 AppleCare+ 与 14 天无理由退货，性价比极高。",
+      "category": "hardware_deals",
+      "perk_type": "stack_discount",
+      "regions": [
+        "cn",
+        "global_us"
+      ],
+      "value_label": "官翻直降 15%（省 ¥1,000+）",
+      "estimated_value_usd": 180.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "无身份门槛（国区/美区/港区官网均可）"
+      ],
+      "stack_triggers": [
+        "apple_user"
+      ],
+      "claim_steps": [
+        "访问 apple.com.cn/cn/shop/refurbished 筛选 Mac / iPad 机型",
+        "对比国补叠加价与官翻价，高配定制内存/硬盘版官翻通常比全网更便宜"
+      ],
+      "anti_trap_warning": "热门高配机型上架很快被秒，适合收藏页面定期刷新；不支持与国内部分地区国补叠加。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Apple Official Refurbished",
+      "source_url": "https://www.apple.com.cn/cn/shop/refurbished",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 86,
+      "tags": [
+        "Apple官翻",
+        "Mac",
+        "iPad",
+        "省¥1000+"
+      ],
+      "change_note": "今日新增：高配 Mac 性价比常驻渠道。"
+    },
+    {
+      "id": "google-dev-standard-skills-credits",
+      "title": "Google Developer Program 免费版：每月白送 35 个 Google Skills 积分",
+      "summary": "零付费零绑卡！免费注册 Google Developer Program Standard 并加入 Cloud Innovators，每月自动获赠 35 个动手实验积分与云沙盒。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "value_label": "35 积分/月（免绑卡）",
+      "estimated_value_usd": 35.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "普通 Google 账号，无需信用卡"
+      ],
+      "stack_triggers": [
+        "google_ai_pro",
+        "global_account",
+        "github"
+      ],
+      "claim_steps": [
+        "访问 developers.google.com/profile 免费创建开发者档案",
+        "勾选加入 Cloud Innovators 计划每月自动到账 35 积分"
+      ],
+      "anti_trap_warning": "零扣费风险；临时实验环境在实验结束后自动释放。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Google Developer Program FAQ",
+      "source_url": "https://developers.google.com/profile/help/benefits",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 86,
+      "tags": [
+        "Google",
+        "零门槛",
+        "免绑卡"
+      ],
+      "change_note": "很多人漏掉的免费档月度积分。"
+    },
+    {
+      "id": "gamerpower-pc-freebies-arknights-indiegala",
+      "title": "GamerPower 实时免费游戏与礼包：终末地礼包 + IndieGala 多款原价 $29.99 DRM-Free 游戏",
+      "summary": "今日活跃免费 PC 游戏与游戏内道具兑换码：含《明日方舟：终末地》Gift Pack 兑换码、《Best Plumber》《Last Room》（原价 $29.99）等 DRM-Free 永久免费入库。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "原价 $29.99 → 免费",
+      "estimated_value_usd": 30.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 IndieGala / 对应游戏账号，无需绑卡"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "打开 GamerPower 活动直达链接点击 Get Giveaway",
+        "在 IndieGala 或对应平台一键添加到个人库永久保留"
+      ],
+      "anti_trap_warning": "部分礼包兑换码限量先到先得，领完即止。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "GamerPower API 实时抓取",
+      "source_url": "https://www.gamerpower.com/giveaways/pc",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 85,
+      "tags": [
+        "喜加一",
+        "DRM-Free",
+        "游戏礼包"
+      ],
+      "change_note": "今日从 GamerPower API 实时同步。"
+    },
+    {
+      "id": "alienware-arena-dwarven-realms-steam",
+      "title": "Alienware Arena 免费领 Steam 正式版 Key：《Dwarven Realms》（仅需 10 签到积分）",
+      "summary": "外星人官方社区 Alienware Arena 年底福利：免费注册并攒 10 点签到/日常积分即可 0 元兑换 Steam 动作刷宝正式版游戏《Dwarven Realms》激活码，送完即止。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "免费 Steam 正式版 Key",
+      "estimated_value_usd": 10.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 Alienware Arena 账号（每日签到/浏览领 10 ARP 积分）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "登录 alienwarearena.com 完成每日登录/小任务凑满 10 点 Arena Reward Points",
+        "进入 Giveaways 页面找到《Dwarven Realms》领取 Steam 激活码并到 Steam 激活永久入库"
+      ],
+      "anti_trap_warning": "Key 数量有限先到先得；无需绑卡，仅需免费账号积分。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Forbes 2026-12 核验",
+      "source_url": "https://www.alienwarearena.com/",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "hot_score": 84,
+      "tags": [
+        "Steam Key",
+        "喜加一",
+        "免绑卡",
+        "限量"
+      ],
+      "change_note": "今日新增：免绑卡零成本领 Steam 正式版游戏 Key。"
+    },
+    {
+      "id": "google-ai-pro-gcp-10-monthly",
+      "title": "Google AI Pro 隐藏权益：每月 $10 Google Cloud / Gemini API 额度",
+      "summary": "订阅 Google AI Pro ($19.99/月) 自动解锁 Google Developer Program，每月发 $10 Cloud / Gemini API 额度（按月累积，每笔有效期 12 个月）。",
+      "category": "ai_cloud",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "global_us"
+      ],
+      "value_label": "$10/月（年计 $120）",
+      "estimated_value_usd": 120.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "已有 Google AI Pro / Ultra 订阅",
+        "开通同账号 Google Developer Profile",
+        "首次在 AI Studio 手动认领"
+      ],
+      "stack_triggers": [
+        "google_ai_pro"
+      ],
+      "claim_steps": [
+        "登录 developers.google.com 开通 Developer Profile",
+        "进入 Google AI Studio 按引导认领每月 $10 Cloud/Gemini 额度",
+        "在 GCP Billing 设置 $9 预算告警防超额扣费"
+      ],
+      "anti_trap_warning": "必须手动认领激活才会入账！建议在 GCP Billing 设 $9 预算告警防止超额扣卡。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Google Developer Program FAQ",
+      "source_url": "https://developers.google.com/profile/help/benefits",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 99,
+      "tags": [
+        "Google AI Pro",
+        "隐藏权益",
+        "GCP",
+        "Gemini API"
+      ],
+      "change_note": "2026-12 官方确认：AI Studio 内可直接一键认领，按月累积 12 个月。"
+    },
+    {
+      "id": "github-student-pack-2026",
+      "title": "GitHub 学生包：Copilot + $200 DigitalOcean + $100 Azure + 免费域名 + 80+ 权益",
+      "summary": "含金量最高的学生开发者大礼包：GitHub Pro、Copilot Student（含 AI Credits）、DigitalOcean $200、Azure $100/年（免绑卡）、免费首年域名等。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "cn",
+        "edu"
+      ],
+      "value_label": "总值 $1,000+",
+      "estimated_value_usd": 450.0,
+      "status": "active",
+      "difficulty": "medium",
+      "prerequisites": [
+        "高校在读学生（.edu 邮箱或学信网/学生证）",
+        "GitHub 开启 2FA"
+      ],
+      "stack_triggers": [
+        "edu_email",
+        "github"
+      ],
+      "claim_steps": [
+        "访问 education.github.com/pack 提交学生认证",
+        "优先领 Copilot Student、Azure 免卡 $100/年、DigitalOcean $200、Namecheap 免费 .me 域名"
+      ],
+      "anti_trap_warning": "免费域名与云额度 12 个月后会自动按原价续费！领取后务必关自动续费并设提醒。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 330,
+      "expires_at": null,
+      "source_name": "GitHub Education Official",
+      "source_url": "https://education.github.com/pack",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 97,
+      "tags": [
+        "学生包",
+        "GitHub",
+        "Copilot",
+        "云额度"
+      ],
+      "change_note": "2026 Q4 核验有效。"
+    },
+    {
+      "id": "openrouter-free-llm-models-2026",
+      "title": "OpenRouter `openrouter/free` 自动免费路由 + `:free` 模型池（免绑卡每天 50–1000 次）",
+      "summary": "注册 OpenRouter 无需绑卡即可每天免费调用 50 次（充值 $10 留着不花永久提额至 1,000 次/天）；直接填模型 ID `openrouter/free` 可自动路由到当前在线的免费模型（含 Kimi K3.2、GLM 5.3、Gemma 4、DeepSeek）。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "50–1000次/天（自动免费路由）",
+      "estimated_value_usd": 80.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "邮箱或 GitHub 登录，免费档无需绑卡"
+      ],
+      "stack_triggers": [
+        "github",
+        "global_account"
+      ],
+      "claim_steps": [
+        "访问 openrouter.ai 生成免费 API Key（免绑卡）",
+        "在脚本或客户端直接填 `openrouter/free` 自动调度可用免费模型，或手动挑选带 `:free` 后缀的指定模型",
+        "如需高频调用，一次性充值 $10 留在余额不消耗即可永久解锁每日 1,000 次免费请求"
+      ],
+      "anti_trap_warning": "务必确认使用 `openrouter/free` 或带 `:free` 后缀的模型 ID！其他模型会扣余额。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "OpenRouter 官方 / BetterClaw 2026-12 核验",
+      "source_url": "https://openrouter.ai/openrouter/free",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 96,
+      "tags": [
+        "OpenRouter",
+        "自动免费路由",
+        "免绑卡",
+        "开源大模型"
+      ],
+      "change_note": "今日补充实用技巧：直接调用 `openrouter/free` 自动切换可用免费模型，告别手动换模型名。"
+    },
+    {
+      "id": "cn-free-llm-api-matrix-2026",
+      "title": "国内大模型免费 API 矩阵：火山每日 200 万 + 百炼百万永久 + 硅基流动 + 腾讯混元",
+      "summary": "无需外币卡白嫖千万级 Token：火山引擎每日 200 万免费 Tokens、阿里云百炼 100 万永久有效、腾讯混元 100 万/年、硅基流动多款开源模型 0 元调用。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "千万级免费 Tokens",
+      "estimated_value_usd": 60.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "国内手机号与实名认证（免信用卡）"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay",
+        "github"
+      ],
+      "claim_steps": [
+        "开通火山方舟、阿里云百炼、硅基流动控制台领免费额度",
+        "后台关闭「超额后付费」防止免费包用完扣余额"
+      ],
+      "anti_trap_warning": "部分平台免费包用完会自动转按量付费，务必开启「用尽即停」。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "腾讯云开发者社区 / 百度智能云",
+      "source_url": "https://cloud.tencent.com/developer/article/2626756",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 94,
+      "tags": [
+        "国产大模型",
+        "API白嫖",
+        "免绑卡"
+      ],
+      "change_note": "常驻高性价比国内 API 组合。"
+    },
+    {
+      "id": "figma-jetbrains-notion-edu-trifecta",
+      "title": "学生软件三件套：Figma Education + JetBrains 全家桶 + Notion Plus",
+      "summary": "一次高校认证白嫖三大高频生产力软件：Figma 教育专业版（$1,080/年）、JetBrains 全套 IDE（$199/年）与 Notion Education Plus。",
+      "category": "software_media",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "cn",
+        "edu"
+      ],
+      "value_label": "估值 $1,300+/年",
+      "estimated_value_usd": 300.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "高校 .edu 邮箱或 GitHub Student 认证"
+      ],
+      "stack_triggers": [
+        "edu_email",
+        "github"
+      ],
+      "claim_steps": [
+        "Figma 官网申请 Education 免费升级",
+        "JetBrains 用 GitHub Student 一键秒批全家桶",
+        "Notion 绑定学校邮箱免费切 Plus"
+      ],
+      "anti_trap_warning": "三项均免绑卡，每年复审一次学生身份即可。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Get AI Perks / 官方教育计划",
+      "source_url": "https://www.getaiperks.com/en/ai/student-software-discounts",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 93,
+      "tags": [
+        "Figma",
+        "JetBrains",
+        "Notion",
+        "免绑卡"
+      ],
+      "change_note": "全部正常开放。"
+    },
+    {
+      "id": "aliyun-edu-300-voucher",
+      "title": "阿里云「云工开物」国内高校学生 ¥300 无门槛云与 AI 券",
+      "summary": "国内高校在校生认证即领 ¥300 无门槛抵扣券，覆盖 ECS 云服务器、数据库、云电脑与阿里云百炼大模型，零成本跑个人项目。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "cn",
+        "edu"
+      ],
+      "value_label": "¥300 无门槛券",
+      "estimated_value_usd": 42.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "中国大陆高校在读学生（支付宝/学信网一键认证）"
+      ],
+      "stack_triggers": [
+        "edu_email",
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "打开 university.aliyun.com/buycenter 完成高校认证领券",
+        "确认结算应付 ¥0 后立刻关闭自动续费"
+      ],
+      "anti_trap_warning": "下单页务必核对抵扣后实付 ¥0，并关闭自动续费防次年扣款。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 350,
+      "expires_at": null,
+      "source_name": "阿里云云工开物官方",
+      "source_url": "https://university.aliyun.com/buycenter/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 92,
+      "tags": [
+        "阿里云",
+        "学生权益",
+        "¥300"
+      ],
+      "change_note": "常驻国内学生云羊毛。"
+    },
+    {
+      "id": "taobao-88vip-hidden-perks-bundle",
+      "title": "淘宝 88VIP 隐藏联名大礼包查漏：网易云 + 视频 + 夸克 + 希尔顿/万豪金卡",
+      "summary": "开了 88VIP 别只领优酷/芒果！记得把网易云黑胶、夸克网盘 SVIP、高德打车、飞猪省钱卡、淘票票、希尔顿/万豪金卡全部领齐。",
+      "category": "software_media",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "cn"
+      ],
+      "value_label": "联名权益约 ¥300+/年",
+      "estimated_value_usd": 42.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "已有淘宝 88VIP 会员（淘气值 ≥1000 仅 ¥88/年）"
+      ],
+      "stack_triggers": [
+        "taobao_88vip",
+        "cn_bank_pay"
+      ],
+      "claim_steps": [
+        "手机淘宝 → 我的淘宝 → 88VIP 中心逐项检查联名与酒店出行权益",
+        "重点查漏：夸克网盘、高德打车每月券、飞猪省钱卡、万豪/希尔顿金卡挑战"
+      ],
+      "anti_trap_warning": "去支付宝关闭 88VIP 自动扣款；部分权益绑定后年内不可换绑。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 355,
+      "expires_at": null,
+      "source_name": "淘宝 88VIP 实测",
+      "source_url": "https://www.taobao.com/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 91,
+      "tags": [
+        "88VIP",
+        "隐藏权益",
+        "夸克",
+        "酒店会籍"
+      ],
+      "change_note": "核心 9 项联名权益年底均正常可领。"
+    },
+    {
+      "id": "cn-jd-gov-subsidy-edu-stack",
+      "title": "数码硬件神价叠 Buff：京东/云闪付「国补 + 教育优惠 + 满减」三重叠加",
+      "summary": "买单价 ≤¥6,000 的 iPad、Mac、手机、平板时，先领省份国补资格，再叠京东学生教育优惠与品类券，单件直降 ¥600–¥1,500+。",
+      "category": "hardware_deals",
+      "perk_type": "stack_discount",
+      "regions": [
+        "cn",
+        "edu"
+      ],
+      "value_label": "直降 ¥600–¥1,500+",
+      "estimated_value_usd": 140.0,
+      "status": "active",
+      "difficulty": "medium",
+      "prerequisites": [
+        "京东账号与云闪付实名一致",
+        "省份国补资格 + 学生认证"
+      ],
+      "stack_triggers": [
+        "cn_bank_pay",
+        "apple_user",
+        "edu_email"
+      ],
+      "claim_steps": [
+        "云闪付或京东国补专区领所在省份品类资格",
+        "完成京东教育优惠认证并在结算页确认三重补贴同时生效"
+      ],
+      "anti_trap_warning": "国补通常需快递员现场拆封激活核验 SN 码，买前确认配置。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "京东/Apple 教育优惠",
+      "source_url": "https://www.apple.com.cn/cn-edu/store",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 90,
+      "tags": [
+        "国补",
+        "数码硬件",
+        "教育优惠",
+        "京东"
+      ],
+      "change_note": "年底国补额度紧张，下单前先查余量。"
+    },
+    {
+      "id": "indie-zero-cost-fullstack-2026",
+      "title": "独立开发零成本全栈全家桶：Cloudflare Pages + Supabase + Neon + Resend",
+      "summary": "做公开微产品零服务器成本架构：Cloudflare Pages 无限带宽 + Supabase/Neon 免费 Postgres + Resend 免费发信 + GitHub Actions 定时任务。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "省 ~$60/月运维费",
+      "estimated_value_usd": 240.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "GitHub 账号，全程免绑信用卡即可起步"
+      ],
+      "stack_triggers": [
+        "github"
+      ],
+      "claim_steps": [
+        "静态站与本羊毛雷达直接托管到 Cloudflare Pages / GitHub Pages",
+        "需要数据库与用户登录时接入 Supabase 或 Neon Free Tier"
+      ],
+      "anti_trap_warning": "Supabase 免费库 7 天无访问会休眠；商业站点优先用 Cloudflare Pages。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Dev.to 2027 Free Plans",
+      "source_url": "https://dev.to/devopsdaily/best-free-plans-to-build-a-full-app-in-2027-hosting-database-auth-files-email-and-cron-scored-40ln",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 88,
+      "tags": [
+        "Cloudflare",
+        "白嫖基础设施",
+        "免绑卡"
+      ],
+      "change_note": "Heroku/Glitch 免费层已退出，此栈稳居首选。"
+    },
+    {
+      "id": "apple-music-student-free-apple-tv",
+      "title": "Apple Music 学生方案隐藏联动：¥6/月（海外 $5.99）白送 Apple TV+",
+      "summary": "高校学生订阅 Apple Music 学生价（国区仅 ¥6/月），免费附赠全套 Apple TV+ 原创剧集会员（单订原价 $9.99/月）。",
+      "category": "software_media",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "global_us",
+        "cn",
+        "edu"
+      ],
+      "value_label": "白送 Apple TV+（省 $120/年）",
+      "estimated_value_usd": 110.0,
+      "status": "active",
+      "difficulty": "easy",
+      "prerequisites": [
+        "高校在读学生（UNiDAYS / 支付宝学籍验证）"
+      ],
+      "stack_triggers": [
+        "edu_email",
+        "apple_user",
+        "global_account"
+      ],
+      "claim_steps": [
+        "在 Apple Music 订阅页选择大学生方案并认证",
+        "用同一 Apple ID 登录 Apple TV App 即可免费观看"
+      ],
+      "anti_trap_warning": "不可家人共享；满 48 个月或未通过年度复审自动按原价续费。",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 360,
+      "expires_at": null,
+      "source_name": "Apple Official Student Offer",
+      "source_url": "https://offers.applemusic.apple/zh-cn/student-offer",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 88,
+      "tags": [
+        "Apple Music",
+        "Apple TV+",
+        "隐藏联动"
+      ],
+      "change_note": "持续有效。"
+    },
+    {
+      "id": "oracle-cloud-always-free-2026",
+      "title": "Oracle Cloud Always Free：永久免费 ARM 云主机（2026 缩水至 2核12GB）",
+      "summary": "虽然 2026 年配额从 4C24G 减半至 2 OCPU / 12GB 内存，但仍是全网最强永久免费 VPS（另送 10TB/月出站流量）。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us"
+      ],
+      "value_label": "2核 12GB 永久 VPS",
+      "estimated_value_usd": 120.0,
+      "status": "active",
+      "difficulty": "hard",
+      "prerequisites": [
+        "支持外币预授权的实体信用卡",
+        "干净网络与真实账单地址"
+      ],
+      "stack_triggers": [
+        "global_account",
+        "github"
+      ],
+      "claim_steps": [
+        "注册 Oracle Cloud Free Tier 并选择相对不拥挤的区域",
+        "建机认准 Always Free 标签，严格控制在 2 OCPU + 12GB RAM 内"
+      ],
+      "anti_trap_warning": "配额已缩水为 2C12G！超出免费上限会直接扣费，且注册风控极严勿频繁换 IP 重试。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "SnapDeploy 2026",
+      "source_url": "https://snapdeploy.dev/state-of-free-hosting",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 84,
+      "tags": [
+        "甲骨文",
+        "永久免费",
+        "配额缩水"
+      ],
+      "change_note": "权益缩水预警：ARM 免费配额由 4核24GB 降为 2核12GB。"
+    },
+    {
+      "id": "expired-openai-4mo-student-plus",
+      "title": "[已失效+防反薅] OpenAI 学生 4 个月 ChatGPT Plus（10/31 已关窗，已领者快取消！）",
+      "summary": "2026 返校季 4 个月免费 Plus 已截止新领。8–10 月上车的同学即将满期，忘取消会自动扣 $20/月！",
+      "category": "ai_cloud",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "value_label": "新领已黄 / 防反薅 $20",
+      "estimated_value_usd": 0.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "仅提醒已上车老用户防扣款"
+      ],
+      "stack_triggers": [
+        "edu_email",
+        "global_account"
+      ],
+      "claim_steps": [
+        "新用户跳过（改领 $100 Codex）",
+        "已领用户进入 ChatGPT → Settings → Subscription 核对到期日并提前取消"
+      ],
+      "anti_trap_warning": "高危反薅预警！9 月初领的 4 个月免费期将在 1 月初自动扣费 $20/月！",
+      "needs_cancel_reminder": true,
+      "default_cancel_days": 10,
+      "expires_at": "2026-10-31",
+      "source_name": "FelloAI 2026-12-27",
+      "source_url": "https://felloai.com/ai-deals/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 88,
+      "tags": [
+        "防反薅",
+        "已失效",
+        "ChatGPT"
+      ],
+      "change_note": "防反薅预警。"
+    },
+    {
+      "id": "expired-mistral-free-api-tier",
+      "title": "[已失效避坑] Mistral Free Plan 免费 API 额度已取消（现直接返回 HTTP 402）",
+      "summary": "许多旧攻略仍把 Mistral 列在「永久免绑卡免费大模型 API」名单里，但经 2026-12 核验，Mistral Free 套餐现已不再包含 API 免费调用额度，未充值调用直接报 HTTP 402。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us"
+      ],
+      "value_label": "免费 API 已取消 (402)",
+      "estimated_value_usd": 0.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "需先预充值或升级付费套餐方可使用 API"
+      ],
+      "stack_triggers": [
+        "github",
+        "global_account"
+      ],
+      "claim_steps": [
+        "无需再去折腾 Mistral 免费 Key，替代方案：直接用 OpenRouter `openrouter/free`、Google AI Studio 或 Groq 免费层"
+      ],
+      "anti_trap_warning": "2026-12 实测 Mistral Free 套餐调用 API 直接报错 HTTP 402，别再按旧博客白注册折腾。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-23",
+      "source_name": "BetterClaw 2026-12-23 实测",
+      "source_url": "https://www.betterclaw.io/blog/free-ai-api-credits",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "hot_score": 82,
+      "tags": [
+        "辟谣避坑",
+        "Mistral",
+        "API变更"
+      ],
+      "change_note": "今日新增辟谣：Mistral 免费 API 层已取消，改用 OpenRouter/Groq/Gemini。"
+    },
+    {
+      "id": "expired-perplexity-partner-free-year",
+      "title": "[辟谣避坑] Perplexity Pro「PayPal / 运营商送一年」基本全关窗",
+      "summary": "全网流传的 PayPal/Venmo、Xfinity、运营商免费一年多为 2025 旧活动，截至 2026 年底几乎停发，警惕 80% off 钓鱼码。",
+      "category": "software_media",
+      "perk_type": "hidden_benefit",
+      "regions": [
+        "global_us"
+      ],
+      "value_label": "大面积失效（防钓鱼）",
+      "estimated_value_usd": 0.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "仅剩官方学生 5 折等极少数渠道"
+      ],
+      "stack_triggers": [
+        "global_account",
+        "edu_email"
+      ],
+      "claim_steps": [
+        "跳过过期 SEO 文章里的 PayPal 免费一年旧链接",
+        "刚需仅走官方学生/教师 5 折通道"
+      ],
+      "anti_trap_warning": "全网最泛滥的过期 AI 羊毛之一，谨防钓鱼站骗卡。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-09-30",
+      "source_name": "Dupple / AIPostHub 辟谣",
+      "source_url": "https://dupple.com/learn/how-to-get-perplexity-pro-for-free",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 81,
+      "tags": [
+        "辟谣避坑",
+        "Perplexity",
+        "防钓鱼"
+      ],
+      "change_note": "辟谣避坑项。"
+    },
+    {
+      "id": "expired-cursor-student-free-year",
+      "title": "[已失效避坑] Cursor 学生免费一年 Pro（已于 2026-06-25 彻底关闭）",
+      "summary": "官方已关闭学生免费一年新申请，网上的代认证均为过期信息或骗局。",
+      "category": "ai_cloud",
+      "perk_type": "free_credit",
+      "regions": [
+        "global_us",
+        "edu"
+      ],
+      "value_label": "已关窗（原值 $240）",
+      "estimated_value_usd": 0.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "已停止新申请"
+      ],
+      "stack_triggers": [
+        "edu_email"
+      ],
+      "claim_steps": [
+        "勿花钱买代认证，替代方案为 GitHub Copilot Student"
+      ],
+      "anti_trap_warning": "2026-06-25 已永久关闭！任何声称包过 Cursor 一年学生 Pro 的代认证均为骗局。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-06-25",
+      "source_name": "TinyFish / Continuum",
+      "source_url": "https://www.tinyfish.ai/blog/free-ai-credits-for-students",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-26",
+      "hot_score": 78,
+      "tags": [
+        "已失效",
+        "辟谣避坑",
+        "Cursor"
+      ],
+      "change_note": "确认仍关闭。"
+    },
+    {
+      "id": "epic-holiday-mystery-game-monument-valley-3",
+      "title": "[已过期] Epic 圣诞第 12 款喜加一：《纪念碑谷 3 / Monument Valley 3》（12/28 16:00 UTC 已结束）",
+      "summary": "12/27–28 限时免费的《Monument Valley 3》已于 12/28 16:00 UTC 截止，当前已接棒为第 13 款《异形：隔离 / Alien: Isolation》。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "已结束（已换新）",
+      "estimated_value_usd": 0.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "已截止"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "已下架，请直接去领今日新解锁的《Alien: Isolation》"
+      ],
+      "anti_trap_warning": "12/28 16:00 UTC 已恢复原价，请改领今日新解锁的《异形：隔离》。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-27",
+      "source_name": "Epic Games Store",
+      "source_url": "https://store.epicgames.com/zh-CN/free-games",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 70,
+      "tags": [
+        "已结束",
+        "Epic喜加一"
+      ],
+      "change_note": "12/28 16:00 UTC 正式下架，已切为《Alien: Isolation》。"
+    },
+    {
+      "id": "epic-holiday-mystery-game-unbeatable",
+      "title": "[已过期] Epic 圣诞第 11 款喜加一：《UNBEATABLE》（12/27 16:00 UTC 已结束）",
+      "summary": "12/26–27 限时免费的《UNBEATABLE》已于 12/27 16:00 UTC 截止，当前已接棒为第 12 款《纪念碑谷 3 / Monument Valley 3》。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "已结束（已换新）",
+      "estimated_value_usd": 0.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "已截止"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "已下架，请直接去领今日新解锁的《Monument Valley 3》"
+      ],
+      "anti_trap_warning": "12/27 16:00 UTC 已恢复原价，别再翻旧链接，去领今天的《纪念碑谷 3》。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-26",
+      "source_name": "Epic Games Store",
+      "source_url": "https://store.epicgames.com/zh-CN/free-games",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 70,
+      "tags": [
+        "已结束",
+        "Epic喜加一"
+      ],
+      "change_note": "12/27 16:00 UTC 正式下架，已切为《Monument Valley 3》。"
+    },
+    {
+      "id": "gog-free-memoria-dec2026",
+      "title": "[已过期] GOG 限免 DRM-Free《Memoria》（12/28 14:00 UTC 已结束）",
+      "summary": "GOG 圣诞周末限免《Memoria》已于 12 月 28 日 09:00 ET（14:00 UTC）结束并恢复原价 $19.99。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "已恢复原价",
+      "estimated_value_usd": 0.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "已截止"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "活动已结束，可改领今日 Epic《异形：隔离》或 Alienware Arena Steam Key"
+      ],
+      "anti_trap_warning": "已于 12/28 14:00 UTC 恢复原价，下单前注意核对价格是否为 $0。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-27",
+      "source_name": "Forbes / GOG",
+      "source_url": "https://www.gog.com/",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 68,
+      "tags": [
+        "已结束",
+        "GOG"
+      ],
+      "change_note": "12/28 14:00 UTC 限免截止。"
+    }
+  ]
+}

@@ -1,34 +1,17 @@
 {
-  "previous_date": "2026-12-27",
-  "current_date": "2026-12-28",
-  "generated_at": "2026-12-29 07:05",
+  "previous_date": "2026-12-28",
+  "current_date": "2026-12-29",
+  "generated_at": "2026-12-29 07:48",
   "summary": {
     "active_count": 38,
     "expired_count": 7,
-    "added_count": 2,
-    "expiring_soon_count": 7,
-    "newly_expired_count": 3,
+    "added_count": 0,
+    "expiring_soon_count": 8,
+    "newly_expired_count": 0,
     "changed_count": 1,
     "total_estimated_usd": 3702.0
   },
-  "added": [
-    {
-      "id": "epic-holiday-mystery-game-alien-isolation",
-      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
-      "value_label": "100% 免费入库",
-      "category": "software_media",
-      "status": "expiring_soon",
-      "note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
-    },
-    {
-      "id": "alienware-arena-dwarven-realms-steam",
-      "title": "Alienware Arena 免费领 Steam 正式版 Key：《Dwarven Realms》（仅需 10 签到积分）",
-      "value_label": "免费 Steam 正式版 Key",
-      "category": "software_media",
-      "status": "new",
-      "note": "今日新增：免绑卡零成本领 Steam 正式版游戏 Key。"
-    }
-  ],
+  "added": [],
   "expiring_soon": [
     {
       "id": "epic-holiday-mystery-game-alien-isolation",
@@ -78,37 +61,25 @@
       "value_label": "免费抵扣 ¥20–¥100 话费",
       "expires_at": "2026-12-31",
       "note": "今日新增：年底清零前顺手回血几十块话费。"
-    }
-  ],
-  "newly_expired": [
-    {
-      "id": "expired-mistral-free-api-tier",
-      "title": "[已失效避坑] Mistral Free Plan 免费 API 额度已取消（现直接返回 HTTP 402）",
-      "value_label": "免费 API 已取消 (402)",
-      "note": "今日新增辟谣：Mistral 免费 API 层已取消，改用 OpenRouter/Groq/Gemini。"
     },
     {
-      "id": "epic-holiday-mystery-game-monument-valley-3",
-      "title": "[已过期] Epic 圣诞第 12 款喜加一：《纪念碑谷 3 / Monument Valley 3》（12/28 16:00 UTC 已结束）",
-      "value_label": "已结束（已换新）",
-      "note": "12/28 16:00 UTC 正式下架，已切为《Alien: Isolation》。"
-    },
-    {
-      "id": "gog-free-memoria-dec2026",
-      "title": "[已过期] GOG 限免 DRM-Free《Memoria》（12/28 14:00 UTC 已结束）",
-      "value_label": "已恢复原价",
-      "note": "12/28 14:00 UTC 限免截止。"
+      "id": "steam-winter-sale-90pct-steals",
+      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
+      "value_label": "0.5–1 折（$1.99 起）",
+      "expires_at": "2027-01-05",
+      "note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
     }
   ],
+  "newly_expired": [],
   "changed": [
     {
-      "id": "openrouter-free-llm-models-2026",
-      "title": "OpenRouter `openrouter/free` 自动免费路由 + `:free` 模型池（免绑卡每天 50–1000 次）",
-      "from_value": "50–1000 次/天免费 API",
-      "to_value": "50–1000次/天（自动免费路由）",
+      "id": "steam-winter-sale-90pct-steals",
+      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
+      "from_value": "0.5–1 折（$1.99 起）",
+      "to_value": "0.5–1 折（$1.99 起）",
       "from_status": "new",
-      "to_status": "active",
-      "note": "今日补充实用技巧：直接调用 `openrouter/free` 自动切换可用免费模型，告别手动换模型名。"
+      "to_status": "expiring_soon",
+      "note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
     }
   ]
 }
