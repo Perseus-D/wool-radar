@@ -96,7 +96,12 @@
   function applyTheme() {
     document.documentElement.setAttribute("data-theme", state.theme);
     const btn = document.getElementById("btn-theme-toggle");
-    if (btn) btn.textContent = state.theme === "dark" ? "浅色" : "深色";
+    if (btn) {
+      const dark = state.theme === "dark";
+      btn.innerHTML = dark
+        ? `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1.6v1.4M8 13v1.4M1.6 8H3M13 8h1.4M3.5 3.5l1 1M11.5 11.5l1 1M12.5 3.5l-1 1M4.5 11.5l-1 1"/></svg><span>浅色</span>`
+        : `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true"><path d="M13 9.7A5.4 5.4 0 0 1 6.3 3a5.5 5.5 0 1 0 6.7 6.7Z"/></svg><span>深色</span>`;
+    }
   }
 
   function statusBadge(status) {
@@ -188,14 +193,16 @@
     const aiBox = document.getElementById("ai-summary-box");
     const ai = DATA.ai_summary;
     if (aiBox && ai && (ai.headline || (ai.bullets && ai.bullets.length))) {
+      const hasBullets = Boolean(ai.bullets && ai.bullets.length);
+      const expanded = Boolean(renderTopStatsAndCounts._aiExpanded);
       aiBox.hidden = false;
       aiBox.innerHTML = `
         <div class="ai-summary-head">
-          <span class="badge badge-new">AI 今日精编简报</span>
-          <span style="font-size:11.5px;color:var(--text-soft);">${esc(ai.generated_by || "")} · ${esc(ai.generated_at || "")}</span>
+          <span class="badge badge-new">今日精编简报</span>
+          ${hasBullets ? `<button type="button" class="ai-toggle-btn" data-toggle-ai="1">${expanded ? "收起要点" : `展开 ${ai.bullets.length} 条要点 ›`}</button>` : `<span style="font-size:12px;color:var(--text-soft);">${esc(ai.generated_at || "")}</span>`}
         </div>
         ${ai.headline ? `<p class="ai-summary-headline">${esc(ai.headline)}</p>` : ""}
-        ${ai.bullets && ai.bullets.length ? `<ul class="ai-summary-list">${ai.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
+        ${hasBullets ? `<ul class="ai-summary-list" ${expanded ? "" : "hidden"}>${ai.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}
       `;
     } else if (aiBox) {
       aiBox.hidden = true;
@@ -267,11 +274,11 @@
     const addedToday = getTodayAddedPerks();
     const expiringToday = getExpiringTodayPerks();
     const pills = [
-      { view: "today", label: "🔥 今日必薅", count: active.length, cls: "" },
-      { view: "added_today", label: "🆕 今日新增", count: addedToday.length, cls: "qf-new" },
-      { view: "expiring_today", label: "⏰ 今日截止", count: expiringToday.length, cls: "qf-warn" },
-      { view: "all", label: "📋 全部有效", count: active.length, cls: "" },
-      { view: "expired", label: "⚠️ 避坑失效", count: expired.length, cls: "qf-danger" },
+      { view: "today", label: "今日必薅", count: active.length, cls: "" },
+      { view: "added_today", label: "今日新增", count: addedToday.length, cls: "qf-new" },
+      { view: "expiring_today", label: "今日截止", count: expiringToday.length, cls: "qf-warn" },
+      { view: "all", label: "全部有效", count: active.length, cls: "" },
+      { view: "expired", label: "避坑失效", count: expired.length, cls: "qf-danger" },
     ];
     bar.hidden = false;
     bar.innerHTML = pills
@@ -287,34 +294,39 @@
     const claimed = state.claimedIds.includes(p.id);
     const rem = state.reminders[p.id];
     const dLeft = p.expires_at ? daysUntil(p.expires_at) : null;
-    const expStr = dLeft !== null && p.status !== "expired" ? (dLeft <= 0 ? "今日截止 · 最后一天" : `剩 ${dLeft} 天`) : "";
     const isAddedToday = todayAddedIdSet().has(p.id) && p.status !== "expired";
+
+    let primaryBadge = statusBadge(p.status);
+    if (p.status !== "expired" && dLeft !== null && dLeft <= 0) {
+      primaryBadge = `<span class="badge badge-urgent">今日截止</span>`;
+    } else if (p.status !== "expired" && dLeft !== null && dLeft <= 7) {
+      primaryBadge = `<span class="badge badge-urgent">剩 ${dLeft} 天</span>`;
+    } else if (isAddedToday) {
+      primaryBadge = `<span class="badge badge-new">今日新增</span>`;
+    }
+
+    const metaParts = [];
+    if (matched) metaParts.push(`<span class="row-meta-tag">匹配装备</span>`);
+    const regText = (p.regions || []).map((r) => esc(regs[r] || r)).join(" / ");
+    if (regText) metaParts.push(`<span>${regText}</span>`);
+    metaParts.push(`<span>${esc(diffLabel(p.difficulty))}</span>`);
+    if (p.anti_trap_warning) metaParts.push(`<span class="row-trap">含防坑提示</span>`);
 
     return `
       <article class="perk-row ${p.status === "expiring_soon" ? "is-urgent" : matched ? "is-matched" : ""} ${p.status === "expired" ? "is-expired" : ""}">
         <div class="row-val-col">
           <div class="row-val-big">${esc(p.value_label)}</div>
-          <div class="badges-row">
-            ${statusBadge(p.status)}
-            ${isAddedToday && p.status !== "new" ? `<span class="badge badge-new">今日新增</span>` : ""}
-            ${expStr ? `<span class="badge badge-urgent">${esc(expStr)}</span>` : ""}
-          </div>
+          <div class="badges-row">${primaryBadge}</div>
         </div>
 
         <div class="row-main">
           <h3 class="row-title" data-open="${esc(p.id)}">${esc(p.title)}</h3>
           <p class="row-summary">${esc(p.summary)}</p>
-          <div class="row-meta">
-            ${matched ? `<span class="badge badge-match">匹配你的装备</span>` : ""}
-            <span>${(p.regions || []).map((r) => esc(regs[r] || r)).join(" · ")}</span>
-            <span>·</span>
-            <span>${esc(diffLabel(p.difficulty))}</span>
-            ${p.anti_trap_warning ? `<span>·</span><span class="row-trap">⚠️ ${esc(p.anti_trap_warning.slice(0, 42))}${p.anti_trap_warning.length > 42 ? "…" : ""}</span>` : ""}
-          </div>
+          <div class="row-meta">${metaParts.join(`<span>·</span>`)}</div>
         </div>
 
         <div class="row-actions">
-          <button type="button" class="btn btn-sm btn-primary" data-open="${esc(p.id)}">攻略</button>
+          <button type="button" class="btn btn-sm btn-tinted" data-open="${esc(p.id)}">详情</button>
           ${
             p.status !== "expired"
               ? `<button type="button" class="btn btn-sm ${claimed ? "btn-claimed" : "btn-ghost"}" data-claim="${esc(p.id)}">${claimed ? "✓ 已薅" : "已薅"}</button>`
@@ -343,7 +355,7 @@
 
     if (state.view === "today") {
       titleEl.textContent = "今日必薅精选";
-      subEl.textContent = "一眼锁定今日最急、最值钱、且直接命中你已有装备的羊毛";
+      subEl.textContent = "优先展示即将截止与命中你已有装备的高价值权益";
 
       // Top 3 Spotlight Cards
       const top3 = [...active]
@@ -362,13 +374,13 @@
           <article class="spot-card ${urgent ? "urgent" : ""}" data-open="${esc(p.id)}">
             <div class="spot-top">
               ${statusBadge(p.status)}
-              ${isMatched(p) ? `<span class="badge badge-match">匹配装备</span>` : ""}
+              <span class="spot-date">${p.expires_at ? `截止 ${esc(p.expires_at.slice(5))}` : "常驻"}</span>
             </div>
             <div class="spot-value">${esc(p.value_label)}</div>
             <h3 class="spot-title">${esc(p.title)}</h3>
             <div class="spot-foot">
-              <span>${p.expires_at ? `截止 ${esc(p.expires_at)}` : "常驻隐藏权益"}</span>
-              <strong class="text-accent">查看攻略 →</strong>
+              <span>${isMatched(p) ? "匹配装备" : "精选推荐"}</span>
+              <span class="text-accent" style="font-weight:500;">查看详情 ›</span>
             </div>
           </article>`;
         })
@@ -384,23 +396,23 @@
     if (state.view === "added_today") {
       const base = getTodayAddedPerks();
       const filtered = filterPerks(base);
-      titleEl.textContent = `🆕 今日新增羊毛（${filtered.length}/${base.length} 条）`;
-      subEl.textContent = `对比 ${diff.previous_date || "昨日"} → ${diff.current_date || "今日"} 新收录的有效羊毛（含你今日手动收录的条目）`;
+      titleEl.textContent = `今日新增（${filtered.length}/${base.length} 条）`;
+      subEl.textContent = `对比 ${diff.previous_date || "昨日"} → ${diff.current_date || "今日"} 新收录的有效羊毛`;
       contentEl.innerHTML = filtered.length
         ? `<div class="perk-list">${filtered.map(perkRowHtml).join("")}</div>`
-        : `<div class="empty-state">${base.length ? "当前分类/地区/关键词筛选下暂无今日新增，试试放宽左侧条件。" : "今日较昨日暂无新增有效羊毛。"}</div>`;
+        : `<div class="empty-state">${base.length ? "当前筛选下暂无今日新增，试试放宽左侧条件。" : "今日较昨日暂无新增有效羊毛。"}</div>`;
       return;
     }
 
     if (state.view === "expiring_today") {
       const base = getExpiringTodayPerks();
       const filtered = filterPerks(base);
-      titleEl.textContent = `⏰ 今日截止 · 最后一天（${filtered.length}/${base.length} 条）`;
-      subEl.textContent = "今天就是截止日（最后一天），过期即恢复原价或关闭入口，建议立刻处理";
+      titleEl.textContent = `今日截止 · 最后一天（${filtered.length}/${base.length} 条）`;
+      subEl.textContent = "今天就是截止日，过期即恢复原价或关闭入口";
       if (filtered.length) {
         contentEl.innerHTML = `<div class="perk-list">${filtered.map(perkRowHtml).join("")}</div>`;
       } else if (base.length) {
-        contentEl.innerHTML = `<div class="empty-state">当前分类/地区/关键词筛选下暂无今日截止项，试试放宽左侧条件。</div>`;
+        contentEl.innerHTML = `<div class="empty-state">当前筛选下暂无今日截止项，试试放宽左侧条件。</div>`;
       } else {
         const upcoming = active.filter((p) => {
           if (!p.expires_at) return false;
@@ -408,9 +420,9 @@
           return d !== null && d > 0 && d <= 3;
         });
         const hint = upcoming.length
-          ? `<p style="margin:8px 0 12px;font-size:12.5px;color:var(--text-muted);">未来 3 天内有 <strong>${upcoming.length}</strong> 条即将截止（如 ${esc(upcoming[0].expires_at)} 到期的「${esc(upcoming[0].title.slice(0, 26))}…」）。</p><button type="button" class="btn btn-sm btn-primary" data-view="today">去「🔥 今日必薅」看临期清单</button>`
+          ? `<p style="margin:10px 0 14px;font-size:13px;color:var(--text-muted);">未来 3 天内有 <strong>${upcoming.length}</strong> 条即将截止（如 ${esc(upcoming[0].expires_at)} 到期的「${esc(upcoming[0].title.slice(0, 26))}…」）。</p><button type="button" class="btn btn-sm btn-tinted" data-view="today">去「今日必薅」查看临期清单</button>`
           : "";
-        contentEl.innerHTML = `<div class="empty-state"><div>今天暂无最后一天截止的羊毛 🎉</div>${hint}</div>`;
+        contentEl.innerHTML = `<div class="empty-state"><div>今天暂无最后一天截止的羊毛</div>${hint}</div>`;
       }
       return;
     }
@@ -651,6 +663,12 @@
     });
 
     document.body.addEventListener("click", (e) => {
+      const toggleAi = e.target.closest("[data-toggle-ai]");
+      if (toggleAi) {
+        renderTopStatsAndCounts._aiExpanded = !renderTopStatsAndCounts._aiExpanded;
+        renderTopStatsAndCounts();
+        return;
+      }
       const nav = e.target.closest("[data-view]");
       if (nav) {
         state.view = nav.dataset.view; save(); renderSidebar(); renderMain(); return;
@@ -800,6 +818,11 @@
 
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") { closeDetail(); closeModal(); }
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        const input = document.getElementById("search-input");
+        if (input) { input.focus(); input.select(); }
+      }
     });
 
     renderAll();
