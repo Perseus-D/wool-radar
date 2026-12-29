@@ -292,6 +292,21 @@ body {
   color: var(--info);
 }
 
+.nav-count-new {
+  background: var(--info-soft);
+  color: var(--info);
+}
+
+.nav-count-warn {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+
+.nav-count-danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
 .pill-list { display: flex; flex-direction: column; gap: 3px; }
 
 .side-pill {
@@ -417,6 +432,83 @@ body {
   font-size: 12.5px;
   font-weight: 600;
   font-family: inherit;
+}
+
+/* Quick Status / Daily Delta Filter Bar */
+.quick-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.quick-filter-bar[hidden] { display: none; }
+
+.qf-pill {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.14s ease;
+}
+.qf-pill:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+.qf-pill-count {
+  font-size: 11px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--text-soft);
+}
+.qf-pill.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+[data-theme="dark"] .qf-pill.active { color: #0b1414; }
+.qf-pill.active .qf-pill-count {
+  background: rgba(255, 255, 255, 0.22);
+  color: inherit;
+}
+.qf-pill.qf-new:not(.active) .qf-pill-count {
+  background: var(--info-soft);
+  color: var(--info);
+}
+.qf-pill.qf-warn:not(.active) .qf-pill-count {
+  background: var(--warn-soft);
+  color: var(--warn);
+}
+.qf-pill.qf-danger:not(.active) .qf-pill-count {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+.qf-pill.qf-warn.active {
+  background: var(--warn);
+  border-color: var(--warn);
+  color: #fff;
+}
+[data-theme="dark"] .qf-pill.qf-warn.active { color: #15120a; }
+.qf-pill.qf-danger.active {
+  background: var(--danger);
+  border-color: var(--danger);
+  color: #fff;
+}
+.qf-pill.qf-new.active {
+  background: var(--info);
+  border-color: var(--info);
+  color: #fff;
 }
 
 /* Optional AI Summary Briefing */

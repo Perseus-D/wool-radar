@@ -1,33 +1,48 @@
 {
   "previous_date": "2026-12-27",
   "current_date": "2026-12-28",
-  "generated_at": "2026-12-28 07:33",
+  "generated_at": "2026-12-29 07:05",
   "summary": {
-    "active_count": 37,
-    "expired_count": 4,
-    "added_count": 1,
-    "expiring_soon_count": 6,
-    "newly_expired_count": 1,
-    "changed_count": 0,
+    "active_count": 38,
+    "expired_count": 7,
+    "added_count": 2,
+    "expiring_soon_count": 7,
+    "newly_expired_count": 3,
+    "changed_count": 1,
     "total_estimated_usd": 3702.0
   },
   "added": [
     {
-      "id": "epic-auto-2026-12-28-monument-valley-3",
-      "title": "Epic 官方实时免费领：《Monument Valley 3》（限时永久入库）",
-      "value_label": "原价 0 → ¥0",
+      "id": "epic-holiday-mystery-game-alien-isolation",
+      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
+      "value_label": "100% 免费入库",
+      "category": "software_media",
+      "status": "expiring_soon",
+      "note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
+    },
+    {
+      "id": "alienware-arena-dwarven-realms-steam",
+      "title": "Alienware Arena 免费领 Steam 正式版 Key：《Dwarven Realms》（仅需 10 签到积分）",
+      "value_label": "免费 Steam 正式版 Key",
       "category": "software_media",
       "status": "new",
-      "note": "纯 Python 规则引擎从 Epic 官方 API 自动收录。"
+      "note": "今日新增：免绑卡零成本领 Steam 正式版游戏 Key。"
     }
   ],
   "expiring_soon": [
     {
+      "id": "epic-holiday-mystery-game-alien-isolation",
+      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
+      "value_label": "100% 免费入库",
+      "expires_at": "2026-12-29",
+      "note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
+    },
+    {
       "id": "cn-2026-gov-subsidy-final-countdown",
-      "title": "2026 国家补贴最后 4 天收官：一级能效家电补 20%（最高 ¥2000）/ 数码补 15%（最高 ¥500）",
-      "value_label": "直补 ¥500–¥2,000",
+      "title": "2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）",
+      "value_label": "15%（最高补 ¥1,500）",
       "expires_at": "2026-12-31",
-      "note": "今日新增急报：距 2026 国补收官仅剩 4 天，多省额度紧张。"
+      "note": "倒计时更新：距 12/31 国补收官仅剩最后 3 天！"
     },
     {
       "id": "apple-music-holiday-3mo-free-2026",
@@ -67,11 +82,33 @@
   ],
   "newly_expired": [
     {
-      "id": "epic-holiday-mystery-game-unbeatable",
-      "title": "Epic 圣诞每日喜加一（12/26–27）：0 元永久领《UNBEATABLE》+ 假日礼包",
-      "value_label": "100% 免费入库",
-      "note": "今日新解锁且 24 小时内截止！元旦前每天换一款新游戏。"
+      "id": "expired-mistral-free-api-tier",
+      "title": "[已失效避坑] Mistral Free Plan 免费 API 额度已取消（现直接返回 HTTP 402）",
+      "value_label": "免费 API 已取消 (402)",
+      "note": "今日新增辟谣：Mistral 免费 API 层已取消，改用 OpenRouter/Groq/Gemini。"
+    },
+    {
+      "id": "epic-holiday-mystery-game-monument-valley-3",
+      "title": "[已过期] Epic 圣诞第 12 款喜加一：《纪念碑谷 3 / Monument Valley 3》（12/28 16:00 UTC 已结束）",
+      "value_label": "已结束（已换新）",
+      "note": "12/28 16:00 UTC 正式下架，已切为《Alien: Isolation》。"
+    },
+    {
+      "id": "gog-free-memoria-dec2026",
+      "title": "[已过期] GOG 限免 DRM-Free《Memoria》（12/28 14:00 UTC 已结束）",
+      "value_label": "已恢复原价",
+      "note": "12/28 14:00 UTC 限免截止。"
     }
   ],
-  "changed": []
+  "changed": [
+    {
+      "id": "openrouter-free-llm-models-2026",
+      "title": "OpenRouter `openrouter/free` 自动免费路由 + `:free` 模型池（免绑卡每天 50–1000 次）",
+      "from_value": "50–1000 次/天免费 API",
+      "to_value": "50–1000次/天（自动免费路由）",
+      "from_status": "new",
+      "to_status": "active",
+      "note": "今日补充实用技巧：直接调用 `openrouter/free` 自动切换可用免费模型，告别手动换模型名。"
+    }
+  ]
 }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WoolRadar · 每日全网薅羊毛雷达</title>
-  <meta name="description" content="每日自动采集 12 个全网高信噪比信源：AI/云开发者额度、隐藏联名权益、免费游戏限免、国内银行立减金与国补神价。" />
+  <meta name="description" content="每日自动采集 24 个全网高信噪比信源：AI/云开发者额度、隐藏联名权益、免费游戏限免、国内银行立减金与国补神价。" />
   <style>
 /*__INLINE_CSS__*/
   </style>
@@ -49,6 +49,14 @@
         <button class="nav-item active" data-view="today" type="button">
           <span>🔥 今日必薅</span>
           <span class="nav-count" id="cnt-today">0</span>
+        </button>
+        <button class="nav-item" data-view="added_today" type="button">
+          <span>🆕 今日新增</span>
+          <span class="nav-count nav-count-new" id="cnt-added-today">0</span>
+        </button>
+        <button class="nav-item" data-view="expiring_today" type="button">
+          <span>⏰ 今日截止</span>
+          <span class="nav-count nav-count-warn" id="cnt-expiring-today">0</span>
         </button>
         <button class="nav-item" data-view="all" type="button">
           <span>📋 全部有效</span>
@@ -103,6 +111,8 @@
       <!-- Mobile Quick Nav -->
       <div class="mobile-nav-strip" id="mobile-nav-strip">
         <button class="m-tab active" data-view="today" type="button">🔥 必薅</button>
+        <button class="m-tab" data-view="added_today" type="button">🆕 今日新增</button>
+        <button class="m-tab" data-view="expiring_today" type="button">⏰ 今日截止</button>
         <button class="m-tab" data-view="all" type="button">📋 全部</button>
         <button class="m-tab" data-view="live" type="button">📡 实时线索</button>
         <button class="m-tab" data-view="diff" type="button">🔄 变化</button>
@@ -124,6 +134,9 @@
           </select>
         </div>
       </div>
+
+      <!-- Quick Status / Daily Delta Filter Chips -->
+      <div id="quick-filter-bar" class="quick-filter-bar" role="tablist" aria-label="按今日动态快速筛选"></div>
 
       <!-- Optional AI Summary Briefing (hidden in pure-Python mode) -->
       <section id="ai-summary-box" class="ai-summary-box" hidden></section>

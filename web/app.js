@@ -6,7 +6,7 @@
 
   const defaultState = {
     theme: "light",
-    view: "today", // today | all | live | diff | reminders | expired
+    view: "today", // today | added_today | expiring_today | all | live | diff | reminders | expired
     category: "all",
     region: "all",
     sort: "recommended",
@@ -25,13 +25,38 @@
   } catch {
     state = { ...defaultState };
   }
+  if (state.view === "expired_today") state.view = "expiring_today";
 
   const save = () => {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
   };
 
+  const PERK_LIST_VIEWS = ["today", "added_today", "expiring_today", "all", "expired"];
   const allPerks = () => [...state.customPerks, ...(DATA.perks || [])];
   const liveCandidates = () => (DATA.live_leads && DATA.live_leads.candidates) || [];
+
+  function todayAddedIdSet() {
+    const ids = new Set(((DATA.diff && DATA.diff.added) || []).map((x) => x.id));
+    state.customPerks.forEach((p) => {
+      if (p.status !== "expired") ids.add(p.id);
+    });
+    return ids;
+  }
+
+  function getTodayAddedPerks() {
+    const ids = todayAddedIdSet();
+    return allPerks().filter((p) => ids.has(p.id) && p.status !== "expired");
+  }
+
+  function isExpiringToday(p) {
+    if (!p || p.status === "expired" || !p.expires_at) return false;
+    const d = daysUntil(p.expires_at);
+    return d !== null && d <= 0;
+  }
+
+  function getExpiringTodayPerks() {
+    return allPerks().filter(isExpiringToday);
+  }
 
   function esc(str) {
     return String(str ?? "")
@@ -178,11 +203,17 @@
     document.getElementById("stat-matched").textContent = `$${Math.round(matchedUsd).toLocaleString()}`;
     document.getElementById("stat-claimed").textContent = `$${Math.round(claimedUsd).toLocaleString()}`;
 
+    const addedToday = getTodayAddedPerks();
+    const expiringToday = getExpiringTodayPerks();
     document.getElementById("cnt-today").textContent = String(todayPicks.length);
+    const cntAddedEl = document.getElementById("cnt-added-today");
+    if (cntAddedEl) cntAddedEl.textContent = String(addedToday.length);
+    const cntExpTodayEl = document.getElementById("cnt-expiring-today");
+    if (cntExpTodayEl) cntExpTodayEl.textContent = String(expiringToday.length);
     document.getElementById("cnt-all").textContent = String(active.length);
     document.getElementById("cnt-live").textContent = String(liveCandidates().length);
     const ds = diff.summary || {};
-    document.getElementById("cnt-diff").textContent = String((ds.added_count || 0) + (ds.expiring_soon_count || 0) + (ds.changed_count || 0));
+    document.getElementById("cnt-diff").textContent = String((ds.added_count || 0) + (ds.expiring_soon_count || 0) + (ds.newly_expired_count || 0) + (ds.changed_count || 0));
     document.getElementById("cnt-rem").textContent = String(Object.keys(state.reminders).length);
     document.getElementById("cnt-exp").textContent = String(expired.length);
   }
@@ -222,13 +253,42 @@
     document.getElementById("toggle-only-matched").checked = state.onlyMatched;
   }
 
+  function renderQuickFilterBar() {
+    const bar = document.getElementById("quick-filter-bar");
+    if (!bar) return;
+    if (!PERK_LIST_VIEWS.includes(state.view)) {
+      bar.hidden = true;
+      bar.innerHTML = "";
+      return;
+    }
+    const perks = allPerks();
+    const active = perks.filter((p) => p.status !== "expired");
+    const expired = perks.filter((p) => p.status === "expired");
+    const addedToday = getTodayAddedPerks();
+    const expiringToday = getExpiringTodayPerks();
+    const pills = [
+      { view: "today", label: "🔥 今日必薅", count: active.length, cls: "" },
+      { view: "added_today", label: "🆕 今日新增", count: addedToday.length, cls: "qf-new" },
+      { view: "expiring_today", label: "⏰ 今日截止", count: expiringToday.length, cls: "qf-warn" },
+      { view: "all", label: "📋 全部有效", count: active.length, cls: "" },
+      { view: "expired", label: "⚠️ 避坑失效", count: expired.length, cls: "qf-danger" },
+    ];
+    bar.hidden = false;
+    bar.innerHTML = pills
+      .map(
+        (it) => `<button type="button" role="tab" aria-selected="${state.view === it.view}" class="qf-pill ${it.cls} ${state.view === it.view ? "active" : ""}" data-view="${it.view}"><span>${it.label}</span><span class="qf-pill-count">${it.count}</span></button>`
+      )
+      .join("");
+  }
+
   function perkRowHtml(p) {
     const regs = (DATA.meta && DATA.meta.regions) || {};
     const matched = isMatched(p) && p.status !== "expired";
     const claimed = state.claimedIds.includes(p.id);
     const rem = state.reminders[p.id];
     const dLeft = p.expires_at ? daysUntil(p.expires_at) : null;
-    const expStr = dLeft !== null && p.status !== "expired" ? (dLeft <= 0 ? "今日截止" : `剩 ${dLeft} 天`) : "";
+    const expStr = dLeft !== null && p.status !== "expired" ? (dLeft <= 0 ? "今日截止 · 最后一天" : `剩 ${dLeft} 天`) : "";
+    const isAddedToday = todayAddedIdSet().has(p.id) && p.status !== "expired";
 
     return `
       <article class="perk-row ${p.status === "expiring_soon" ? "is-urgent" : matched ? "is-matched" : ""} ${p.status === "expired" ? "is-expired" : ""}">
@@ -236,6 +296,7 @@
           <div class="row-val-big">${esc(p.value_label)}</div>
           <div class="badges-row">
             ${statusBadge(p.status)}
+            ${isAddedToday && p.status !== "new" ? `<span class="badge badge-new">今日新增</span>` : ""}
             ${expStr ? `<span class="badge badge-urgent">${esc(expStr)}</span>` : ""}
           </div>
         </div>
@@ -273,10 +334,12 @@
     const controlsEl = document.getElementById("feed-controls");
 
     spotEl.innerHTML = "";
-    controlsEl.style.display = ["today", "all", "expired"].includes(state.view) ? "flex" : "none";
+    controlsEl.style.display = PERK_LIST_VIEWS.includes(state.view) ? "flex" : "none";
+    renderQuickFilterBar();
 
     const perks = allPerks();
     const active = perks.filter((p) => p.status !== "expired");
+    const diff = DATA.diff || {};
 
     if (state.view === "today") {
       titleEl.textContent = "今日必薅精选";
@@ -318,6 +381,40 @@
       return;
     }
 
+    if (state.view === "added_today") {
+      const base = getTodayAddedPerks();
+      const filtered = filterPerks(base);
+      titleEl.textContent = `🆕 今日新增羊毛（${filtered.length}/${base.length} 条）`;
+      subEl.textContent = `对比 ${diff.previous_date || "昨日"} → ${diff.current_date || "今日"} 新收录的有效羊毛（含你今日手动收录的条目）`;
+      contentEl.innerHTML = filtered.length
+        ? `<div class="perk-list">${filtered.map(perkRowHtml).join("")}</div>`
+        : `<div class="empty-state">${base.length ? "当前分类/地区/关键词筛选下暂无今日新增，试试放宽左侧条件。" : "今日较昨日暂无新增有效羊毛。"}</div>`;
+      return;
+    }
+
+    if (state.view === "expiring_today") {
+      const base = getExpiringTodayPerks();
+      const filtered = filterPerks(base);
+      titleEl.textContent = `⏰ 今日截止 · 最后一天（${filtered.length}/${base.length} 条）`;
+      subEl.textContent = "今天就是截止日（最后一天），过期即恢复原价或关闭入口，建议立刻处理";
+      if (filtered.length) {
+        contentEl.innerHTML = `<div class="perk-list">${filtered.map(perkRowHtml).join("")}</div>`;
+      } else if (base.length) {
+        contentEl.innerHTML = `<div class="empty-state">当前分类/地区/关键词筛选下暂无今日截止项，试试放宽左侧条件。</div>`;
+      } else {
+        const upcoming = active.filter((p) => {
+          if (!p.expires_at) return false;
+          const d = daysUntil(p.expires_at);
+          return d !== null && d > 0 && d <= 3;
+        });
+        const hint = upcoming.length
+          ? `<p style="margin:8px 0 12px;font-size:12.5px;color:var(--text-muted);">未来 3 天内有 <strong>${upcoming.length}</strong> 条即将截止（如 ${esc(upcoming[0].expires_at)} 到期的「${esc(upcoming[0].title.slice(0, 26))}…」）。</p><button type="button" class="btn btn-sm btn-primary" data-view="today">去「🔥 今日必薅」看临期清单</button>`
+          : "";
+        contentEl.innerHTML = `<div class="empty-state"><div>今天暂无最后一天截止的羊毛 🎉</div>${hint}</div>`;
+      }
+      return;
+    }
+
     if (state.view === "all") {
       titleEl.textContent = "全部有效羊毛";
       const filtered = filterPerks(active);
@@ -342,7 +439,8 @@
       const leads = liveCandidates();
       const statuses = (DATA.live_leads && DATA.live_leads.source_statuses) || [];
       const okSources = statuses.filter((s) => s.ok);
-      titleEl.textContent = "今日 12 源实时抓取线索池";
+      const totalSrc = statuses.length || ((DATA.meta && DATA.meta.sources) || []).length || 24;
+      titleEl.textContent = `今日 ${totalSrc} 源实时抓取线索池`;
       subEl.textContent = `最近采集：${(DATA.live_leads && DATA.live_leads.collected_at) || "今日"} · ${okSources.length}/${statuses.length} 个信源在线 · 点「收录」可直接加入你的主库`;
 
       const srcCounts = {};
@@ -560,13 +658,13 @@
       const cat = e.target.closest("[data-cat]");
       if (cat) {
         state.category = cat.dataset.cat;
-        if (!["today", "all", "expired"].includes(state.view)) state.view = "all";
+        if (!PERK_LIST_VIEWS.includes(state.view)) state.view = "all";
         save(); renderSidebar(); renderMain(); return;
       }
       const reg = e.target.closest("[data-reg]");
       if (reg) {
         state.region = reg.dataset.reg;
-        if (!["today", "all", "expired"].includes(state.view)) state.view = "all";
+        if (!PERK_LIST_VIEWS.includes(state.view)) state.view = "all";
         save(); renderSidebar(); renderMain(); return;
       }
       const lsrc = e.target.closest("[data-live-src]");

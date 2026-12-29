@@ -157,11 +157,15 @@ class TestWoolRadarThreeModes(unittest.TestCase):
             self.assertEqual(data_py["meta"]["run_mode"], "python")
             self.assertIsNone(data_py["ai_summary"])
 
-            # Agent mode must include ai_summary
-            build_dashboard(ROOT / "web", Path(tmp), perks, diff, [], live_leads=leads, ai_summary=summary, run_mode="agent")
+            # Agent mode must include ai_summary and daily delta filters
+            out_html = build_dashboard(ROOT / "web", Path(tmp), perks, diff, [], live_leads=leads, ai_summary=summary, run_mode="agent")
             data_ag = json.loads((Path(tmp) / "data.json").read_text(encoding="utf-8"))
             self.assertEqual(data_ag["meta"]["run_mode"], "agent")
             self.assertIsNotNone(data_ag["ai_summary"])
+            html_txt = out_html.read_text(encoding="utf-8")
+            self.assertIn('data-view="added_today"', html_txt)
+            self.assertIn('data-view="expiring_today"', html_txt)
+            self.assertIn("quick-filter-bar", html_txt)
 
     def test_daily_diff_and_report_modes(self) -> None:
         prev = load_perks(ROOT / "data" / "snapshots" / "2026-12-26.json")
