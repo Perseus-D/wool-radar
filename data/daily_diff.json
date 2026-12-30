@@ -1,25 +1,27 @@
 {
-  "previous_date": "2026-12-28",
-  "current_date": "2026-12-29",
-  "generated_at": "2026-12-29 07:48",
+  "previous_date": "2026-12-29",
+  "current_date": "2026-12-30",
+  "generated_at": "2026-12-30 07:28",
   "summary": {
     "active_count": 38,
-    "expired_count": 7,
-    "added_count": 0,
-    "expiring_soon_count": 8,
-    "newly_expired_count": 0,
-    "changed_count": 1,
-    "total_estimated_usd": 3702.0
+    "expired_count": 8,
+    "added_count": 1,
+    "expiring_soon_count": 7,
+    "newly_expired_count": 1,
+    "changed_count": 0,
+    "total_estimated_usd": 3692.0
   },
-  "added": [],
-  "expiring_soon": [
+  "added": [
     {
-      "id": "epic-holiday-mystery-game-alien-isolation",
-      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
-      "value_label": "100% 免费入库",
-      "expires_at": "2026-12-29",
-      "note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
-    },
+      "id": "epic-auto-2026-12-30-the-survivalists",
+      "title": "Epic 官方实时免费领：《The Survivalists》（限时永久入库）",
+      "value_label": "原价 0 → ¥0",
+      "category": "software_media",
+      "status": "new",
+      "note": "纯 Python 规则引擎从 Epic 官方 API 自动收录。"
+    }
+  ],
+  "expiring_soon": [
     {
       "id": "cn-2026-gov-subsidy-final-countdown",
       "title": "2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）",
@@ -42,6 +44,13 @@
       "note": "今日从 IT之家实时信源抓取入库。"
     },
     {
+      "id": "steam-winter-sale-90pct-steals",
+      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
+      "value_label": "0.5–1 折（$1.99 起）",
+      "expires_at": "2027-01-05",
+      "note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
+    },
+    {
       "id": "alipay-points-year-end-check",
       "title": "支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券",
       "value_label": "挽救即将过期积分（免提现/立减）",
@@ -61,25 +70,15 @@
       "value_label": "免费抵扣 ¥20–¥100 话费",
       "expires_at": "2026-12-31",
       "note": "今日新增：年底清零前顺手回血几十块话费。"
-    },
-    {
-      "id": "steam-winter-sale-90pct-steals",
-      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
-      "value_label": "0.5–1 折（$1.99 起）",
-      "expires_at": "2027-01-05",
-      "note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
     }
   ],
-  "newly_expired": [],
-  "changed": [
+  "newly_expired": [
     {
-      "id": "steam-winter-sale-90pct-steals",
-      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
-      "from_value": "0.5–1 折（$1.99 起）",
-      "to_value": "0.5–1 折（$1.99 起）",
-      "from_status": "new",
-      "to_status": "expiring_soon",
-      "note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
+      "id": "epic-holiday-mystery-game-alien-isolation",
+      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
+      "value_label": "100% 免费入库",
+      "note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
     }
-  ]
+  ],
+  "changed": []
 }

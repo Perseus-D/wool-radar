@@ -1,36 +1,36 @@
-# 🐑 全网薅羊毛雷达日报（2026-12-29）
+# 🐑 全网薅羊毛雷达日报（2026-12-30）
 
-> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2026-12-29 07:48 ｜ 对比基线：`2026-12-28`
-> 在库有效羊毛 **38** 条（估算总值约 **\$3,702**）｜今日新增 **0** ｜即将过期 **8** ｜失效避坑 **7**
+> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2026-12-30 07:28 ｜ 对比基线：`2026-12-29`
+> 在库有效羊毛 **38** 条（估算总值约 **\$3,692**）｜今日新增 **1** ｜即将过期 **7** ｜失效避坑 **8**
 
 ## 🔥 今日急薅（即将过期）
-- **Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》** — `100% 免费入库` （截止 `2026-12-29`）：今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！
 - **2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）** — `15%（最高补 ¥1,500）` （截止 `2026-12-31`）：倒计时更新：距 12/31 国补收官仅剩最后 3 天！
 - **Apple Music 跨年限时 3 个月免费体验（12/8–1/6 截止，iPhone/iPad/Mac 均可领）** — `免费 3 个月（省 ¥33 / $33）` （截止 `2027-01-06`）：今日新增：跨年限时福利仅剩 10 天窗口！
 - **IT之家实时神价：Apple Watch S12 46mm 国补叠加券 ¥2,578（原价 ¥3,399）** — `直降 ¥821（¥2,578）` （截止 `2026-12-31`）：今日从 IT之家实时信源抓取入库。
+- **Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99** — `0.5–1 折（$1.99 起）` （截止 `2027-01-05`）：今日从 CheapShark 实时抓取高好评 90%+ 折扣。
 - **支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券** — `挽救即将过期积分（免提现/立减）` （截止 `2026-12-31`）：今日新增：年底 4 天内查一次即将过期积分，白捡免提现额度。
 - **工银微信信用卡新户：任刷 1 笔领 ¥128 微信立减金（12/31 截止）** — `¥128 微信立减金` （截止 `2026-12-31`）：距 12/31 截止仅剩 4 天。
 - **三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员** — `免费抵扣 ¥20–¥100 话费` （截止 `2026-12-31`）：今日新增：年底清零前顺手回血几十块话费。
-- **Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99** — `0.5–1 折（$1.99 起）` （截止 `2027-01-05`）：今日从 CheapShark 实时抓取高好评 90%+ 折扣。
 
-## 🔄 权益变动 / 缩水预警
-- **Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99** (`0.5–1 折（$1.99 起）` → `0.5–1 折（$1.99 起）`)：今日从 CheapShark 实时抓取高好评 90%+ 折扣。
+## 🆕 今日新增高价值羊毛
+- **[软件 / 流媒体 / 游戏喜加一] Epic 官方实时免费领：《The Survivalists》（限时永久入库）** — `原价 0 → ¥0`：纯 Python 规则引擎从 Epic 官方 API 自动收录。
 
 ## 📡 今日 24 源实时抓取精选线索（Top 12）
-- **[Epic Games 官方免费游戏 API]** [Epic 当前免费] Alien: Isolation `原价 0 → ¥0` — https://store.epicgames.com/zh-CN/p/alien-isolation
-- **[Epic Games 官方免费游戏 API]** [Epic 即将免费] Mystery Game 14 - Holiday Sale 2026 `2026-12-29 解锁免费` — https://store.epicgames.com/zh-CN/p/[]
+- **[Epic Games 官方免费游戏 API]** [Epic 当前免费] The Survivalists `原价 0 → ¥0` — https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc
+- **[Epic Games 官方免费游戏 API]** [Epic 即将免费] Mystery Game 15 - Holiday Sale 2026 `2026-12-30 解锁免费` — https://store.epicgames.com/zh-CN/p/[]
 - **[Dev.to #free 开发者白嫖与额度分享]** Free LLM API update (Dec 23, 2026): Kimi K3.2 Flash lands in-app, GLM 5.3 & INTELLECT-4 free on OpenRouter `FREE` — https://dev.to/xdguo19/free-llm-api-update-dec-23-2026-kimi-k32-flash-lands-in-app-glm-53-intellect-4-free-on-56aj
+- **[IndieGameBundles 限免与慈善包]** UNBEATABLE is FREE on Epic Games Store for 24 hours `FREE` — https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/
+- **[Dev.to #free 开发者白嫖与额度分享]** Free LLM API update Dec 29, 2026: Qiniu 100M tokens/day and Tencent TokenHub 1M per model end Dec 31, Dots API still free `FREE` — https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m
+- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - The Survivalists @ Epic Games `FREE` — https://www.ozbargain.com.au/node/991046
 - **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - Alien: Isolation @ Epic Games `FREE` — https://www.ozbargain.com.au/node/990933
 - **[Cloudflare 官方博客（免费基础设施权益）]** What we learned from scaling Git to 40 million repos in 3 months `FREE` — https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
-- **[AWS 官方博客（Free Tier 与开发者福利）]** Test your applications against AWS locally with AWS Emulator `FREE` — https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/
-- **[Google Developers 官方动态]** Go agentic across robotics domains with Gemini Helium and Google Antigravity `GEMINI` — https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/
-- **[OzBargain 全球免费软件/数字羊毛专区]** [iOS] PhotoWoven: Personal Lifetime Free (Was $14.99) - One Photo Timeline for iPhone, NAS and Cloud @ Apple App Store `FREE` — https://www.ozbargain.com.au/node/991009
-- **[OzBargain 全球免费软件/数字羊毛专区]** [iOS] SignalNZB Pro Usenet Downloader – 12 Months Free for 500 New Subscribers (No Auto-Renewal) @ Apple App Store `FREE` — https://www.ozbargain.com.au/node/991002
-- **[OzBargain 全球免费软件/数字羊毛专区]** Free 90-Day cPanel Web Hosting Trial (2GB, Sydney Server, No Card Required) @ ForgeSite `FREE` — https://www.ozbargain.com.au/node/990932
-- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - Two Skateboards Driving Simulator @ Epic Games `FREE` — https://www.ozbargain.com.au/node/990864
 - **[GamerPower 全网免费游戏 API]** Best Plumber (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/best-plumber-pc-giveaway
+- **[GamerPower 全网免费游戏 API]** Last Room (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/last-room-pc-giveaway
+- **[GamerPower 全网免费游戏 API]** Mysterious House (IndieGala) Giveaway `原价 $0.99 → 免费` — https://www.gamerpower.com/open/mysterious-house-pc-giveaway
+- **[GitHub free-for.dev 开发者免费云与工具]** Merge pull request #5468 from movoid12/feat/remove-paid-service-mockf… `FREE` — https://github.com/ripienaar/free-for-dev/commit/a29f1cecab2e8fbe711c33c1bb74c205d806f725
 
 ## 💀 已失效 / 辟谣避坑
+- ~~Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》~~：仅限 24 小时领取（昨日《纪念碑谷 3》已下架），错过即恢复原价；完全免费免绑卡。
 - ~~[已失效+防反薅] OpenAI 学生 4 个月 ChatGPT Plus（10/31 已关窗，已领者快取消！）~~：高危反薅预警！9 月初领的 4 个月免费期将在 1 月初自动扣费 $20/月！
 - ~~[已失效避坑] Mistral Free Plan 免费 API 额度已取消（现直接返回 HTTP 402）~~：2026-12 实测 Mistral Free 套餐调用 API 直接报错 HTTP 402，别再按旧博客白注册折腾。
 - ~~[辟谣避坑] Perplexity Pro「PayPal / 运营商送一年」基本全关窗~~：全网最泛滥的过期 AI 羊毛之一，谨防钓鱼站骗卡。
@@ -88,21 +88,21 @@
   - 直达：https://snapdeploy.dev/state-of-free-hosting
 
 ### 软件 / 流媒体 / 游戏喜加一
-- **[即将过期] Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》**（`100% 免费入库` · 限时喜加一 · 全球 / 海外区 / 中国大陆）
-  - 防坑：仅限 24 小时领取（昨日《纪念碑谷 3》已下架），错过即恢复原价；完全免费免绑卡。
-  - 直达：https://store.epicgames.com/zh-CN/free-games
 - **[即将过期] Apple Music 跨年限时 3 个月免费体验（12/8–1/6 截止，iPhone/iPad/Mac 均可领）**（`免费 3 个月（省 ¥33 / $33）` · 限时喜加一 · 中国大陆 / 全球 / 海外区）
   - 防坑：到期会自动按原价续费！建议兑换成功当天就设置防反薅提醒或提前取消续订。
   - 直达：https://www.apple.com.cn/services/
-- **[今日新增] Apple 台湾区 iCloud+ 隐藏大升级：订阅 iCloud+ 免费白送 Apple TV+ 与 Apple Arcade**（`iCloud+ 白送 TV+ & Arcade` · 隐藏联动权益 · 全球 / 海外区）
-  - 防坑：目前该扩展权益率先面向台湾区 iCloud+ 订阅用户开放，切区前注意先清零旧区余额。
-  - 直达：https://www.apple.com/tw/newsroom/2026/12/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/
-- **[今日新增] 京东 PLUS 隐藏权益查漏：12 积分 0 元换家政保洁 / 洗车 / 洗衣 / 体检 + 180 天只换不修**（`免费生活服务包 ¥300+` · 隐藏联动权益 · 中国大陆）
-  - 防坑：12 积分随会员周期过期清零！且热门服务（保洁/体检）周末预约紧张，建议提前 1–2 周约；记得关自动续费。
-  - 直达：https://plus.m.jd.com/
 - **[即将过期] Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99**（`0.5–1 折（$1.99 起）` · 叠加神价 · 全球 / 海外区 / 中国大陆）
   - 防坑：只买确实想玩的神作，别被 1 折冲动塞满吃灰库。
   - 直达：https://store.steampowered.com/
+- **[今日新增] Apple 台湾区 iCloud+ 隐藏大升级：订阅 iCloud+ 免费白送 Apple TV+ 与 Apple Arcade**（`iCloud+ 白送 TV+ & Arcade` · 隐藏联动权益 · 全球 / 海外区）
+  - 防坑：目前该扩展权益率先面向台湾区 iCloud+ 订阅用户开放，切区前注意先清零旧区余额。
+  - 直达：https://www.apple.com/tw/newsroom/2026/12/icloud-plus-expands-to-include-apple-tv-and-apple-arcade/
+- **[今日新增] Epic 官方实时免费领：《The Survivalists》（限时永久入库）**（`原价 0 → ¥0` · 限时喜加一 · 全球 / 海外区 / 中国大陆）
+  - 防坑：限时免费，过期恢复原价；完全免费无需绑卡。
+  - 直达：https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc
+- **[今日新增] 京东 PLUS 隐藏权益查漏：12 积分 0 元换家政保洁 / 洗车 / 洗衣 / 体检 + 180 天只换不修**（`免费生活服务包 ¥300+` · 隐藏联动权益 · 中国大陆）
+  - 防坑：12 积分随会员周期过期清零！且热门服务（保洁/体检）周末预约紧张，建议提前 1–2 周约；记得关自动续费。
+  - 直达：https://plus.m.jd.com/
 - **[今日新增] 学生办公与设计补齐包：Microsoft 365 教育版（1TB OneDrive）+ Autodesk 全家桶 + Canva Pro**（`1TB 网盘 + 专业套件免费` · 免费额度 / 白嫖 · 全球 / 海外区 / 中国大陆 / 学生 / 教育优惠）
   - 防坑：毕业停用学校邮箱前务必把 OneDrive 个人资料迁移备份，防止账号回收丢文件。
   - 直达：https://www.microsoft.com/en-us/education/products/office

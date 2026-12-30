@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "updated_at": "2026-12-29 07:48",
-  "count": 45,
+  "date": "2026-12-30",
+  "updated_at": "2026-12-30 07:28",
+  "count": 46,
   "perks": [
     {
       "id": "epic-holiday-mystery-game-alien-isolation",
@@ -15,7 +15,7 @@
       ],
       "value_label": "100% 免费入库",
       "estimated_value_usd": 30.0,
-      "status": "expiring_soon",
+      "status": "expired",
       "difficulty": "easy",
       "prerequisites": [
         "免费 Epic Games 账号（网页端即可领，免绑卡）"
@@ -170,6 +170,47 @@
         "直降¥821"
       ],
       "change_note": "今日从 IT之家实时信源抓取入库。"
+    },
+    {
+      "id": "steam-winter-sale-90pct-steals",
+      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
+      "summary": "CheapShark 今日实时扫出的 90%–95% 折扣神作：《Battlefield 1 / 3》仅 $1.99（-95%）、《极乐迪斯科》$3.99（-90%）、《神界：原罪》《风暴之城》全部一折区间。",
+      "category": "software_media",
+      "perk_type": "stack_discount",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "0.5–1 折（$1.99 起）",
+      "estimated_value_usd": 35.0,
+      "status": "expiring_soon",
+      "difficulty": "easy",
+      "prerequisites": [
+        "Steam 账号（国区折算人民币通常更便宜）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "打开 Steam 冬季特卖页面搜索目标游戏",
+        "核对是否包含完整 DLC（如 Final Cut / Enhanced Edition）再入手"
+      ],
+      "anti_trap_warning": "只买确实想玩的神作，别被 1 折冲动塞满吃灰库。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2027-01-05",
+      "source_name": "CheapShark 实时抓取",
+      "source_url": "https://store.steampowered.com/",
+      "verified_at": "2026-12-27",
+      "first_seen_date": "2026-12-27",
+      "hot_score": 89,
+      "tags": [
+        "Steam冬促",
+        "一折史低",
+        "极乐迪斯科",
+        "战地"
+      ],
+      "change_note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
     },
     {
       "id": "alipay-points-year-end-check",
@@ -411,6 +452,44 @@
         "每月必薅"
       ],
       "change_note": "今日新增：几乎零门槛的国内银行每月必领神毛。"
+    },
+    {
+      "id": "epic-auto-2026-12-30-the-survivalists",
+      "title": "Epic 官方实时免费领：《The Survivalists》（限时永久入库）",
+      "summary": "正在免费领取（原价 0，截止 2026-12-30）· The Survivalists",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "原价 0 → ¥0",
+      "estimated_value_usd": 20.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 Epic Games 账号（免绑卡）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "打开 Epic Games 商店页面 0 元下单永久入库"
+      ],
+      "anti_trap_warning": "限时免费，过期恢复原价；完全免费无需绑卡。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Epic 官方 API (纯 Python 自动同步)",
+      "source_url": "https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc",
+      "verified_at": "2026-12-30",
+      "first_seen_date": "2026-12-30",
+      "hot_score": 94,
+      "tags": [
+        "Epic喜加一",
+        "自动同步"
+      ],
+      "change_note": "纯 Python 规则引擎从 Epic 官方 API 自动收录。"
     },
     {
       "id": "cloudflare-workers-ai-r2-artifacts",
@@ -783,47 +862,6 @@
         "隐藏权益"
       ],
       "change_note": "今日新增：大量开发者有 GitHub 账号却从没用过每月白送的 120 核小时。"
-    },
-    {
-      "id": "steam-winter-sale-90pct-steals",
-      "title": "Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99",
-      "summary": "CheapShark 今日实时扫出的 90%–95% 折扣神作：《Battlefield 1 / 3》仅 $1.99（-95%）、《极乐迪斯科》$3.99（-90%）、《神界：原罪》《风暴之城》全部一折区间。",
-      "category": "software_media",
-      "perk_type": "stack_discount",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "value_label": "0.5–1 折（$1.99 起）",
-      "estimated_value_usd": 35.0,
-      "status": "expiring_soon",
-      "difficulty": "easy",
-      "prerequisites": [
-        "Steam 账号（国区折算人民币通常更便宜）"
-      ],
-      "stack_triggers": [
-        "pc_gamer"
-      ],
-      "claim_steps": [
-        "打开 Steam 冬季特卖页面搜索目标游戏",
-        "核对是否包含完整 DLC（如 Final Cut / Enhanced Edition）再入手"
-      ],
-      "anti_trap_warning": "只买确实想玩的神作，别被 1 折冲动塞满吃灰库。",
-      "needs_cancel_reminder": false,
-      "default_cancel_days": null,
-      "expires_at": "2027-01-05",
-      "source_name": "CheapShark 实时抓取",
-      "source_url": "https://store.steampowered.com/",
-      "verified_at": "2026-12-27",
-      "first_seen_date": "2026-12-27",
-      "hot_score": 89,
-      "tags": [
-        "Steam冬促",
-        "一折史低",
-        "极乐迪斯科",
-        "战地"
-      ],
-      "change_note": "今日从 CheapShark 实时抓取高好评 90%+ 折扣。"
     },
     {
       "id": "microsoft-365-autodesk-canva-edu",
