@@ -1,50 +1,8 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30 07:28",
-  "count": 46,
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31 07:31",
+  "count": 47,
   "perks": [
-    {
-      "id": "epic-holiday-mystery-game-alien-isolation",
-      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
-      "summary": "Epic 2026 圣诞神秘游戏第 13 弹刚刚解锁！24 小时内（至北京时间 12/30 00:00 / UTC 12/29 16:00）免费领取高口碑恐怖生存名作《Alien: Isolation》永久入库。",
-      "category": "software_media",
-      "perk_type": "limited_drop",
-      "regions": [
-        "global_us",
-        "cn"
-      ],
-      "value_label": "100% 免费入库",
-      "estimated_value_usd": 30.0,
-      "status": "expired",
-      "difficulty": "easy",
-      "prerequisites": [
-        "免费 Epic Games 账号（网页端即可领，免绑卡）"
-      ],
-      "stack_triggers": [
-        "pc_gamer"
-      ],
-      "claim_steps": [
-        "在北京时间 12 月 30 日 00:00（UTC 12/29 16:00）前打开 store.epicgames.com/zh-CN/free-games",
-        "点击《Alien: Isolation》0 元下单永久保留至个人游戏库",
-        "顺手检查 Epic Extras 假日免费礼包（持续至 2027-01-07）"
-      ],
-      "anti_trap_warning": "仅限 24 小时领取（昨日《纪念碑谷 3》已下架），错过即恢复原价；完全免费免绑卡。",
-      "needs_cancel_reminder": false,
-      "default_cancel_days": null,
-      "expires_at": "2026-12-29",
-      "source_name": "Beebom 2026-12-28 实时核验",
-      "source_url": "https://store.epicgames.com/zh-CN/free-games",
-      "verified_at": "2026-12-28",
-      "first_seen_date": "2026-12-28",
-      "hot_score": 99,
-      "tags": [
-        "Epic喜加一",
-        "异形隔离",
-        "24小时限时",
-        "永久入库"
-      ],
-      "change_note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
-    },
     {
       "id": "cn-2026-gov-subsidy-final-countdown",
       "title": "2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）",
@@ -484,6 +442,44 @@
       "source_url": "https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc",
       "verified_at": "2026-12-30",
       "first_seen_date": "2026-12-30",
+      "hot_score": 94,
+      "tags": [
+        "Epic喜加一",
+        "自动同步"
+      ],
+      "change_note": "纯 Python 规则引擎从 Epic 官方 API 自动收录。"
+    },
+    {
+      "id": "epic-auto-2026-12-31-another-crab-s-treasure",
+      "title": "Epic 官方实时免费领：《Another Crab's Treasure》（限时永久入库）",
+      "summary": "正在免费领取（原价 0，截止 2026-12-31）· Another Crab's Treasure",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "原价 0 → ¥0",
+      "estimated_value_usd": 20.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 Epic Games 账号（免绑卡）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "打开 Epic Games 商店页面 0 元下单永久入库"
+      ],
+      "anti_trap_warning": "限时免费，过期恢复原价；完全免费无需绑卡。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Epic 官方 API (纯 Python 自动同步)",
+      "source_url": "https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46",
+      "verified_at": "2026-12-31",
+      "first_seen_date": "2026-12-31",
       "hot_score": 94,
       "tags": [
         "Epic喜加一",
@@ -1615,6 +1611,48 @@
         "配额缩水"
       ],
       "change_note": "权益缩水预警：ARM 免费配额由 4核24GB 降为 2核12GB。"
+    },
+    {
+      "id": "epic-holiday-mystery-game-alien-isolation",
+      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
+      "summary": "Epic 2026 圣诞神秘游戏第 13 弹刚刚解锁！24 小时内（至北京时间 12/30 00:00 / UTC 12/29 16:00）免费领取高口碑恐怖生存名作《Alien: Isolation》永久入库。",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "100% 免费入库",
+      "estimated_value_usd": 30.0,
+      "status": "expired",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 Epic Games 账号（网页端即可领，免绑卡）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "在北京时间 12 月 30 日 00:00（UTC 12/29 16:00）前打开 store.epicgames.com/zh-CN/free-games",
+        "点击《Alien: Isolation》0 元下单永久保留至个人游戏库",
+        "顺手检查 Epic Extras 假日免费礼包（持续至 2027-01-07）"
+      ],
+      "anti_trap_warning": "仅限 24 小时领取（昨日《纪念碑谷 3》已下架），错过即恢复原价；完全免费免绑卡。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": "2026-12-29",
+      "source_name": "Beebom 2026-12-28 实时核验",
+      "source_url": "https://store.epicgames.com/zh-CN/free-games",
+      "verified_at": "2026-12-28",
+      "first_seen_date": "2026-12-28",
+      "hot_score": 99,
+      "tags": [
+        "Epic喜加一",
+        "异形隔离",
+        "24小时限时",
+        "永久入库"
+      ],
+      "change_note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
     },
     {
       "id": "expired-openai-4mo-student-plus",

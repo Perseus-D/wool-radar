@@ -1,20 +1,20 @@
 {
-  "previous_date": "2026-12-29",
-  "current_date": "2026-12-30",
-  "generated_at": "2026-12-30 07:28",
+  "previous_date": "2026-12-30",
+  "current_date": "2026-12-31",
+  "generated_at": "2026-12-31 07:31",
   "summary": {
-    "active_count": 38,
+    "active_count": 39,
     "expired_count": 8,
     "added_count": 1,
     "expiring_soon_count": 7,
-    "newly_expired_count": 1,
+    "newly_expired_count": 0,
     "changed_count": 0,
-    "total_estimated_usd": 3692.0
+    "total_estimated_usd": 3712.0
   },
   "added": [
     {
-      "id": "epic-auto-2026-12-30-the-survivalists",
-      "title": "Epic 官方实时免费领：《The Survivalists》（限时永久入库）",
+      "id": "epic-auto-2026-12-31-another-crab-s-treasure",
+      "title": "Epic 官方实时免费领：《Another Crab's Treasure》（限时永久入库）",
       "value_label": "原价 0 → ¥0",
       "category": "software_media",
       "status": "new",
@@ -72,13 +72,6 @@
       "note": "今日新增：年底清零前顺手回血几十块话费。"
     }
   ],
-  "newly_expired": [
-    {
-      "id": "epic-holiday-mystery-game-alien-isolation",
-      "title": "Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》",
-      "value_label": "100% 免费入库",
-      "note": "今日 16:00 UTC 刚刚解锁的第 13 款圣诞神秘免费游戏！"
-    }
-  ],
+  "newly_expired": [],
   "changed": []
 }

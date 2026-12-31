@@ -1,7 +1,7 @@
-# 🐑 全网薅羊毛雷达日报（2026-12-30）
+# 🐑 全网薅羊毛雷达日报（2026-12-31）
 
-> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2026-12-30 07:28 ｜ 对比基线：`2026-12-29`
-> 在库有效羊毛 **38** 条（估算总值约 **\$3,692**）｜今日新增 **1** ｜即将过期 **7** ｜失效避坑 **8**
+> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2026-12-31 07:31 ｜ 对比基线：`2026-12-30`
+> 在库有效羊毛 **39** 条（估算总值约 **\$3,712**）｜今日新增 **1** ｜即将过期 **7** ｜失效避坑 **8**
 
 ## 🔥 今日急薅（即将过期）
 - **2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）** — `15%（最高补 ¥1,500）` （截止 `2026-12-31`）：倒计时更新：距 12/31 国补收官仅剩最后 3 天！
@@ -13,21 +13,21 @@
 - **三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员** — `免费抵扣 ¥20–¥100 话费` （截止 `2026-12-31`）：今日新增：年底清零前顺手回血几十块话费。
 
 ## 🆕 今日新增高价值羊毛
-- **[软件 / 流媒体 / 游戏喜加一] Epic 官方实时免费领：《The Survivalists》（限时永久入库）** — `原价 0 → ¥0`：纯 Python 规则引擎从 Epic 官方 API 自动收录。
+- **[软件 / 流媒体 / 游戏喜加一] Epic 官方实时免费领：《Another Crab's Treasure》（限时永久入库）** — `原价 0 → ¥0`：纯 Python 规则引擎从 Epic 官方 API 自动收录。
 
 ## 📡 今日 24 源实时抓取精选线索（Top 12）
-- **[Epic Games 官方免费游戏 API]** [Epic 当前免费] The Survivalists `原价 0 → ¥0` — https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc
-- **[Epic Games 官方免费游戏 API]** [Epic 即将免费] Mystery Game 15 - Holiday Sale 2026 `2026-12-30 解锁免费` — https://store.epicgames.com/zh-CN/p/[]
-- **[Dev.to #free 开发者白嫖与额度分享]** Free LLM API update (Dec 23, 2026): Kimi K3.2 Flash lands in-app, GLM 5.3 & INTELLECT-4 free on OpenRouter `FREE` — https://dev.to/xdguo19/free-llm-api-update-dec-23-2026-kimi-k32-flash-lands-in-app-glm-53-intellect-4-free-on-56aj
+- **[Epic Games 官方免费游戏 API]** [Epic 当前免费] Another Crab's Treasure `原价 0 → ¥0` — https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46
+- **[Epic Games 官方免费游戏 API]** [Epic 即将免费] Mystery Game 16 - Holiday Sale 2026 `2026-12-31 解锁免费` — https://store.epicgames.com/zh-CN/p/[]
 - **[IndieGameBundles 限免与慈善包]** UNBEATABLE is FREE on Epic Games Store for 24 hours `FREE` — https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/
 - **[Dev.to #free 开发者白嫖与额度分享]** Free LLM API update Dec 29, 2026: Qiniu 100M tokens/day and Tencent TokenHub 1M per model end Dec 31, Dots API still free `FREE` — https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m
-- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - The Survivalists @ Epic Games `FREE` — https://www.ozbargain.com.au/node/991046
-- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - Alien: Isolation @ Epic Games `FREE` — https://www.ozbargain.com.au/node/990933
+- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - Another Crab's Treasure @ Epic Games `FREE` — https://www.ozbargain.com.au/node/991161
 - **[Cloudflare 官方博客（免费基础设施权益）]** What we learned from scaling Git to 40 million repos in 3 months `FREE` — https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
-- **[GamerPower 全网免费游戏 API]** Best Plumber (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/best-plumber-pc-giveaway
-- **[GamerPower 全网免费游戏 API]** Last Room (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/last-room-pc-giveaway
-- **[GamerPower 全网免费游戏 API]** Mysterious House (IndieGala) Giveaway `原价 $0.99 → 免费` — https://www.gamerpower.com/open/mysterious-house-pc-giveaway
+- **[GitHub free-for.dev 开发者免费云与工具]** Add routeforge.eu to geocoding API list `ADD` — https://github.com/ripienaar/free-for-dev/commit/af1dd34eb7e721aa59134b44516416bd965717ff
 - **[GitHub free-for.dev 开发者免费云与工具]** Merge pull request #5468 from movoid12/feat/remove-paid-service-mockf… `FREE` — https://github.com/ripienaar/free-for-dev/commit/a29f1cecab2e8fbe711c33c1bb74c205d806f725
+- **[AWS 官方博客（Free Tier 与开发者福利）]** Test your applications against AWS locally with AWS Emulator `FREE` — https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/
+- **[Dev.to #free 开发者白嫖与额度分享]** A free bot host fills up: what the queue means, and how to plan around it `FREE` — https://dev.to/mamalubitlal/a-free-bot-host-fills-up-what-the-queue-means-and-how-to-plan-around-it-240
+- **[Google Developers 官方动态]** Go agentic across robotics domains with Gemini Helium and Google Antigravity `GEMINI` — https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/
+- **[GamerPower 全网免费游戏 API]** Best Plumber (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/best-plumber-pc-giveaway
 
 ## 💀 已失效 / 辟谣避坑
 - ~~Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》~~：仅限 24 小时领取（昨日《纪念碑谷 3》已下架），错过即恢复原价；完全免费免绑卡。
@@ -100,6 +100,9 @@
 - **[今日新增] Epic 官方实时免费领：《The Survivalists》（限时永久入库）**（`原价 0 → ¥0` · 限时喜加一 · 全球 / 海外区 / 中国大陆）
   - 防坑：限时免费，过期恢复原价；完全免费无需绑卡。
   - 直达：https://store.epicgames.com/zh-CN/p/the-survivalists-a43bfc
+- **[今日新增] Epic 官方实时免费领：《Another Crab's Treasure》（限时永久入库）**（`原价 0 → ¥0` · 限时喜加一 · 全球 / 海外区 / 中国大陆）
+  - 防坑：限时免费，过期恢复原价；完全免费无需绑卡。
+  - 直达：https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46
 - **[今日新增] 京东 PLUS 隐藏权益查漏：12 积分 0 元换家政保洁 / 洗车 / 洗衣 / 体检 + 180 天只换不修**（`免费生活服务包 ¥300+` · 隐藏联动权益 · 中国大陆）
   - 防坑：12 积分随会员周期过期清零！且热门服务（保洁/体检）周末预约紧张，建议提前 1–2 周约；记得关自动续费。
   - 直达：https://plus.m.jd.com/
