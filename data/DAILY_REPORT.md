@@ -1,35 +1,35 @@
-# 🐑 全网薅羊毛雷达日报（2026-12-31）
+# 🐑 全网薅羊毛雷达日报（2027-01-01）
 
-> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2026-12-31 07:31 ｜ 对比基线：`2026-12-30`
-> 在库有效羊毛 **39** 条（估算总值约 **\$3,712**）｜今日新增 **1** ｜即将过期 **7** ｜失效避坑 **8**
+> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2027-01-01 07:45 ｜ 对比基线：`2026-12-31`
+> 在库有效羊毛 **35** 条（估算总值约 **\$3,392**）｜今日新增 **1** ｜即将过期 **2** ｜失效避坑 **13**
 
 ## 🔥 今日急薅（即将过期）
-- **2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）** — `15%（最高补 ¥1,500）` （截止 `2026-12-31`）：倒计时更新：距 12/31 国补收官仅剩最后 3 天！
 - **Apple Music 跨年限时 3 个月免费体验（12/8–1/6 截止，iPhone/iPad/Mac 均可领）** — `免费 3 个月（省 ¥33 / $33）` （截止 `2027-01-06`）：今日新增：跨年限时福利仅剩 10 天窗口！
-- **IT之家实时神价：Apple Watch S12 46mm 国补叠加券 ¥2,578（原价 ¥3,399）** — `直降 ¥821（¥2,578）` （截止 `2026-12-31`）：今日从 IT之家实时信源抓取入库。
 - **Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99** — `0.5–1 折（$1.99 起）` （截止 `2027-01-05`）：今日从 CheapShark 实时抓取高好评 90%+ 折扣。
-- **支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券** — `挽救即将过期积分（免提现/立减）` （截止 `2026-12-31`）：今日新增：年底 4 天内查一次即将过期积分，白捡免提现额度。
-- **工银微信信用卡新户：任刷 1 笔领 ¥128 微信立减金（12/31 截止）** — `¥128 微信立减金` （截止 `2026-12-31`）：距 12/31 截止仅剩 4 天。
-- **三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员** — `免费抵扣 ¥20–¥100 话费` （截止 `2026-12-31`）：今日新增：年底清零前顺手回血几十块话费。
 
 ## 🆕 今日新增高价值羊毛
-- **[软件 / 流媒体 / 游戏喜加一] Epic 官方实时免费领：《Another Crab's Treasure》（限时永久入库）** — `原价 0 → ¥0`：纯 Python 规则引擎从 Epic 官方 API 自动收录。
+- **[软件 / 流媒体 / 游戏喜加一] Epic 官方实时免费领：《PAYDAY 3》（限时永久入库）** — `原价 0 → ¥0`：纯 Python 规则引擎从 Epic 官方 API 自动收录。
 
 ## 📡 今日 24 源实时抓取精选线索（Top 12）
-- **[Epic Games 官方免费游戏 API]** [Epic 当前免费] Another Crab's Treasure `原价 0 → ¥0` — https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46
-- **[Epic Games 官方免费游戏 API]** [Epic 即将免费] Mystery Game 16 - Holiday Sale 2026 `2026-12-31 解锁免费` — https://store.epicgames.com/zh-CN/p/[]
-- **[IndieGameBundles 限免与慈善包]** UNBEATABLE is FREE on Epic Games Store for 24 hours `FREE` — https://www.indiegamebundles.com/unbeatable-is-free-on-epic-games-store-for-24-hours/
+- **[Epic Games 官方免费游戏 API]** [Epic 当前免费] PAYDAY 3 `原价 0 → ¥0` — https://store.epicgames.com/zh-CN/p/payday-3
+- **[IndieGameBundles 限免与慈善包]** PAYDAY 3 is FREE on Epic Games Store THIS WEEK ONLY `FREE` — https://www.indiegamebundles.com/payday-3-is-free-on-epic-games-store-this-week-only/
 - **[Dev.to #free 开发者白嫖与额度分享]** Free LLM API update Dec 29, 2026: Qiniu 100M tokens/day and Tencent TokenHub 1M per model end Dec 31, Dots API still free `FREE` — https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m
-- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - Another Crab's Treasure @ Epic Games `FREE` — https://www.ozbargain.com.au/node/991161
+- **[OzBargain 全球免费软件/数字羊毛专区]** [iOS] Free Lifetime Unlock: Pivots, Color Match Puzzle (Was $22.99) @ Apple App Store `FREE` — https://www.ozbargain.com.au/node/991272
+- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - PAYDAY 3 @ Epic Games `FREE` — https://www.ozbargain.com.au/node/991245
 - **[Cloudflare 官方博客（免费基础设施权益）]** What we learned from scaling Git to 40 million repos in 3 months `FREE` — https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
+- **[Dev.to #free 开发者白嫖与额度分享]** A free bot host fills up: what the queue means, and how to plan around it `FREE` — https://dev.to/mamalubitlal/a-free-bot-host-fills-up-what-the-queue-means-and-how-to-plan-around-it-240
 - **[GitHub free-for.dev 开发者免费云与工具]** Add routeforge.eu to geocoding API list `ADD` — https://github.com/ripienaar/free-for-dev/commit/af1dd34eb7e721aa59134b44516416bd965717ff
 - **[GitHub free-for.dev 开发者免费云与工具]** Merge pull request #5468 from movoid12/feat/remove-paid-service-mockf… `FREE` — https://github.com/ripienaar/free-for-dev/commit/a29f1cecab2e8fbe711c33c1bb74c205d806f725
 - **[AWS 官方博客（Free Tier 与开发者福利）]** Test your applications against AWS locally with AWS Emulator `FREE` — https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/
-- **[Dev.to #free 开发者白嫖与额度分享]** A free bot host fills up: what the queue means, and how to plan around it `FREE` — https://dev.to/mamalubitlal/a-free-bot-host-fills-up-what-the-queue-means-and-how-to-plan-around-it-240
 - **[Google Developers 官方动态]** Go agentic across robotics domains with Gemini Helium and Google Antigravity `GEMINI` — https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/
 - **[GamerPower 全网免费游戏 API]** Best Plumber (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/best-plumber-pc-giveaway
 
 ## 💀 已失效 / 辟谣避坑
+- ~~2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）~~：12 月 31 日统一截止（仅剩最后 3 天）！2026 标准为统一 15%/家电封顶 ¥1,500；数码收货需快递员现场拆封核验 SN 码。
+- ~~IT之家实时神价：Apple Watch S12 46mm 国补叠加券 ¥2,578（原价 ¥3,399）~~：2026 国补 12/31 结束，且需快递员现场拆封核验 SN 码。
+- ~~支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券~~：仅兑换「即将过期」的积分，顺手领完页面里的免费权益，切忌为了凑积分乱买不需要的付费包。
+- ~~工银微信信用卡新户：任刷 1 笔领 ¥128 微信立减金（12/31 截止）~~：名额先到先得且 12/31 截止；注意达成免年费刷卡笔数要求。
+- ~~三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员~~：警惕冒充运营商的「积分清零」诈骗短信链接！切勿点短信里的外部网址，一律直接打开官方 App 兑换。
 - ~~Epic 圣诞第 13 款喜加一（12/28–29）：0 元永久领经典科幻生存《异形：隔离 / Alien: Isolation》~~：仅限 24 小时领取（昨日《纪念碑谷 3》已下架），错过即恢复原价；完全免费免绑卡。
 - ~~[已失效+防反薅] OpenAI 学生 4 个月 ChatGPT Plus（10/31 已关窗，已领者快取消！）~~：高危反薅预警！9 月初领的 4 个月免费期将在 1 月初自动扣费 $20/月！
 - ~~[已失效避坑] Mistral Free Plan 免费 API 额度已取消（现直接返回 HTTP 402）~~：2026-12 实测 Mistral Free 套餐调用 API 直接报错 HTTP 402，别再按旧博客白注册折腾。
@@ -103,6 +103,9 @@
 - **[今日新增] Epic 官方实时免费领：《Another Crab's Treasure》（限时永久入库）**（`原价 0 → ¥0` · 限时喜加一 · 全球 / 海外区 / 中国大陆）
   - 防坑：限时免费，过期恢复原价；完全免费无需绑卡。
   - 直达：https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46
+- **[今日新增] Epic 官方实时免费领：《PAYDAY 3》（限时永久入库）**（`原价 0 → ¥0` · 限时喜加一 · 全球 / 海外区 / 中国大陆）
+  - 防坑：限时免费，过期恢复原价；完全免费无需绑卡。
+  - 直达：https://store.epicgames.com/zh-CN/p/payday-3
 - **[今日新增] 京东 PLUS 隐藏权益查漏：12 积分 0 元换家政保洁 / 洗车 / 洗衣 / 体检 + 180 天只换不修**（`免费生活服务包 ¥300+` · 隐藏联动权益 · 中国大陆）
   - 防坑：12 积分随会员周期过期清零！且热门服务（保洁/体检）周末预约紧张，建议提前 1–2 周约；记得关自动续费。
   - 直达：https://plus.m.jd.com/
@@ -129,15 +132,6 @@
   - 直达：https://offers.applemusic.apple/zh-cn/student-offer
 
 ### 国内银行 / 支付立减金
-- **[即将过期] 支付宝会员积分年底查漏：12 月 31 日即将过期积分换免费提现额度 / 话费 / 打车券**（`挽救即将过期积分（免提现/立减）` · 隐藏联动权益 · 中国大陆）
-  - 防坑：仅兑换「即将过期」的积分，顺手领完页面里的免费权益，切忌为了凑积分乱买不需要的付费包。
-  - 直达：https://www.alipay.com/
-- **[即将过期] 工银微信信用卡新户：任刷 1 笔领 ¥128 微信立减金（12/31 截止）**（`¥128 微信立减金` · 立减金 / 返现 · 中国大陆）
-  - 防坑：名额先到先得且 12/31 截止；注意达成免年费刷卡笔数要求。
-  - 直达：https://www.icbc.com.cn/column/1438058481826807859.html
-- **[即将过期] 三大运营商积分查漏（移动/联通/电信）：年底前用快过期积分免费换话费与视频会员**（`免费抵扣 ¥20–¥100 话费` · 隐藏联动权益 · 中国大陆）
-  - 防坑：警惕冒充运营商的「积分清零」诈骗短信链接！切勿点短信里的外部网址，一律直接打开官方 App 兑换。
-  - 直达：https://www.10086.cn/
 - **[今日新增] 建设银行「惠省钱」月度神毛：每月 ¥0.99–¥9.9 买 ¥36 微信立减金包（稳赚 ¥26+）**（`每月净赚 ¥26–¥35 立减金` · 立减金 / 返现 · 中国大陆）
   - 防坑：购买后微信立减金有效期通常为 30 天，记得当月花掉别过期。
   - 直达：https://m.ccb.com/
@@ -152,12 +146,6 @@
   - 直达：https://cn.chinadaily.com.cn/a/202612/12/WS6b1ce073e4b0e14252fd102f.html
 
 ### 数码硬件 / 国补神价
-- **[即将过期] 2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）**（`15%（最高补 ¥1,500）` · 叠加神价 · 中国大陆）
-  - 防坑：12 月 31 日统一截止（仅剩最后 3 天）！2026 标准为统一 15%/家电封顶 ¥1,500；数码收货需快递员现场拆封核验 SN 码。
-  - 直达：https://www.ithome.com/1/048/201.htm
-- **[即将过期] IT之家实时神价：Apple Watch S12 46mm 国补叠加券 ¥2,578（原价 ¥3,399）**（`直降 ¥821（¥2,578）` · 叠加神价 · 中国大陆）
-  - 防坑：2026 国补 12/31 结束，且需快递员现场拆封核验 SN 码。
-  - 直达：https://www.ithome.com/1/048/201.htm
 - **[今日新增] Apple 官方翻新商店常驻神价：Mac / iPad 官方直降 15%，全新外壳电池 + 完整一年官保**（`官翻直降 15%（省 ¥1,000+）` · 叠加神价 · 中国大陆 / 全球 / 海外区）
   - 防坑：热门高配机型上架很快被秒，适合收藏页面定期刷新；不支持与国内部分地区国补叠加。
   - 直达：https://www.apple.com.cn/cn/shop/refurbished

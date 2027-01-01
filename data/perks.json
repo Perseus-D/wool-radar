@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "updated_at": "2026-12-31 07:31",
-  "count": 47,
+  "date": "2027-01-01",
+  "updated_at": "2027-01-01 07:45",
+  "count": 48,
   "perks": [
     {
       "id": "cn-2026-gov-subsidy-final-countdown",
@@ -14,7 +14,7 @@
       ],
       "value_label": "15%（最高补 ¥1,500）",
       "estimated_value_usd": 180.0,
-      "status": "expiring_soon",
+      "status": "expired",
       "difficulty": "easy",
       "prerequisites": [
         "中国大陆实名账号（京东/天猫/云闪付实名一致）",
@@ -100,7 +100,7 @@
       ],
       "value_label": "直降 ¥821（¥2,578）",
       "estimated_value_usd": 115.0,
-      "status": "expiring_soon",
+      "status": "expired",
       "difficulty": "easy",
       "prerequisites": [
         "京东账号 + 所在省份数码国补资格"
@@ -181,7 +181,7 @@
       ],
       "value_label": "挽救即将过期积分（免提现/立减）",
       "estimated_value_usd": 15.0,
-      "status": "expiring_soon",
+      "status": "expired",
       "difficulty": "easy",
       "prerequisites": [
         "日常使用支付宝的中国大陆用户"
@@ -220,7 +220,7 @@
       ],
       "value_label": "¥128 微信立减金",
       "estimated_value_usd": 18.0,
-      "status": "expiring_soon",
+      "status": "expired",
       "difficulty": "medium",
       "prerequisites": [
         "中国大陆居民，工行信用卡新户"
@@ -259,7 +259,7 @@
       ],
       "value_label": "免费抵扣 ¥20–¥100 话费",
       "estimated_value_usd": 12.0,
-      "status": "expiring_soon",
+      "status": "expired",
       "difficulty": "easy",
       "prerequisites": [
         "中国移动 / 联通 / 电信实名手机号码"
@@ -480,6 +480,44 @@
       "source_url": "https://store.epicgames.com/zh-CN/p/another-crabs-treasure-643c46",
       "verified_at": "2026-12-31",
       "first_seen_date": "2026-12-31",
+      "hot_score": 94,
+      "tags": [
+        "Epic喜加一",
+        "自动同步"
+      ],
+      "change_note": "纯 Python 规则引擎从 Epic 官方 API 自动收录。"
+    },
+    {
+      "id": "epic-auto-2027-01-01-payday-3",
+      "title": "Epic 官方实时免费领：《PAYDAY 3》（限时永久入库）",
+      "summary": "正在免费领取（原价 0，截止 2027-01-07）· PAYDAY 3",
+      "category": "software_media",
+      "perk_type": "limited_drop",
+      "regions": [
+        "global_us",
+        "cn"
+      ],
+      "value_label": "原价 0 → ¥0",
+      "estimated_value_usd": 20.0,
+      "status": "new",
+      "difficulty": "easy",
+      "prerequisites": [
+        "免费 Epic Games 账号（免绑卡）"
+      ],
+      "stack_triggers": [
+        "pc_gamer"
+      ],
+      "claim_steps": [
+        "打开 Epic Games 商店页面 0 元下单永久入库"
+      ],
+      "anti_trap_warning": "限时免费，过期恢复原价；完全免费无需绑卡。",
+      "needs_cancel_reminder": false,
+      "default_cancel_days": null,
+      "expires_at": null,
+      "source_name": "Epic 官方 API (纯 Python 自动同步)",
+      "source_url": "https://store.epicgames.com/zh-CN/p/payday-3",
+      "verified_at": "2027-01-01",
+      "first_seen_date": "2027-01-01",
       "hot_score": 94,
       "tags": [
         "Epic喜加一",
