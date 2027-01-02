@@ -1,28 +1,25 @@
-# 🐑 全网薅羊毛雷达日报（2027-01-01）
+# 🐑 全网薅羊毛雷达日报（2027-01-02）
 
-> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2027-01-01 07:45 ｜ 对比基线：`2026-12-31`
-> 在库有效羊毛 **35** 条（估算总值约 **\$3,392**）｜今日新增 **1** ｜即将过期 **2** ｜失效避坑 **13**
+> 运行模式：**纯 Python 零成本模式（无 API 总结）** ｜ 更新时间：2027-01-02 07:20 ｜ 对比基线：`2027-01-01`
+> 在库有效羊毛 **35** 条（估算总值约 **\$3,392**）｜今日新增 **0** ｜即将过期 **2** ｜失效避坑 **13**
 
 ## 🔥 今日急薅（即将过期）
 - **Apple Music 跨年限时 3 个月免费体验（12/8–1/6 截止，iPhone/iPad/Mac 均可领）** — `免费 3 个月（省 ¥33 / $33）` （截止 `2027-01-06`）：今日新增：跨年限时福利仅剩 10 天窗口！
 - **Steam 冬季大促 90–95% 骨折史低精选：战地 1/3 $1.99、极乐迪斯科 $3.99、风暴之城 $2.99** — `0.5–1 折（$1.99 起）` （截止 `2027-01-05`）：今日从 CheapShark 实时抓取高好评 90%+ 折扣。
 
-## 🆕 今日新增高价值羊毛
-- **[软件 / 流媒体 / 游戏喜加一] Epic 官方实时免费领：《PAYDAY 3》（限时永久入库）** — `原价 0 → ¥0`：纯 Python 规则引擎从 Epic 官方 API 自动收录。
-
 ## 📡 今日 24 源实时抓取精选线索（Top 12）
 - **[Epic Games 官方免费游戏 API]** [Epic 当前免费] PAYDAY 3 `原价 0 → ¥0` — https://store.epicgames.com/zh-CN/p/payday-3
+- **[Dev.to #free 开发者白嫖与额度分享]** I actually claimed 152 free tiers without a credit card — here's what the limits really are `FREE` — https://dev.to/smastergg/i-actually-claimed-152-free-tiers-without-a-credit-card-heres-what-the-limits-really-are-2kgc
 - **[IndieGameBundles 限免与慈善包]** PAYDAY 3 is FREE on Epic Games Store THIS WEEK ONLY `FREE` — https://www.indiegamebundles.com/payday-3-is-free-on-epic-games-store-this-week-only/
 - **[Dev.to #free 开发者白嫖与额度分享]** Free LLM API update Dec 29, 2026: Qiniu 100M tokens/day and Tencent TokenHub 1M per model end Dec 31, Dots API still free `FREE` — https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m
+- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, GOG, Steam] Stellaris: Anniversary Portraits DLC Free @ Steam `FREE` — https://www.ozbargain.com.au/node/991375
 - **[OzBargain 全球免费软件/数字羊毛专区]** [iOS] Free Lifetime Unlock: Pivots, Color Match Puzzle (Was $22.99) @ Apple App Store `FREE` — https://www.ozbargain.com.au/node/991272
-- **[OzBargain 全球免费软件/数字羊毛专区]** [PC, Epic] Free - PAYDAY 3 @ Epic Games `FREE` — https://www.ozbargain.com.au/node/991245
 - **[Cloudflare 官方博客（免费基础设施权益）]** What we learned from scaling Git to 40 million repos in 3 months `FREE` — https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/
-- **[Dev.to #free 开发者白嫖与额度分享]** A free bot host fills up: what the queue means, and how to plan around it `FREE` — https://dev.to/mamalubitlal/a-free-bot-host-fills-up-what-the-queue-means-and-how-to-plan-around-it-240
-- **[GitHub free-for.dev 开发者免费云与工具]** Add routeforge.eu to geocoding API list `ADD` — https://github.com/ripienaar/free-for-dev/commit/af1dd34eb7e721aa59134b44516416bd965717ff
-- **[GitHub free-for.dev 开发者免费云与工具]** Merge pull request #5468 from movoid12/feat/remove-paid-service-mockf… `FREE` — https://github.com/ripienaar/free-for-dev/commit/a29f1cecab2e8fbe711c33c1bb74c205d806f725
-- **[AWS 官方博客（Free Tier 与开发者福利）]** Test your applications against AWS locally with AWS Emulator `FREE` — https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/
-- **[Google Developers 官方动态]** Go agentic across robotics domains with Gemini Helium and Google Antigravity `GEMINI` — https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/
 - **[GamerPower 全网免费游戏 API]** Best Plumber (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/best-plumber-pc-giveaway
+- **[GamerPower 全网免费游戏 API]** Last Room (IndieGala) Giveaway `原价 $29.99 → 免费` — https://www.gamerpower.com/open/last-room-pc-giveaway
+- **[GamerPower 全网免费游戏 API]** Mysterious House (IndieGala) Giveaway `原价 $0.99 → 免费` — https://www.gamerpower.com/open/mysterious-house-pc-giveaway
+- **[AWS 官方博客（Free Tier 与开发者福利）]** Test your applications against AWS locally with AWS Emulator `FREE` — https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/
+- **[Dev.to #free 开发者白嫖与额度分享]** A free bot host fills up: what the queue means, and how to plan around it `FREE` — https://dev.to/mamalubitlal/a-free-bot-host-fills-up-what-the-queue-means-and-how-to-plan-around-it-240
 
 ## 💀 已失效 / 辟谣避坑
 - ~~2026 国家补贴最后 3 天收官：统一补 15%（一级家电封顶 ¥1,500 / 数码与智能眼镜封顶 ¥500）~~：12 月 31 日统一截止（仅剩最后 3 天）！2026 标准为统一 15%/家电封顶 ¥1,500；数码收货需快递员现场拆封核验 SN 码。
